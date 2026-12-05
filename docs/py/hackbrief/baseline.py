@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 
 from .schema import Brief, Fact, DELIVERABLES
-from .tools import convert_timezone, find_datetimes, find_injections
+from .tools import convert_timezone, find_datetimes, find_injections, infer_zone
 
 DEADLINE_WORDS = [("submission deadline", 5), ("deadline", 4), ("submit", 3), ("submission", 3),
                   ("due", 2), ("closes", 1), ("ends", 1)]
@@ -100,9 +100,16 @@ def extract(text: str, title: str = "", url: str = "", to_zone: str = "Asia/Kolk
     if dl:
         _, d, s = dl
         val = {"local": d["local"], "tz": d["tz"], "converted": None, "zone": to_zone}
-        if d["tz"]:
-            val["converted"] = convert_timezone(d["local"], d["tz"], to_zone)["output"]
-        b.deadline = Fact(val, s[:300], True, "" if d["tz"] else "no time zone written on the page")
+        note = ""
+        if not d["tz"]:
+            z, why = infer_zone(text, d["local"])
+            if z:
+                val["tz"], note = z, f"time zone not in this sentence; inferred: {why}"
+            else:
+                note = "no time zone written on the page"
+        if val["tz"]:
+            val["converted"] = convert_timezone(d["local"], val["tz"], to_zone)["output"]
+        b.deadline = Fact(val, s[:300], True, note)
     t, s = team_size(text)
     if t:
         b.team = Fact(t, s[:300], True)

@@ -144,3 +144,23 @@ def find_injections(text: str) -> list[str]:
         b = text.find("\n", m.end())
         hits.append(re.sub(r"\s+", " ", text[a: b if b != -1 else len(text)]).strip()[:240])
     return list(dict.fromkeys(hits))
+
+
+def infer_zone(text: str, local: str) -> tuple[str | None, str]:
+    """Guess the zone for a date written without one. Returns (zone, reason) or (None, "").
+    1. The same date and time appears elsewhere on the page with a zone or offset.
+    2. Otherwise, exactly one zone is used on the page, at least twice."""
+    found = find_datetimes(text, limit=400)
+    for f in found:
+        if f["local"] == local and f["tz"]:
+            return f["tz"], f"same time written elsewhere on the page as {f['text']!r}"
+    zones = {}
+    for f in found:
+        if f["tz"]:
+            z = "IST" if f["tz"] in ("IST", "+05:30") else f["tz"]
+            zones[z] = zones.get(z, 0) + 1
+    if len(zones) == 1:
+        z, n = next(iter(zones.items()))
+        if n >= 2:
+            return z, f"the page uses only {z} ({n} times)"
+    return None, ""
