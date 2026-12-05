@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hackbrief"
+version = "0.1.0"
+description = "An AI agent that reads a hackathon page and returns the deadline in your time zone, team size, fees, deliverables and eligibility, each backed by a quote from the page."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Prafull Joshi" }]
+requires-python = ">=3.10"
+dependencies = ["tzdata; sys_platform == 'win32'"]
+keywords = ["hackathon", "ai-agent", "llm", "tool-calling", "evals", "devpost", "unstop", "timezone"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+hackbrief = "hackbrief.cli:main"
+
+[project.urls]
+Homepage = "https://prafullj0shi.github.io/hackbrief/"
+Source = "https://github.com/PrafullJ0shi/hackbrief"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
