@@ -89,7 +89,7 @@ def deliverables(text: str) -> dict:
 def eligibility(text: str):
     for s in sentences(text):
         low = s.lower()
-        if re.search(r"open to|eligib|who can (participate|join)|students only|ages? \d+\+", low):
+        if len(s) > 30 and re.search(r"open to|eligib|who can (participate|join)|students only|ages? \d+\+", low):
             return s[:200], s
     return None, ""
 
