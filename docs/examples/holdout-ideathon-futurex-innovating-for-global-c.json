@@ -1,0 +1,114 @@
+{
+ "title": "IDEATHON- FutureX: Innovating for Global Challenges",
+ "url": "https://unstop.com/hackathons/ideathon-futurex-innovating-for-global-challenges-skill2career-1803074",
+ "deadline": {
+  "value": {
+   "local": "2026-12-19 17:15",
+   "tz": "+05:30",
+   "converted": "2026-12-19 17:15",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Round: Final Presentation. Starts 2026-12-19T10:00:00+05:30. Ends 2026-12-19T17:15:00+05:30. Presentation Date: 19 December 2026",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "fee": {
+  "value": "paid",
+  "quote": "All teams must successfully complete their abstract submission and pay the ₹49 registration fee per team to be eligible for the screening process.",
+  "verified": true,
+  "note": ""
+ },
+ "deliverables": {
+  "deck": {
+   "value": true,
+   "quote": "Each team will be assigned a specific presentation time, and teams must present according to their respective allotted time slots.",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "Students interested in innovation, technology, entrepreneurship, sustainability, and solving real-world challenges are encouraged to participate.",
+  "quote": "Students interested in innovation, technology, entrepreneurship, sustainability, and solving real-world challenges are encouraged to participate.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "deadline final presentation submission report team size fee ₹49 student"
+   },
+   "result": [
+    "Confirmation Date: 18 December 2026All teams must successfully complete their abstract submission and pay the ₹49 registration fee per team to be eligible for the screening process.Submitted abstracts will be evaluated by the screening panel based on innovation, problem relevance, feasibility, creat",
+    "Selected teams will receive an official confirmation email on 18 December 2026, inviting them to participate in the Final Presentation Round.Important: Only shortlisted teams will advance to the Final Presentation Round.",
+    "All submissions must be completed through the Unstop platform before the deadline."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Round: Final Presentation. Starts 2026-12-19T10:00:00+05:30. Ends 2026-12-19T17:15:00+05:30. Presentation Date: 19 December 2026"
+   },
+   "result": [
+    {
+     "text": "2026-12-19T10:00:00+05:30",
+     "start": 34,
+     "local": "2026-12-19 10:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-19T17:15:00+05:30",
+     "start": 66,
+     "local": "2026-12-19 17:15",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "19 December 2026",
+     "start": 112,
+     "local": "2026-12-19 00:00",
+     "tz": null,
+     "has_time": false
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Round: Final Presentation. Starts 2026-12-19T10:00:00+05:30. Ends 2026-12-19T17:15:00+05:30. Presentation Date: 19 December 2026"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "All teams must successfully complete their abstract submission and pay the ₹49 registration fee per team to be eligible for the screening process."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Students interested in innovation, technology, entrepreneurship, sustainability, and solving real-world challenges are encouraged to participate."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "All registered teams must submit an abstract of their proposed idea based on any ONE of the given project themes."
+   },
+   "result": true
+  }
+ ]
+}

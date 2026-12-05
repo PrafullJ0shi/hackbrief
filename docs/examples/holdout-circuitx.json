@@ -1,0 +1,117 @@
+{
+ "title": "CircuitX",
+ "url": "https://unstop.com/hackathons/circuitx-bms-institute-of-technology-and-management-bmsitm-bangalore-1811526",
+ "deadline": {
+  "value": {
+   "local": "2026-12-05 23:59",
+   "tz": "+05:30",
+   "converted": "2026-12-05 23:59",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Round: Phase 1 - PPT Submission. Starts 2026-11-20T00:00:00+05:30. Ends 2026-12-05T23:59:00+05:30.",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": {
+   "min": 2,
+   "max": 4
+  },
+  "quote": "Team size: 2-4 members",
+  "verified": true,
+  "note": ""
+ },
+ "fee": {
+  "value": "paid",
+  "quote": "Registration fee for Round 2 (shortlisted teams only, per team): \n Non-IEEE teams: ₹1,000 per team \n Teams with at least one IEEE CAS or PES member: ₹750 per team",
+  "verified": true,
+  "note": ""
+ },
+ "deliverables": {
+  "deck": {
+   "value": true,
+   "quote": "Teams must submit their idea in the official PPT template provided by the organizing committee",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "Open to students from all colleges and universities, all branches, and all academic years; inter-college and inter-specialization teams are allowed.",
+  "quote": "Open to students from all colleges and universities, all branches, and all academic years \n Inter-college teams are allowed, and inter-specialization teams are allowed (students from different branches can form a team)",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "submission PPT deadline 2026-12-05 teams fee deliverables demo eligibility project finale"
+   },
+   "result": [
+    "Round: Phase 1 - PPT Submission.",
+    "Teams must submit their idea in the official CircuitX PPT template provided below",
+    "Teams can save a copy of the PPT template"
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Round: Phase 1 - PPT Submission. Starts 2026-11-20T00:00:00+05:30. Ends 2026-12-05T23:59:00+05:30. Teams must submit their idea in the official CircuitX PPT template provided below\nRound: The Finale Round. Starts 2026-12-19T17:00:00+05:30. Ends 2026-12-20T09:00:00+05:30."
+   },
+   "result": [
+    {
+     "text": "2026-11-20T00:00:00+05:30",
+     "start": 40,
+     "local": "2026-11-20 00:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-05T23:59:00+05:30",
+     "start": 72,
+     "local": "2026-12-05 23:59",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-19T17:00:00+05:30",
+     "start": 213,
+     "local": "2026-12-19 17:00",
+     "tz": "+05:30",
+     "has_time": true
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Round: Phase 1 - PPT Submission. Starts 2026-11-20T00:00:00+05:30. Ends 2026-12-05T23:59:00+05:30."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Team size: 2-4 members"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Registration fee for Round 2 (shortlisted teams only, per team): \n Non-IEEE teams: ₹1,000 per team \n Teams with at least one IEEE CAS or PES member: ₹750 per team"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Teams must submit their idea in the official PPT template provided by the organizing committee"
+   },
+   "result": true
+  }
+ ]
+}

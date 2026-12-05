@@ -1,0 +1,52 @@
+{
+ "title": "Hovermania | TECHKRITI | IIT KANPUR",
+ "url": "https://unstop.com/hackathons/hovermania-techkriti27-techkriti-1764460",
+ "deadline": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "team": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "fee": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "deliverables": {},
+ "eligibility": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "deadline submission submit registration team members fee eligibility deliverables video repository"
+   },
+   "result": [
+    "Match Rules: In knockout rounds, teams must push opponents off the arena, with penalties for inactivity.",
+    "In racing rounds, teams must follow the track, avoiding penalties for obstacles, human intervention, or deviating from the path.",
+    "Autonomy Bonus: Teams can integrate autonomous navigation for extra points."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Hovermania | TECHKRITI | IIT KANPUR Rules: Hovercraft Design: The hovercraft must be self-built (no ready-made kits), with a maximum size of 60x60x50 cm and a minimum lift height of 3 cm at full throttle. Only electric motors are allowed, and metal propellers are prohibited. Match Rules: In knockout rounds, teams must push opponents off the arena, with penalties for inactivity. In racing rounds, teams must follow the track, avoiding penalties for obstacles, human intervention, or deviating from the path. Autonomy Bonus: Teams can integrate autonomous navigation for extra points. Format: Competition Stages: The event has two stages— Knockout Rounds and Racing Rounds. Advancement Criteria: Winners from knockout rounds move to racing rounds. The final three teams based on points from the racing rounds, compete for the championship."
+   },
+   "result": []
+  }
+ ]
+}

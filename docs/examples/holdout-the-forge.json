@@ -1,0 +1,120 @@
+{
+ "title": "The Forge",
+ "url": "https://unstop.com/hackathons/the-forge-hoollow-1787722",
+ "deadline": {
+  "value": {
+   "local": "2027-01-12 08:39",
+   "tz": "+05:30",
+   "converted": "2027-01-12 08:39",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Round: Submission through Unstop. Starts 2027-01-12T08:38:00+05:30. Ends 2027-01-12T08:39:00+05:30.",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "fee": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "deliverables": {
+  "repo": {
+   "value": true,
+   "quote": "Github repo",
+   "verified": true,
+   "note": ""
+  },
+  "video": {
+   "value": true,
+   "quote": "Demo Video or link",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Round: Round 1 : Open Innovation in Cybersecurity. Starts 2026-11-02T17:00:00+05:30. Ends 2026-12-31T12:59:00+05:30. Build and submit a working MVP based on the Round 1 theme: Submission Requirements: Problem statement and solution description Github repo Demo Video or link Round: Submission through Unstop. Starts 2027-01-12T08:38:00+05:30. Ends 2027-01-12T08:39:00+05:30."
+   },
+   "result": [
+    {
+     "text": "2026-11-02T17:00:00+05:30",
+     "start": 58,
+     "local": "2026-11-02 17:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-31T12:59:00+05:30",
+     "start": 90,
+     "local": "2026-12-31 12:59",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2027-01-12T08:38:00+05:30",
+     "start": 316,
+     "local": "2027-01-12 08:38",
+     "tz": "+05:30",
+     "has_time": true
+    }
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "team teams participants individual team size fee registration free paid eligibility submit final round"
+   },
+   "result": [
+    "Only participants who complete the required confirmation and registration process within the given timeline will secure their spot in the final round.",
+    "Teams must build and submit a working MVP addressing any relevant area of cybersecurity.",
+    "The top-performing teams will be shortlisted based on innovation, technical implementation, problem-solving approach, and the overall impact."
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Round: Submission through Unstop. Starts 2027-01-12T08:38:00+05:30. Ends 2027-01-12T08:39:00+05:30."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Github repo"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Demo Video or link"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Build and submit a working MVP based on the Round 1 theme:"
+   },
+   "result": true
+  }
+ ]
+}

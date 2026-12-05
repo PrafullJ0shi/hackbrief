@@ -1,0 +1,103 @@
+{
+ "title": "GENESIS 6",
+ "url": "https://unstop.com/hackathons/genesis-6-army-institute-of-technologypune-1836681",
+ "deadline": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "team": {
+  "value": {
+   "min": 2,
+   "max": 4
+  },
+  "quote": "2–4 Members",
+  "verified": true,
+  "note": ""
+ },
+ "fee": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "deliverables": {},
+ "eligibility": {
+  "value": "Open to undergraduate and postgraduate students.",
+  "quote": "Open to all Undergraduate and Postgraduate students.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "submission submit deadline fee free payment"
+   },
+   "result": [
+    "Register, stay updated with announcements, and submit your game through the official Genesis 6 Itch.io page:"
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Online Game Jam: 5 February 2027 – 22 February 2027\nOffline Grand Finale: 5–6 March 2027"
+   },
+   "result": [
+    {
+     "text": "5 February 2027 – 22",
+     "start": 17,
+     "local": "2027-02-05 00:00",
+     "tz": null,
+     "has_time": false
+    },
+    {
+     "text": "February 20",
+     "start": 38,
+     "local": "2026-02-20 00:00",
+     "tz": null,
+     "has_time": false
+    },
+    {
+     "text": "6 March 2027",
+     "start": 76,
+     "local": "2027-03-06 00:00",
+     "tz": null,
+     "has_time": false
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Online Game Jam: 5 February 2027 – 22 February 2027"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "2–4 Members"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Open to all Undergraduate and Postgraduate students."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Register, stay updated with announcements, and submit your game through the official Genesis 6 Itch.io page:"
+   },
+   "result": true
+  }
+ ]
+}

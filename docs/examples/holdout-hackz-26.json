@@ -1,0 +1,123 @@
+{
+ "title": "HackZ'26",
+ "url": "https://unstop.com/hackathons/hackz26-computer-science-and-engineering-association-csea-ceg-anna-university-1776729",
+ "deadline": {
+  "value": {
+   "local": "2026-12-15 10:00",
+   "tz": "+05:30",
+   "converted": "2026-12-15 10:00",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Round: Round 1- Online Ideathon. Starts 2026-11-05T10:00:00+05:30. Ends 2026-12-15T10:00:00+05:30.",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": {
+   "min": 2,
+   "max": 4
+  },
+  "quote": "Each team must consist of 2–4 members .",
+  "verified": true,
+  "note": ""
+ },
+ "fee": {
+  "value": "free",
+  "quote": "Participation fee: Free",
+  "verified": true,
+  "note": ""
+ },
+ "deliverables": {
+  "pdf_or_document": {
+   "value": true,
+   "quote": "Submit a single PDF or PPT covering the following:",
+   "verified": true,
+   "note": ""
+  },
+  "deck": {
+   "value": true,
+   "quote": "Submit a single PDF or PPT covering the following:",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "Students currently enrolled in undergraduate or postgraduate programmes at colleges in India.",
+  "quote": "Open to students currently enrolled in undergraduate or postgraduate programmes at colleges in India.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "deadline submission team members fee PDF PPT eligibility AI"
+   },
+   "result": [
+    "Submit a single PDF or PPT covering the following:",
+    "Eligibility and Team Formation",
+    "Each team must consist of 2–4 members ."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Round: Round 1- Online Ideathon. Starts 2026-11-05T10:00:00+05:30. Ends 2026-12-15T10:00:00+05:30. Registration opens: November 5, 2026. Submission deadline: December 15, 2026\nRound 2 - The Grand Finale. Starts 2027-01-29T09:00:00+05:30. Ends 2027-01-30T12:00:00+05:30."
+   },
+   "result": [
+    {
+     "text": "2026-11-05T10:00:00+05:30",
+     "start": 40,
+     "local": "2026-11-05 10:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-15T10:00:00+05:30",
+     "start": 72,
+     "local": "2026-12-15 10:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "November 5, 2026",
+     "start": 119,
+     "local": "2026-11-05 00:00",
+     "tz": null,
+     "has_time": false
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Submission deadline: December 15, 2026"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Each team must consist of 2–4 members ."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Participation fee: Free"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Submit a single PDF or PPT covering the following:"
+   },
+   "result": true
+  }
+ ]
+}

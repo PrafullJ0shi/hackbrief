@@ -1,0 +1,96 @@
+{
+ "title": "TCU Hack Day",
+ "url": "https://unstop.com/hackathons/tcu-hack-day-technical-community-universe-1763620",
+ "deadline": {
+  "value": {
+   "local": "2027-01-23 18:00",
+   "tz": "+05:30",
+   "converted": "2027-01-23 18:00",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Round: Grand Final - Offline Round. Starts 2027-01-23T10:00:00+05:30. Ends 2027-01-23T18:00:00+05:30.",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": {
+   "min": 2,
+   "max": 4
+  },
+  "quote": "Team size: 2-4",
+  "verified": true,
+  "note": ""
+ },
+ "fee": {
+  "value": "free",
+  "quote": "Free Registration - no entry fee",
+  "verified": true,
+  "note": ""
+ },
+ "deliverables": {},
+ "eligibility": {
+  "value": "Student developers, designers, and founders may participate.",
+  "quote": "Who can participate: Student developers, designers & founders",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "deadline submit team size eligibility registration free entry fee project submission"
+   },
+   "result": [
+    "Free Registration - no entry fee",
+    "Round: Team Submission.",
+    "Submit your team details and team member information for TCU HackDay."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Round: Team Submission. Starts 2026-10-01T21:43:00+05:30. Ends 2026-12-31T21:43:00+05:30. Submit your team details and team member information for TCU HackDay.\nRound: Online Round. Starts 2027-01-09T00:14:00+05:30. Ends 2027-01-10T00:15:00+05:30.\nRound: Grand Final - Offline Round. Starts 2027-01-23T10:00:00+05:30. Ends 2027-01-23T18:00:00+05:30."
+   },
+   "result": [
+    {
+     "text": "2026-10-01T21:43:00+05:30",
+     "start": 31,
+     "local": "2026-10-01 21:43",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-31T21:43:00+05:30",
+     "start": 63,
+     "local": "2026-12-31 21:43",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2027-01-09T00:14:00+05:30",
+     "start": 188,
+     "local": "2027-01-09 00:14",
+     "tz": "+05:30",
+     "has_time": true
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Teams must build and ship a working product."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Free Registration - no entry fee"
+   },
+   "result": true
+  }
+ ]
+}

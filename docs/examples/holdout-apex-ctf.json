@@ -1,0 +1,131 @@
+{
+ "title": "Apex CTF",
+ "url": "https://unstop.com/hackathons/apex-ctf-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820854",
+ "deadline": {
+  "value": {
+   "local": "2026-12-20 11:00",
+   "tz": "+05:30",
+   "converted": "2026-12-20 11:00",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Ends 2026-12-20T11:00:04+05:30.",
+  "verified": true,
+  "note": "rule-based value"
+ },
+ "team": {
+  "value": {
+   "min": 2,
+   "max": 4
+  },
+  "quote": "Each team must consist of 2–4 members.",
+  "verified": true,
+  "note": ""
+ },
+ "fee": {
+  "value": "free",
+  "quote": "Registration Fee: FREE (₹0)",
+  "verified": true,
+  "note": ""
+ },
+ "deliverables": {},
+ "eligibility": {
+  "value": "College students from across India.",
+  "quote": "Eligibility: College students across India",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Round: Online round. Starts 2026-12-09T18:00:04+05:30. Ends 2026-12-10T02:00:04+05:30. Round 1 — Online Qualifier Compete in an 8-hour online CTF on CTF7. Solve challenges, capture flags, and climb the leaderboard to qualify for the next round. 9 Dec 2026 | 6 PM IST | Teams of 2–4 | FREE Registration\nRound: Offline Round. Starts 2026-12-19T11:00:04+05:30. Ends 2026-12-20T11:00:04+05:30. Round 2 — On-Site Final Round\nTop-performing teams from Round 1 will qualify for the on-site final round at SVPCET, Nagpur, during TECHNEX’26. Further details will be announced soon.\nDate: 9 December 2026\nTime: 6:00 PM IST – 2:00 AM IST (10 December 2026)"
+   },
+   "result": [
+    {
+     "text": "2026-12-09T18:00:04+05:30",
+     "start": 28,
+     "local": "2026-12-09 18:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-10T02:00:04+05:30",
+     "start": 60,
+     "local": "2026-12-10 02:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "9 Dec 2026",
+     "start": 245,
+     "local": "2026-12-09 00:00",
+     "tz": null,
+     "has_time": false
+    }
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "submission deadline submit final round"
+   },
+   "result": [
+    "Round 2 — On-Site Final Round",
+    "Top-performing teams from Round 1 will qualify for the on-site final round at SVPCET, Nagpur, during TECHNEX’26.",
+    "The competition consists of two rounds: an online qualifier followed by an on-site final round."
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Round: Offline Round. Starts 2026-12-19T11:00:04+05:30. Ends 2026-12-20T11:00:04+05:30."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Each team must consist of 2–4 members."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Registration Fee: FREE (₹0)"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Eligibility: College students across India"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "The competition consists of two rounds: an online qualifier followed by an on-site final round."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Participants will solve cybersecurity challenges, submit valid flags, and earn points to climb the leaderboard."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Write-ups may be requested for solution verification, and final results will be confirmed after the applicable verification process."
+   },
+   "result": true
+  }
+ ]
+}

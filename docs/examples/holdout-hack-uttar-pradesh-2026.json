@@ -1,0 +1,133 @@
+{
+ "title": "Hack Uttar Pradesh 2026",
+ "url": "https://unstop.com/hackathons/hack-uttar-pradesh-2026-riwa-creatives-1817499",
+ "deadline": {
+  "value": {
+   "local": "2027-01-17 19:00",
+   "tz": "+05:30",
+   "converted": "2027-01-17 19:00",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Ends 2027-01-17T19:00:00+05:30.",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": {
+   "min": 1,
+   "max": 4
+  },
+  "quote": "Squads of 1 to 4 members .",
+  "verified": true,
+  "note": ""
+ },
+ "fee": {
+  "value": "free",
+  "quote": "Registration Fee: 100% Free for all applicants.",
+  "verified": true,
+  "note": ""
+ },
+ "deliverables": {
+  "repo": {
+   "value": true,
+   "quote": "Teams must push commits regularly to their designated public GitHub repository.",
+   "verified": true,
+   "note": ""
+  },
+  "video": {
+   "value": true,
+   "quote": "Every final submission must include a live working deployment (web, mobile APK, or cloud endpoint) accompanied by a 2–3 minute public demo video / Loom walkthrough.",
+   "verified": true,
+   "note": ""
+  },
+  "deck": {
+   "value": true,
+   "quote": "PPT submission and demo link(live)",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "Open to currently enrolled undergraduate and postgraduate students in listed fields, and recent graduates from batches 2024–2026; participants may be from Uttar Pradesh or elsewhere in India.",
+  "quote": "Who Can Apply: All currently enrolled undergraduate (UG) and postgraduate (PG) students across engineering, design, data science, MCA, MBA, and applied tech degrees, as well as recent graduates (Batches 2024–2026).",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "final submission deadline final submission last date Stage 3 deadline deliverables public demo video live working deployment team size registration fee eligibility"
+   },
+   "result": [
+    "Every final submission must include a live working deployment (web, mobile APK, or cloud endpoint) accompanied by a 2–3 minute public demo video / Loom walkthrough.",
+    "PPT submission and demo link(live)",
+    "Stage 1: Registration & Abstract Submission (Virtual)"
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "Stage 3 Offline Grand Finale submission deadline January 17 2027 December 31 2026"
+   },
+   "result": [
+    "Stage 3: Offline Grand Finale — Open Greens Coding Sprint (In-Person)",
+    "The hackathon operates in a Hybrid Format - combining a rigorous, nationwide virtual preliminary phase with an intensive, in-person Open Greens Grand Finale hosted for the top 240 shortlisted finalists (60 squads) .",
+    "Hack Uttar Pradesh 2026 is structured in three progressive stages :"
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Round: Validate your skill.\nStarts 2026-11-18T18:28:00+05:30.\nEnds 2026-12-31T18:28:00+05:30.\nPPT submission and demo link(live)\nRound: Offline Round At Kanpur.\nStarts 2027-01-17T09:30:00+05:30.\nEnds 2027-01-17T19:00:00+05:30.\nStage 1: Registration & Abstract Submission (Virtual)\nDeadline: December 31, 2025 (11:59 PM IST)"
+   },
+   "result": [
+    {
+     "text": "2026-11-18T18:28:00+05:30",
+     "start": 35,
+     "local": "2026-11-18 18:28",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-31T18:28:00+05:30",
+     "start": 67,
+     "local": "2026-12-31 18:28",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2027-01-17T09:30:00+05:30",
+     "start": 168,
+     "local": "2027-01-17 09:30",
+     "tz": "+05:30",
+     "has_time": true
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Ends 2027-01-17T19:00:00+05:30."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Squads of 1 to 4 members ."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Registration Fee: 100% Free for all applicants."
+   },
+   "result": true
+  }
+ ]
+}

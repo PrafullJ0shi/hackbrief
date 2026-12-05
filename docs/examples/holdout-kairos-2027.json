@@ -1,0 +1,110 @@
+{
+ "title": "Kairos 2027",
+ "url": "https://unstop.com/hackathons/kairos-2027-kairos-2027-sathyabama-institute-of-science-and-technology-chennai-tamil-nadu-1832179",
+ "deadline": {
+  "value": {
+   "local": "2026-12-28 23:00",
+   "tz": "+05:30",
+   "converted": "2026-12-28 23:00",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Ends 2026-12-28T23:00:00+05:30.",
+  "verified": true,
+  "note": "rule-based value"
+ },
+ "team": {
+  "value": {
+   "min": 3,
+   "max": 6
+  },
+  "quote": "Team size must be between 3 and 6 members.",
+  "verified": true,
+  "note": ""
+ },
+ "fee": {
+  "value": "free",
+  "quote": "Registration Fee: Free for Round 0 and Round 1",
+  "verified": true,
+  "note": ""
+ },
+ "deliverables": {},
+ "eligibility": {
+  "value": "Participants interested in technology, innovation and problem-solving; all participants must have a valid physical college ID card.",
+  "quote": "The hackathon is intended for participants interested in technology, innovation and problem-solving.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "final submission deliverable round project submission deadline"
+   },
+   "result": [
+    "All project submissions must follow the official submission instructions and deadlines.",
+    "Detailed round structure, problem statements, submission requirements and round durations will be communicated by the organisers.",
+    "Round 0 Registration Deadline: 28 December 2026"
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Round: Application Screening. Starts 2026-11-28T00:00:00+05:30. Ends 2026-12-28T23:00:00+05:30. Round 0 Registration Deadline: 28 December 2026."
+   },
+   "result": [
+    {
+     "text": "2026-11-28T00:00:00+05:30",
+     "start": 37,
+     "local": "2026-11-28 00:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-28T23:00:00+05:30",
+     "start": 69,
+     "local": "2026-12-28 23:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "28 December 2026",
+     "start": 127,
+     "local": "2026-12-28 00:00",
+     "tz": null,
+     "has_time": false
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Registration Fee: Free for Round 0 and Round 1"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Team size must be between 3 and 6 members."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "All participants must possess a valid physical college ID card."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Detailed round structure, problem statements, submission requirements and round durations will be communicated by the organisers."
+   },
+   "result": true
+  }
+ ]
+}

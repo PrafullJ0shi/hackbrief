@@ -1,0 +1,74 @@
+{
+ "title": "Code Fort 2027",
+ "url": "https://unstop.com/hackathons/code-fort-2027-chandigarh-university-cu-ajitgarh-punjab-1817736",
+ "deadline": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "team": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "fee": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "deliverables": {},
+ "eligibility": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "deadline submission project team eligibility fee registration final"
+   },
+   "result": [
+    "Final project submission",
+    "Recognition of outstanding projects through final presentations and prize distribution.",
+    "Chandigarh University, in collaboration with the Indian Institute of Technology (IIT) Guwahati , proudly presents CodeFort 2027 , a national-level 24-hour hackathon under the Information Security Education and Awareness (ISEA) Project Phase III, supported by the Ministry of Electronics and Informati"
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Event Schedule 5 February 2027 Registration and inauguration Hackathon commencement 6 February 2027 Continued development Final project submission"
+   },
+   "result": [
+    {
+     "text": "5 February 2027",
+     "start": 15,
+     "local": "2027-02-05 00:00",
+     "tz": null,
+     "has_time": false
+    },
+    {
+     "text": "6 February 2027",
+     "start": 84,
+     "local": "2027-02-06 00:00",
+     "tz": null,
+     "has_time": false
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Final project submission"
+   },
+   "result": true
+  }
+ ]
+}
