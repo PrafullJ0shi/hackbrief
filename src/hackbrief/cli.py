@@ -18,9 +18,10 @@ def main(argv: list[str] | None = None) -> int:
         p.add_argument("--mode", choices=["rules", "agent"], default="rules")
         p.add_argument("--out")
         p.add_argument("--save-briefs", metavar="DIR", help="write each brief as JSON")
+        p.add_argument("--from-briefs", metavar="DIR", help="re-score saved briefs instead of running")
         a = p.parse_args(argv[1:])
         from .evals import run
-        s = run(a.cases, a.mode, a.out, save_dir=a.save_briefs)
+        s = run(a.cases, a.mode, a.out, save_dir=a.save_briefs, from_briefs=a.from_briefs)
         print(json.dumps({k: v for k, v in s.items() if k != "rows"}, indent=1))
         return 0
     p = argparse.ArgumentParser(prog="hackbrief", description="Read a hackathon page and return verified facts.")

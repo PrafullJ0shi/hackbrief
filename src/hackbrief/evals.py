@@ -38,8 +38,17 @@ def score_case(case: dict, b) -> dict:
     return r
 
 
+def _load_brief(d: dict):
+    from .schema import Brief, Fact
+    b = Brief(**{k: v for k, v in d.items() if k not in ("deadline", "team", "fee", "eligibility", "deliverables")})
+    for k in ("deadline", "team", "fee", "eligibility"):
+        setattr(b, k, Fact(**d[k]))
+    b.deliverables = {k: Fact(**v) for k, v in d["deliverables"].items()}
+    return b
+
+
 def run(cases_path: str, mode: str, out: str | None = None, sleep: float = 6.0,
-        save_dir: str | None = None) -> dict:
+        save_dir: str | None = None, from_briefs: str | None = None) -> dict:
     root = Path(cases_path).parent
     if save_dir:
         Path(save_dir).mkdir(parents=True, exist_ok=True)
@@ -50,7 +59,10 @@ def run(cases_path: str, mode: str, out: str | None = None, sleep: float = 6.0,
         text = f.read_text(encoding="utf-8")
         title = text.splitlines()[0]
         t0 = time.time()
-        b = agent.brief(text, title, c.get("url", c.get("file", "")), "Asia/Kolkata", use_model=(mode == "agent"))
+        if from_briefs:
+            b = _load_brief(json.loads(Path(from_briefs, f"{c['id']}.json").read_text(encoding="utf-8")))
+        else:
+            b = agent.brief(text, title, c.get("url", c.get("file", "")), "Asia/Kolkata", use_model=(mode == "agent"))
         row = score_case(c, b)
         if save_dir:
             Path(save_dir, f"{c['id']}.json").write_text(json.dumps(b.to_dict(), indent=1, ensure_ascii=False), encoding="utf-8")
@@ -58,7 +70,7 @@ def run(cases_path: str, mode: str, out: str | None = None, sleep: float = 6.0,
         row["tool_calls"] = len(b.steps)
         rows.append(row)
         print(json.dumps(row), flush=True)
-        if mode == "agent":
+        if mode == "agent" and not from_briefs:
             time.sleep(sleep)
 
     def acc(key):

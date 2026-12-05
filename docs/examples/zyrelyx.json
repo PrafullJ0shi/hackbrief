@@ -62,18 +62,38 @@
   {
    "tool": "search_page",
    "args": {
-    "words": "submission repository video live URL team fee eligibility deadline"
+    "words": "team participants team size solo members"
    },
    "result": [
-    "Once submissions close, entries move into Judging (Dec 8 – Dec 12, 2026) , where judges independently review codebases, live deployments, and demo videos against the published rubric.",
-    "Once submissions close, entries move into Judging (Dec 8 – Dec 12, 2026) , where judges independently review codebases, live deployments, and demo videos against the published rubric.",
-    "Participants scope their architecture, write and integrate their application code, deploy a working build, record a technical walkthrough, and publish their complete submission on Devpost before the submission deadline closes on Dec 7, 2026."
+    "Team Formation & Limits: Participants may compete individually or in teams of up to 4 members .",
+    "Teams may form before or during Round 1, and all team members must be registered on the Devpost submission.",
+    "Integrity, Fair Play & Code of Conduct: All participants, teammates, and judges must follow Devpost Community Guidelines and maintain respectful, professional conduct across all event spaces."
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "fee free registration cost entry fee"
+   },
+   "result": [
+    "By submitting a project, you grant Zyrelyx a non-exclusive, royalty-free license to display, link to, and feature your project name, team details, written summary, and demo video on Devpost and in official event recaps, galleries, and winner announcements."
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "submit repository video deployment link eligibility who can participate student"
+   },
+   "result": [
+    "Who can participate",
+    "By submitting a project, you grant Zyrelyx a non-exclusive, royalty-free license to display, link to, and feature your project name, team details, written summary, and demo video on Devpost and in official event recaps, galleries, and winner announcements.",
+    "Once submissions close, entries move into Judging (Dec 8 – Dec 12, 2026) , where judges independently review codebases, live deployments, and demo videos against the published rubric."
    ]
   },
   {
    "tool": "find_datetimes",
    "args": {
-    "snippet": "Deadline: Dec 7, 2026 @ 10:30am IST\nRound 1 — Open Global Sprint (Dec 1 – Dec 7, 2026) All building and final project submissions take place during this 7-day window."
+    "snippet": "Deadline: Dec 7, 2026 @ 10:30am IST\nWho can participate\nDecember 07 at 12:00am EST to deadline\nRound 1 — Open Global Sprint (Dec 1 – Dec 7, 2026) All building and final project submissions take place during this 7-day window.\nParticipants scope their architecture, write and integrate their application code, deploy a working build, record a technical walkthrough, and publish their complete submission on Devpost before the submission deadline closes on Dec 7, 2026.\nOnce submissions close, entries move into Judging (Dec 8 – Dec 12, 2026), where judges independently review codebases, live deployments, and demo videos against the published rubric.\nWinners will be announced on Dec 13, 2026."
    },
    "result": [
     {
@@ -84,64 +104,61 @@
      "has_time": true
     },
     {
-     "text": "Dec 1",
-     "start": 66,
-     "local": "2026-12-01 00:00",
-     "tz": null,
-     "has_time": false
+     "text": "December 07 at 12:00am EST",
+     "start": 56,
+     "local": "2026-12-07 00:00",
+     "tz": "EST",
+     "has_time": true
     },
     {
-     "text": "Dec 7, 2026",
-     "start": 74,
-     "local": "2026-12-07 00:00",
+     "text": "Dec 1",
+     "start": 125,
+     "local": "2026-12-01 00:00",
      "tz": null,
      "has_time": false
     }
    ]
   },
   {
-   "tool": "check_quote",
+   "tool": "search_page",
    "args": {
-    "quote": "Participants may compete individually or in teams of up to 4 members ."
+    "words": "eligible open worldwide age country student professional eligibility"
    },
-   "result": true
-  },
-  {
-   "tool": "check_quote",
-   "args": {
-    "quote": "Deadline: Dec 7, 2026 @ 10:30am IST"
-   },
-   "result": true
+   "result": [
+    "Above legal age of majority in country of residence",
+    "Zyrelyx Global AI Hackathon: Architect, deploy, and scale next generation AI agents and autonomous SaaS.",
+    "Architect, deploy, and scale next generation AI agents and autonomous SaaS."
+   ]
   },
   {
    "tool": "search_page",
    "args": {
-    "words": "free entry fee cost registration"
+    "words": "source code repository deploy working build demo video submission requirements"
+   },
+   "result": [
+    "Participants scope their architecture, write and integrate their application code, deploy a working build, record a technical walkthrough, and publish their complete submission on Devpost before the submission deadline closes on Dec 7, 2026.",
+    "Once submissions close, entries move into Judging (Dec 8 – Dec 12, 2026) , where judges independently review codebases, live deployments, and demo videos against the published rubric.",
+    "Participants scope their architecture, write and integrate their application code, deploy a working build, record a technical walkthrough, and publish their complete submission on Devpost before the submission deadline closes on Dec 7, 2026."
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "must be developed during sprint all participants"
+   },
+   "result": [
+    "Original Sprint Work & Disclosure: All core application code, prompts/agent logic, and creative work submitted for this hackathon must be developed during the Dec 1 – Dec 7, 2026 sprint window.",
+    "Round 1 — Open Global Sprint (Dec 1 – Dec 7, 2026) All building and final project submissions take place during this 7-day window.",
+    "Round 1 — Open Global Sprint (Dec 1 – Dec 7, 2026) All building and final project submissions take place during this 7-day window."
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "entry fee cost free paid"
    },
    "result": [
     "By submitting a project, you grant Zyrelyx a non-exclusive, royalty-free license to display, link to, and feature your project name, team details, written summary, and demo video on Devpost and in official event recaps, galleries, and winner announcements."
-   ]
-  },
-  {
-   "tool": "search_page",
-   "args": {
-    "words": "Who can participate eligible eligibility"
-   },
-   "result": [
-    "Who can participate",
-    "Participate in our public hackathons",
-    "Participate in our public hackathons"
-   ]
-  },
-  {
-   "tool": "search_page",
-   "args": {
-    "words": "repository source code deploy technical walkthrough video submission"
-   },
-   "result": [
-    "Participants scope their architecture, write and integrate their application code, deploy a working build, record a technical walkthrough, and publish their complete submission on Devpost before the submission deadline closes on Dec 7, 2026.",
-    "Participants scope their architecture, write and integrate their application code, deploy a working build, record a technical walkthrough, and publish their complete submission on Devpost before the submission deadline closes on Dec 7, 2026.",
-    "Once submissions close, entries move into Judging (Dec 8 – Dec 12, 2026) , where judges independently review codebases, live deployments, and demo videos against the published rubric."
    ]
   }
  ]

@@ -27,58 +27,83 @@
   "verified": false,
   "note": ""
  },
- "deliverables": {},
+ "deliverables": {
+  "video": {
+   "value": true,
+   "quote": "Short Pitch Video or Walkthrough (Optional / Max 60 Seconds): A brief screen-recording explaining how your design works and why you chose your print orientation—or a video of a physical test print if you happen to own a 3D printer.",
+   "verified": true,
+   "note": ""
+  }
+ },
  "eligibility": {
-  "value": "To be eligible for judging, each Devpost project submission must include the following deliverables:",
-  "quote": "To be eligible for judging, each Devpost project submission must include the following deliverables:",
+  "value": "Students ages 13 or older currently enrolled in middle school, high school, or an accredited college or university.",
+  "quote": "Open to all students ages 13 and older who are currently enrolled in middle school, high school, or an accredited college or university.",
   "verified": true,
   "note": ""
  },
- "warnings": [
-  "Model unavailable or gave an unusable answer (model call failed: HTTP 402); rule-based answer shown."
- ],
- "mode": "rules",
- "model": "",
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
  "steps": [
   {
    "tool": "search_page",
    "args": {
-    "words": "fee cost free entry paid submit project submission repository video demo eligibility team maximum"
+    "words": "submission deadline team members fee registration open all students deliverables"
    },
    "result": [
-    "To be eligible for judging, each Devpost project submission must include the following deliverables:",
-    "Project and Submission Requirements",
-    "Projects"
+    "Open to all students ages 13 and older who are currently enrolled in middle school, high school, or an accredited college or university.",
+    "Participants may compete individually or in teams of up to 3 members.",
+    "All eligible submissions will be evaluated by our judging panel following the submission deadline based on the following four equally weighted criteria (25% each):"
    ]
   },
   {
    "tool": "find_datetimes",
    "args": {
-    "snippet": "Deadline: Dec 7, 2026 @ 3:00am EST\nSecret Theme Reveal (on Discord) and Hacking Period Begins: Friday, December 4, 2026, at 12:00 AM PST\nSubmission Deadline: Sunday, December 6, 2026, at 11:59 PM PST\nJudging Period: Monday, December 7, 2026, at 12:00 AM PST – Tuesday, December 8, 2026, at 5:00 PM PST\nWinners Announced: Tuesday, December 8, 2026, at 6:00 PM PST"
+    "snippet": "Submission Deadline: Sunday, December 6, 2026, at 11:59 PM PST"
    },
    "result": [
     {
-     "text": "Dec 7, 2026 @ 3:00am EST",
-     "start": 10,
-     "local": "2026-12-07 03:00",
-     "tz": "EST",
-     "has_time": true
-    },
-    {
-     "text": "December 4, 2026, at 12:00 AM PST",
-     "start": 103,
-     "local": "2026-12-04 00:00",
-     "tz": "PST",
-     "has_time": true
-    },
-    {
      "text": "December 6, 2026, at 11:59 PM PST",
-     "start": 166,
+     "start": 29,
      "local": "2026-12-06 23:59",
      "tz": "PST",
      "has_time": true
     }
    ]
+  },
+  {
+   "tool": "convert_timezone",
+   "args": {
+    "local": "2026-12-06 23:59",
+    "tz": "PST"
+   },
+   "result": {
+    "input": "2026-12-06 23:59 PST",
+    "output": "2026-12-07 13:29",
+    "zone": "Asia/Kolkata",
+    "utc": "2026-12-07T07:59Z"
+   }
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Submission Deadline: Sunday, December 6, 2026, at 11:59 PM PST"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Participants may compete individually or in teams of up to 3 members."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Short Pitch Video or Walkthrough (Optional / Max 60 Seconds): A brief screen-recording explaining how your design works and why you chose your print orientation—or a video of a physical test print if you happen to own a 3D printer."
+   },
+   "result": true
   }
  ]
 }
