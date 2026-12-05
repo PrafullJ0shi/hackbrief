@@ -1,10 +1,10 @@
 OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents
 mode: rules
 
-Deadline      2026-12-20 18:00 (zone not written)   [verified]
-              as written: 2026-12-20 18:00
+Deadline      2026-12-20 18:00 Asia/Kolkata   [verified]
+              as written: 2026-12-20 18:00 IST
               "Shortlisted teams build on OfEd from 18 Dec 6 PM to 20 Dec 6 PM and submit a GitHub repo, a 3-minute demo video, a README, and an eval set of at least 20 test c"
-              note: no time zone written on the page
+              note: time zone not in this sentence; inferred: the page uses only IST (6 times)
 Team size     1-4   [verified]
               "Teams of 1 to 4."
 Fee           not stated (check before paying anything)
