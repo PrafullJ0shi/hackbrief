@@ -1,0 +1,110 @@
+{
+ "title": "Odisha Energy Innovation Challenge & Hackathon 2027",
+ "url": "https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876",
+ "deadline": {
+  "value": {
+   "local": "2027-01-03 00:00",
+   "tz": null,
+   "converted": null,
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Stage 2 - Build : Develop, train and demonstrate a working prototype, 16 December 2026 to 3 January 2027",
+  "verified": true,
+  "note": "no time zone written on the page"
+ },
+ "team": {
+  "value": {
+   "min": 1,
+   "max": 5
+  },
+  "quote": "Teams of 1-5 members",
+  "verified": true,
+  "note": ""
+ },
+ "fee": {
+  "value": "free",
+  "quote": "Free to participate",
+  "verified": true,
+  "note": ""
+ },
+ "deliverables": {},
+ "eligibility": {
+  "value": "Open to students, startups, companies, researchers and professionals",
+  "quote": "Open to students, startups, companies, researchers and professionals",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "submission deadline Stage Build Finals Teams Free participate deliverables eligibility"
+   },
+   "result": [
+    "Stage 2 - Build : Develop, train and demonstrate a working prototype, 16 December 2026 to 3 January 2027",
+    "Finals : Shortlisted teams present live online demos, 4-5 January 2027",
+    "Free to participate"
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Stage 1 - Concept : Choose your challenge and submit your concept pitch by 15 December 2026\nStage 2 - Build : Develop, train and demonstrate a working prototype, 16 December 2026 to 3 January 2027\nFinals : Shortlisted teams present live online demos, 4-5 January 2027\nAwards : Winners announced on 6 January 2027 and felicitated on Summit Day, 9 January 2027, in Bhubaneswar\nRegistration Deadline: 15 December 2026"
+   },
+   "result": [
+    {
+     "text": "15 December 2026",
+     "start": 75,
+     "local": "2026-12-15 00:00",
+     "tz": null,
+     "has_time": false
+    },
+    {
+     "text": "16 December 2026",
+     "start": 162,
+     "local": "2026-12-16 00:00",
+     "tz": null,
+     "has_time": false
+    },
+    {
+     "text": "3 January 2027",
+     "start": 182,
+     "local": "2027-01-03 00:00",
+     "tz": null,
+     "has_time": false
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Stage 2 - Build : Develop, train and demonstrate a working prototype, 16 December 2026 to 3 January 2027"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Teams of 1-5 members"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Free to participate"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Open to students, startups, companies, researchers and professionals"
+   },
+   "result": true
+  }
+ ]
+}

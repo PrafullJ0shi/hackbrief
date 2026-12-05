@@ -1,0 +1,123 @@
+{
+ "title": "CodeEncoders India 2026 — National Hackathon",
+ "url": "https://unstop.com/hackathons/codeencoders-india-2026-national-hackathon-wecodecoders-1823739",
+ "deadline": {
+  "value": {
+   "local": "2026-12-18 10:01",
+   "tz": "+05:30",
+   "converted": "2026-12-18 10:01",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Round: Round 3: Final Product Improvement. Starts 2026-12-16T10:00:00+05:30. Ends 2026-12-18T10:01:00+05:30.",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": {
+   "min": 1,
+   "max": 6
+  },
+  "quote": "Team size: 1–6 members",
+  "verified": true,
+  "note": ""
+ },
+ "fee": {
+  "value": "paid",
+  "quote": "Note: Teams selected for Round 3 pay a participation fee of ₹399 per team — one payment for the whole team, not one each.",
+  "verified": true,
+  "note": ""
+ },
+ "deliverables": {
+  "pdf_or_document": {
+   "value": true,
+   "quote": "Teams must submit their updated project PDF, working project link and source-code repository.",
+   "verified": true,
+   "note": ""
+  },
+  "repo": {
+   "value": true,
+   "quote": "Teams must submit their updated project PDF, working project link and source-code repository.",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "Round 2 is limited to Round 1 qualifiers.",
+  "quote": "Eligible Teams: Round 1 qualifiers only",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "final submission deadline team size registration fee eligible Teams round PDF repository working link participation fee AI"
+   },
+   "result": [
+    "Teams must submit their updated project PDF, working project link and source-code repository.",
+    "Note: Teams selected for Round 3 pay a participation fee of ₹399 per team — one payment for the whole team, not one each.",
+    "Round 1 is the entry stage of the hackathon, where teams present their proposed solution through a structured PDF."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Round: Round - 1 - CodeEncoders Hackathon. Starts 2026-12-08T10:00:31+05:30. Ends 2026-12-09T18:00:31+05:30.\nRound 2: Functional Product Development. Starts 2026-12-10T10:00:00+05:30. Ends 2026-12-13T10:00:00+05:30.\nRound 3: Final Product Improvement. Starts 2026-12-16T10:00:00+05:30. Ends 2026-12-18T10:01:00+05:30."
+   },
+   "result": [
+    {
+     "text": "2026-12-08T10:00:31+05:30",
+     "start": 50,
+     "local": "2026-12-08 10:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-09T18:00:31+05:30",
+     "start": 82,
+     "local": "2026-12-09 18:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-10T10:00:00+05:30",
+     "start": 157,
+     "local": "2026-12-10 10:00",
+     "tz": "+05:30",
+     "has_time": true
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Round: Round 3: Final Product Improvement. Starts 2026-12-16T10:00:00+05:30. Ends 2026-12-18T10:01:00+05:30."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Team size: 1–6 members"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Registration fee:  free"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Teams must submit their updated project PDF, working project link and source-code repository."
+   },
+   "result": true
+  }
+ ]
+}

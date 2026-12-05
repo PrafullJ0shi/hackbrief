@@ -1,0 +1,135 @@
+{
+ "title": "STEM For Tomorrow",
+ "url": "https://stem-for-tomorrow.devpost.com/",
+ "deadline": {
+  "value": {
+   "local": "2026-12-18 23:59",
+   "tz": "PST",
+   "converted": "2026-12-19 13:29",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Submission Deadline: December 18, 2026, at 11:59 PM PST.",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": {
+   "min": 1,
+   "max": 4
+  },
+  "quote": "Participate individually or form a team of up to four members.",
+  "verified": true,
+  "note": "rule-based value (model answer failed the check)"
+ },
+ "fee": {
+  "value": "free",
+  "quote": "Participation is completely free, and students of all experience levels are encouraged to join.",
+  "verified": true,
+  "note": ""
+ },
+ "deliverables": {
+  "repo": {
+   "value": true,
+   "quote": "Source Code or Project Files: Include a GitHub repository or another accessible link containing the relevant project materials.",
+   "verified": true,
+   "note": ""
+  },
+  "video": {
+   "value": true,
+   "quote": "Demo Video: A 2–5 minute video demonstrating your project and explaining its functionality.",
+   "verified": true,
+   "note": ""
+  },
+  "live_link": {
+   "value": true,
+   "quote": "Project Demonstration: Provide screenshots, a working prototype, or a live demonstration.",
+   "verified": true,
+   "note": ""
+  },
+  "pdf_or_document": {
+   "value": true,
+   "quote": "Evaluates the clarity, organization, and professionalism of the project submission, including its description, demonstration video, technical documentation, and explanation of results.",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "Open to students worldwide, subject to applicable laws and Devpost's eligibility requirements.",
+  "quote": "The hackathon is open to students worldwide, subject to applicable laws and Devpost's eligibility requirements.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "deadline submission December team participants free eligibility repository video"
+   },
+   "result": [
+    "Submission Deadline: December 18, 2026, at 11:59 PM PST.",
+    "December 19 at 3:00am EST to deadline",
+    "All submissions must be completed by December 18, 2026, at 11:59 PM PST."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Submission Deadline: December 18, 2026, at 11:59 PM PST.\nAll submissions must be completed by December 18, 2026, at 11:59 PM PST.\nDeadline: Dec 19, 2026 @ 12:00am PST"
+   },
+   "result": [
+    {
+     "text": "December 18, 2026, at 11:59 PM PST",
+     "start": 21,
+     "local": "2026-12-18 23:59",
+     "tz": "PST",
+     "has_time": true
+    },
+    {
+     "text": "December 18, 2026, at 11:59 PM PST",
+     "start": 94,
+     "local": "2026-12-18 23:59",
+     "tz": "PST",
+     "has_time": true
+    },
+    {
+     "text": "Dec 19, 2026 @ 12:00am PST",
+     "start": 140,
+     "local": "2026-12-19 00:00",
+     "tz": "PST",
+     "has_time": true
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Submission Deadline: December 18, 2026, at 11:59 PM PST."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Participate individually or form a team of up to four members."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Participation is completely free, and students of all experience levels are encouraged to join."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Source Code or Project Files: Include a GitHub repository or another accessible link containing the relevant project materials."
+   },
+   "result": true
+  }
+ ]
+}

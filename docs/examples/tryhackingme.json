@@ -1,0 +1,116 @@
+{
+ "title": "TryHackingMe Hackathon",
+ "url": "https://unstop.com/hackathons/tryhackingme-hackathon-buildx-1826567",
+ "deadline": {
+  "value": {
+   "local": "2026-12-19 10:01",
+   "tz": "+05:30",
+   "converted": "2026-12-19 10:01",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Ends 2026-12-19T10:01:00+05:30.",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": {
+   "min": 1,
+   "max": 4
+  },
+  "quote": "Team size: 1–4 members",
+  "verified": true,
+  "note": ""
+ },
+ "fee": {
+  "value": "paid",
+  "quote": "Note: Teams selected for Round 3 pay a participation fee of ₹399 per team — one payment for the whole team, not one each.",
+  "verified": true,
+  "note": ""
+ },
+ "deliverables": {
+  "pdf_or_document": {
+   "value": true,
+   "quote": "Teams must submit their updated project PDF, working project link and source-code repository.",
+   "verified": true,
+   "note": ""
+  },
+  "repo": {
+   "value": true,
+   "quote": "Teams must submit their updated project PDF, working project link and source-code repository.",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "Open to students, developers, designers and technology enthusiasts across India.",
+  "quote": "Open to students, developers, designers and technology enthusiasts across India.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "Round 3 Ends 2026-12-19 submission team size fee deliver submit"
+   },
+   "result": [
+    "Teams must complete their core features, resolve major issues and deliver the three improvements promised during Round 2.",
+    "Note: Teams selected for Round 3 pay a participation fee of ₹399 per team — one payment for the whole team, not one each.",
+    "Ends 2026-12-09T18:00:56+05:30."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Round: Round 3: Final Product Improvement. Starts 2026-12-16T10:00:00+05:30. Ends 2026-12-19T10:01:00+05:30. Teams must complete their core features, resolve major issues and deliver the three improvements promised during Round 2. The final submission should demonstrate a stable, original and practically useful product."
+   },
+   "result": [
+    {
+     "text": "2026-12-16T10:00:00+05:30",
+     "start": 50,
+     "local": "2026-12-16 10:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-19T10:01:00+05:30",
+     "start": 82,
+     "local": "2026-12-19 10:01",
+     "tz": "+05:30",
+     "has_time": true
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Ends 2026-12-19T10:01:00+05:30."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Team size: 1–4 members"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Registration Fee: Free"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Teams must submit their updated project PDF, working project link and source-code repository."
+   },
+   "result": true
+  }
+ ]
+}

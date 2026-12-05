@@ -1,0 +1,128 @@
+{
+ "title": "AccessED Hacks",
+ "url": "https://accessed-hacks.devpost.com/",
+ "deadline": {
+  "value": {
+   "local": "2026-12-20 17:00",
+   "tz": "EST",
+   "converted": "2026-12-21 03:30",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Deadline: Dec 20, 2026 @ 5:00pm EST",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "fee": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "deliverables": {
+  "video": {
+   "value": true,
+   "quote": "Something to evaluate: provide a working demo link, downloadable build, or recorded walkthrough of core functionality.",
+   "verified": true,
+   "note": ""
+  },
+  "live_link": {
+   "value": true,
+   "quote": "Something to evaluate: provide a working demo link, downloadable build, or recorded walkthrough of core functionality.",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "This online event is for eligible students above the legal age of majority in their country of residence.",
+  "quote": "This online event is for eligible students above the legal age of majority in their country of residence.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [
+  "Model unavailable or gave an unusable answer (model call failed: HTTP 402); rule-based answer shown."
+ ],
+ "mode": "rules",
+ "model": "",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "deadline final submission November 20 team members fee cost video source code project files eligible students legal age"
+   },
+   "result": [
+    "This online event is for eligible students above the legal age of majority in their country of residence.",
+    "Transparent credits: link source code or project files where possible, and disclose libraries, datasets, assets, AI assistance, and pre-existing work.",
+    "Entrants must be students at a recognized educational institution, above the legal age of majority in their country of residence, and eligible under the geographic requirements displayed on this site."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Build tools that open more of them—across language, ability, connectivity, and cost.\nWho can participate\nDecember 20 at 5:00pm EST to deadline\nDeadline: Dec 20, 2026 @ 5:00pm EST\nBuild your event contribution during October 17–November 20, 2026; clearly identify any pre-existing foundation.\nSubmit one final entry per project by November 20 at 5:00 PM Eastern Time.\nBuild from October 17, 2026 at 12:00 AM until November 20 at 5:00 PM Eastern Time.\nEntrants must be students at a recognized educational institution, above the legal age of majority in their country of residence, and eligible under the geographic requirements displayed on this site."
+   },
+   "result": [
+    {
+     "text": "December 20 at 5:00pm EST",
+     "start": 105,
+     "local": "2026-12-20 17:00",
+     "tz": "EST",
+     "has_time": true
+    },
+    {
+     "text": "Dec 20, 2026 @ 5:00pm EST",
+     "start": 153,
+     "local": "2026-12-20 17:00",
+     "tz": "EST",
+     "has_time": true
+    },
+    {
+     "text": "October 17",
+     "start": 216,
+     "local": "2026-10-17 00:00",
+     "tz": null,
+     "has_time": false
+    }
+   ]
+  },
+  {
+   "tool": "convert_timezone",
+   "args": {
+    "local": "2026-11-20 17:00",
+    "tz": "Eastern"
+   },
+   "result": {
+    "input": "2026-11-20 17:00 Eastern",
+    "output": "2026-11-21 03:30",
+    "zone": "Asia/Kolkata",
+    "utc": "2026-11-20T22:00Z"
+   }
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Submit one final entry per project by November 20 at 5:00 PM Eastern Time."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Solo and team entries are allowed; all team members must be eligible."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "A short 2–3 minute demo video is encouraged, but optional; if used, provide captions or a transcript where possible."
+   },
+   "result": true
+  }
+ ]
+}

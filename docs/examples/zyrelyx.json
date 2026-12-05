@@ -17,7 +17,7 @@
    "min": 1,
    "max": 4
   },
-  "quote": "Team Formation & Limits: Participants may compete individually or in teams of up to 4 members .",
+  "quote": "Participants may compete individually or in teams of up to 4 members.",
   "verified": true,
   "note": ""
  },
@@ -28,9 +28,15 @@
   "note": ""
  },
  "deliverables": {
+  "repo": {
+   "value": true,
+   "quote": "End-to-End Execution: A live deployment paired with clean, well-structured source code carries far more weight than unverified claims or mockups.",
+   "verified": true,
+   "note": ""
+  },
   "video": {
    "value": true,
-   "quote": "Participants scope their architecture, write and integrate their application code, deploy a working build, record a technical walkthrough, and publish their complete submission on Devpost before the submission deadline closes on Dec 7, 2026.",
+   "quote": "Clear Technical Communication: A concise architecture explanation and a focused video demo that shows the system actually running.",
    "verified": true,
    "note": ""
   },
@@ -39,25 +45,17 @@
    "quote": "Once submissions close, entries move into Judging (Dec 8 – Dec 12, 2026) , where judges independently review codebases, live deployments, and demo videos against the published rubric.",
    "verified": true,
    "note": ""
-  },
-  "repo": {
-   "value": true,
-   "quote": "You may use existing open-source libraries, frameworks, public APIs, pre-trained foundation models, and starter templates, provided all third-party components and external code are properly credited and disclosed in your repository and submission.",
-   "verified": true,
-   "note": ""
   }
  },
  "eligibility": {
-  "value": null,
-  "quote": "",
-  "verified": false,
+  "value": "Must be above the legal age of majority in their country of residence.",
+  "quote": "Above legal age of majority in country of residence",
+  "verified": true,
   "note": ""
  },
- "warnings": [
-  "Model unavailable or gave an unusable answer (model call failed: HTTP 413); rule-based answer shown."
- ],
- "mode": "rules",
- "model": "",
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
  "steps": [
   {
    "tool": "search_page",

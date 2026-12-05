@@ -1,0 +1,129 @@
+{
+ "title": "Innovate for Impact",
+ "url": "https://innovate-for-impact-32265.devpost.com/",
+ "deadline": {
+  "value": {
+   "local": "2026-12-18 00:00",
+   "tz": "PST",
+   "converted": "2026-12-18 13:30",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Deadline: Dec 18, 2026 @ 12:00am PST",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": {
+   "min": 1,
+   "max": 4
+  },
+  "quote": "Participate individually or form a team of up to four members.",
+  "verified": true,
+  "note": "rule-based value (model answer failed the check)"
+ },
+ "fee": {
+  "value": "free",
+  "quote": "Participation is completely free, and students of all experience levels are welcome.",
+  "verified": true,
+  "note": ""
+ },
+ "deliverables": {
+  "repo": {
+   "value": true,
+   "quote": "Source Code or Project Files: Include an accessible GitHub repository or relevant project materials.",
+   "verified": true,
+   "note": ""
+  },
+  "video": {
+   "value": true,
+   "quote": "Demo Video: A 2–5 minute video demonstrating your solution.",
+   "verified": true,
+   "note": ""
+  },
+  "pdf_or_document": {
+   "value": true,
+   "quote": "Evaluates the clarity, organization, and professionalism of the submission, including the project description, demonstration video, technical documentation, and explanation of potential impact.",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "Open to students worldwide, subject to applicable laws and Devpost eligibility requirements.",
+  "quote": "Open to students worldwide, subject to applicable laws and Devpost eligibility requirements.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "Deadline submission deadline source code demo video team fee eligibility"
+   },
+   "result": [
+    "Submit your completed project before the official submission deadline.",
+    "All projects must contain meaningful original work completed during the official hackathon period and must be submitted through Devpost before the submission deadline.",
+    "Evaluates the clarity, organization, and professionalism of the submission, including the project description, demonstration video, technical documentation, and explanation of potential impact."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Deadline: Dec 18, 2026 @ 12:00am PST\nDecember 18 at 3:00am EST to deadline\nDeadline: Dec 18, 2026 @ 12:00am PST"
+   },
+   "result": [
+    {
+     "text": "Dec 18, 2026 @ 12:00am PST",
+     "start": 10,
+     "local": "2026-12-18 00:00",
+     "tz": "PST",
+     "has_time": true
+    },
+    {
+     "text": "12:00am PST\nDecember 18",
+     "start": 25,
+     "local": "2026-12-18 00:00",
+     "tz": "PST",
+     "has_time": true
+    },
+    {
+     "text": "Dec 18, 2026 @ 12:00am PST",
+     "start": 85,
+     "local": "2026-12-18 00:00",
+     "tz": "PST",
+     "has_time": true
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Deadline: Dec 18, 2026 @ 12:00am PST"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Participate individually or form a team of up to four members."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Participation is completely free, and students of all experience levels are welcome."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Source Code or Project Files: Include an accessible GitHub repository or relevant project materials."
+   },
+   "result": true
+  }
+ ]
+}

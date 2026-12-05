@@ -25,21 +25,21 @@
   "note": ""
  },
  "deliverables": {
-  "live_link": {
+  "repo": {
    "value": true,
-   "quote": "Projects that are not fully deployed may still be submitted, provided that their current implementation and working capabilities are clearly demonstrated.",
+   "quote": "For projects involving software development, participants are encouraged to provide a publicly accessible GitHub repository or another suitable source-code repository.",
    "verified": true,
    "note": ""
   },
   "video": {
    "value": true,
-   "quote": "A demonstration video.",
+   "quote": "Participants are encouraged to include a short demonstration video explaining their project.",
    "verified": true,
    "note": ""
   },
-  "repo": {
+  "live_link": {
    "value": true,
-   "quote": "For projects involving software development, participants are encouraged to provide a publicly accessible GitHub repository or another suitable source-code repository.",
+   "quote": "Projects that are not fully deployed may still be submitted, provided that their current implementation and working capabilities are clearly demonstrated.",
    "verified": true,
    "note": ""
   },
@@ -51,7 +51,7 @@
   }
  },
  "eligibility": {
-  "value": "Open to individuals enthusiastic about creating, experimenting, and solving problems, including students, developers, designers, researchers, technology enthusiasts, independent innovators, and interd",
+  "value": "Open to individuals enthusiastic about creating, experimenting, and solving problems; students, developers, designers, researchers, technology enthusiasts, independent innovators, and interdisciplinar",
   "quote": "The hackathon is open to individuals who are enthusiastic about creating, experimenting, and solving problems.",
   "verified": true,
   "note": ""

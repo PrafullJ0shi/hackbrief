@@ -10,7 +10,7 @@
   },
   "quote": "Deadline: Dec 7, 2026 @ 5:00pm EST",
   "verified": true,
-  "note": "rule-based value (model answer failed the check)"
+  "note": ""
  },
  "team": {
   "value": null,
@@ -25,15 +25,15 @@
   "note": ""
  },
  "deliverables": {
-  "video": {
+  "repo": {
    "value": true,
-   "quote": "A demo video , public on YouTube, that shows your Lens working.",
+   "quote": "Your repo should include the planning docs the skill pack writes to the devpost folder.",
    "verified": true,
    "note": ""
   },
-  "repo": {
+  "video": {
    "value": true,
-   "quote": "A repo on GitHub, GitLab, or Bitbucket.",
+   "quote": "Include a screen recording of the Lens Studio preview that shows what it's like to use this app in SPECS.",
    "verified": true,
    "note": ""
   },
@@ -57,14 +57,16 @@
   }
  },
  "eligibility": {
-  "value": "Individuals must be at least the age of majority where they reside; teams of eligible individuals and organizations may also participate.",
-  "quote": "Individuals who are at least the age of majority where they reside as of the time of entry (\"Eligible Individuals\");",
+  "value": "Everyone who submits an eligible project gets a Devpost Learn badge and a special role in the Devpost Discord.",
+  "quote": "Everyone who submits an eligible project gets a Devpost Learn badge and a special role in the Devpost Discord.",
   "verified": true,
   "note": ""
  },
- "warnings": [],
- "mode": "agent",
- "model": "gpt-6-luna-classic",
+ "warnings": [
+  "Model unavailable or gave an unusable answer (Extra data: line 1 column 633 (char 632)); rule-based answer shown."
+ ],
+ "mode": "rules",
+ "model": "",
  "steps": [
   {
    "tool": "search_page",
@@ -127,47 +129,6 @@
     "Provide a URL to your code repository for judging and testing on either GitHub, GitLab or Bitbucket.",
     "A private repo must be on GitHub or GitLab and shared with [email protected] and [email protected] before the deadline."
    ]
-  },
-  {
-   "tool": "convert_timezone",
-   "args": {
-    "local": "2026-12-07 17:00",
-    "tz": "EST"
-   },
-   "result": {
-    "input": "2026-12-07 17:00 EST",
-    "output": "2026-12-08 03:30",
-    "zone": "Asia/Kolkata",
-    "utc": "2026-12-07T22:00Z"
-   }
-  },
-  {
-   "tool": "check_quote",
-   "args": {
-    "quote": "Deadline: Dec 7, 2026 @ 5:00pm EST"
-   },
-   "result": true
-  },
-  {
-   "tool": "check_quote",
-   "args": {
-    "quote": "A demo video , public on YouTube, that shows your Lens working."
-   },
-   "result": true
-  },
-  {
-   "tool": "check_quote",
-   "args": {
-    "quote": "A repo on GitHub, GitLab, or Bitbucket."
-   },
-   "result": true
-  },
-  {
-   "tool": "check_quote",
-   "args": {
-    "quote": "Individuals who are at least the age of majority where they reside as of the time of entry (\"Eligible Individuals\");"
-   },
-   "result": true
   }
  ]
 }

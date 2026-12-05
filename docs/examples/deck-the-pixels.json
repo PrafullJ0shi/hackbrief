@@ -13,9 +13,12 @@
   "note": ""
  },
  "team": {
-  "value": null,
-  "quote": "",
-  "verified": false,
+  "value": {
+   "min": 1,
+   "max": 1
+  },
+  "quote": "Project Team : Projects must be submitted by individuals.",
+  "verified": true,
   "note": ""
  },
  "fee": {
@@ -27,7 +30,7 @@
  "deliverables": {
   "video": {
    "value": true,
-   "quote": "Optional: Include a demonstration video of your Project.",
+   "quote": "It must conform to the technical requirements set forth on the Contest site, including that the Submission must be uploaded to and made publicly visible on YouTube or Vimeo, and a link to the video must be provided on the Submission form on the Contest Site.",
    "verified": true,
    "note": ""
   },
@@ -45,16 +48,14 @@
   }
  },
  "eligibility": {
-  "value": "CONTEST IS OPEN TO EVERYONE EXCEPT FOR RESIDENTS OF AFGHANISTAN, ANTARCTICA, CHINA, DJIBOUTI, IRAQ, KAZAKHSTAN, SOMALIA, VENEZUELA, WESTERN SAHARA, ITALY, BRAZIL, QUEBEC, CUBA, IRAN, SYRIA, NORTH KORE",
-  "quote": "CONTEST IS OPEN TO EVERYONE EXCEPT FOR RESIDENTS OF AFGHANISTAN, ANTARCTICA, CHINA, DJIBOUTI, IRAQ, KAZAKHSTAN, SOMALIA, VENEZUELA, WESTERN SAHARA, ITALY, BRAZIL, QUEBEC, CUBA, IRAN, SYRIA, NORTH KOREA, SUDAN, BELARUS, RUSSIA, VIETNAM, AND THE CRIMEA, DONETSK, AND LUHANSK REGIONS OF UKRAINE, OR AS L",
+  "value": "Entrants must be above the age of majority in their jurisdiction (at least 20 in Taiwan), satisfy the listed country and sanctions restrictions, and have Internet access as of November 10, 2026; Conte",
+  "quote": "To be eligible to enter the Contest, you must: (1) be above the age of majority in the country, state, province or jurisdiction of residence (or at least twenty years old in Taiwan) at the time of entry; (2) not be a resident of Italy, Brazil, Quebec, Crimea, Cuba, Iran, Syria, North Korea, Sudan, Belarus, Russia or the Crimea, Donetsk, and Luhansk regions of Ukraine, or Afghanistan, Antarctica, China, Djibouti, Iraq, Kazakhstan, Somalia, Venezuela, Vietnam, Western Sahara, and any other country designated by the United States Treasury's Office of Foreign Assets Control to be subject to economic and trade sanctions; (3) not be a party identified on OFAC’s Specially Designated Nationals and Blocked Person list or the Department of Commerce Denied Persons, Entities or Unverified lists; and (4) have access to the Internet as of November 10, 2026.",
   "verified": true,
   "note": ""
  },
- "warnings": [
-  "Model unavailable or gave an unusable answer (model call failed: HTTP 413); rule-based answer shown."
- ],
- "mode": "rules",
- "model": "",
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
  "steps": [
   {
    "tool": "search_page",
@@ -144,13 +145,6 @@
    "tool": "check_quote",
    "args": {
     "quote": "Deadline: Dec 7, 2026 @ 4:00pm EST"
-   },
-   "result": true
-  },
-  {
-   "tool": "check_quote",
-   "args": {
-    "quote": "Project Team : Projects must be submitted by individuals."
    },
    "result": true
   }

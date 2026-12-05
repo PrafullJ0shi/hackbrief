@@ -1,0 +1,114 @@
+{
+ "title": "Global Perceive Drawing Challenge  ",
+ "url": "https://perceive-drawing-challenge.devpost.com/",
+ "deadline": {
+  "value": {
+   "local": "2026-12-19 23:59",
+   "tz": "PST",
+   "converted": "2026-12-20 13:29",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Submission Deadline: December 19, 2026, at 11:59 PM PST",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "fee": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "deliverables": {
+  "video": {
+   "value": true,
+   "quote": "Screen Recording: A video recording of your creative process using Perceive, limited to five minutes or less.",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "Open to anyone aged 13 or older; participants must submit original artwork created using the Perceive web app and follow the challenge requirements.",
+  "quote": "The Perceive Art Challenge is open to anyone aged 13 or older .",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "team size fee prizes submit final artwork screen recording deadline eligibility fee entry"
+   },
+   "result": [
+    "Submit your final artwork and screen recording through our official submission form linked below.",
+    "By submitting, participants acknowledge that their artwork and screen recording may be publicly featured by Perceive as part of the challenge, submission showcases, and related promotional content.",
+    "Participants may also submit their artwork on Devpost to showcase their creation, but submitting through Devpost alone does not constitute an official entry."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Deadline: Dec 19, 2026 @ 11:45pm PST\nSubmission Deadline: December 19, 2026, at 11:59 PM PST\nWinner Announcement: Late December 2026"
+   },
+   "result": [
+    {
+     "text": "Dec 19, 2026 @ 11:45pm PST",
+     "start": 10,
+     "local": "2026-12-19 23:45",
+     "tz": "PST",
+     "has_time": true
+    },
+    {
+     "text": "December 19, 2026, at 11:59 PM PST",
+     "start": 58,
+     "local": "2026-12-19 23:59",
+     "tz": "PST",
+     "has_time": true
+    },
+    {
+     "text": "December 20",
+     "start": 119,
+     "local": "2026-12-20 00:00",
+     "tz": null,
+     "has_time": false
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Submission Deadline: December 19, 2026, at 11:59 PM PST"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "A high-resolution image of the final artwork must be submitted."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Screen Recording: A video recording of your creative process using Perceive, limited to five minutes or less."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "The Perceive Art Challenge is open to anyone aged 13 or older ."
+   },
+   "result": true
+  }
+ ]
+}

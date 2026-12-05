@@ -1,0 +1,119 @@
+{
+ "title": "Adaptics - Open Innovation Hackathon",
+ "url": "https://unstop.com/hackathons/adaptics-open-innovation-hackathon-makers-need-more-mnm-1823604",
+ "deadline": {
+  "value": {
+   "local": "2026-12-21 17:00",
+   "tz": "+05:30",
+   "converted": "2026-12-21 17:00",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Round: R2: Prototype Submission. Starts 2026-12-20T21:00:00+05:30. Ends 2026-12-21T17:00:00+05:30.",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "fee": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "deliverables": {
+  "repo": {
+   "value": true,
+   "quote": "The submissions includes a github repo URL, Linkedin post showcasing the project with @mnm tagged, a deployed URL.",
+   "verified": true,
+   "note": ""
+  },
+  "live_link": {
+   "value": true,
+   "quote": "The submissions includes a github repo URL, Linkedin post showcasing the project with @mnm tagged, a deployed URL.",
+   "verified": true,
+   "note": ""
+  },
+  "deck": {
+   "value": true,
+   "quote": "Submit your idea and proposed solution through a ppt presentation.",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "team size eligibility free fee registration submission github deployed URL LinkedIn presentation PowerPoint deadline"
+   },
+   "result": [
+    "The submissions includes a github repo URL, Linkedin post showcasing the project with @mnm tagged, a deployed URL.",
+    "Round 1 – Idea Presentation: Participants submit a PowerPoint presentation outlining the problem they aim to solve, their proposed solution, its innovation and potential impact.",
+    "Round: R1: PPT Submission Round."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Round: R2: Prototype Submission. Starts 2026-12-20T21:00:00+05:30. Ends 2026-12-21T17:00:00+05:30. Submit a working prototype of your proposed solution. The submissions includes a github repo URL, Linkedin post showcasing the project with @mnm tagged, a deployed URL.\nRound: Finale Round. Starts 2026-12-22T17:00:00+05:30. Ends 2026-12-22T23:59:00+05:30. All the selected candidates from R2 will pitch their projects infront of the jury."
+   },
+   "result": [
+    {
+     "text": "2026-12-20T21:00:00+05:30",
+     "start": 40,
+     "local": "2026-12-20 21:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-21T17:00:00+05:30",
+     "start": 72,
+     "local": "2026-12-21 17:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-22T17:00:00+05:30",
+     "start": 296,
+     "local": "2026-12-22 17:00",
+     "tz": "+05:30",
+     "has_time": true
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Round: R2: Prototype Submission. Starts 2026-12-20T21:00:00+05:30. Ends 2026-12-21T17:00:00+05:30."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "The submissions includes a github repo URL, Linkedin post showcasing the project with @mnm tagged, a deployed URL."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Submit your idea and proposed solution through a ppt presentation."
+   },
+   "result": true
+  }
+ ]
+}

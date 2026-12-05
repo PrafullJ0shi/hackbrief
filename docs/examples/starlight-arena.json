@@ -1,0 +1,105 @@
+{
+ "title": "Starlight Arena - AI Red Teaming Competition",
+ "url": "https://unstop.com/hackathons/starlight-arena-ai-red-teaming-competition-starlight-arena-parsewave-ai-1824394",
+ "deadline": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "team": {
+  "value": {
+   "min": 1,
+   "max": 1
+  },
+  "quote": "Individual participation, no teams.",
+  "verified": true,
+  "note": ""
+ },
+ "fee": {
+  "value": "free",
+  "quote": "Entry Fee: Free",
+  "verified": true,
+  "note": ""
+ },
+ "deliverables": {},
+ "eligibility": {
+  "value": "Open to everyone, including students, working professionals, developers, and researchers; no security or coding background is needed.",
+  "quote": "Open to everyone: students, working professionals, developers and researchers.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "December 14 submit deadline final submission deliverables team Entry Fee"
+   },
+   "result": [
+    "Entry Fee: Free",
+    "Starlight Arena - AI Red Teaming Competition",
+    "Starlight Arena - AI Red Teaming Competition"
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Dates: November 24 to December 14. Start attacking the agents and climb the leaderboard before December 14."
+   },
+   "result": [
+    {
+     "text": "November 24",
+     "start": 7,
+     "local": "2026-11-24 00:00",
+     "tz": null,
+     "has_time": false
+    },
+    {
+     "text": "December 14",
+     "start": 22,
+     "local": "2026-12-14 00:00",
+     "tz": null,
+     "has_time": false
+    },
+    {
+     "text": "December 14",
+     "start": 95,
+     "local": "2026-12-14 00:00",
+     "tz": null,
+     "has_time": false
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Start attacking the agents and climb the leaderboard before December 14."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Individual participation, no teams."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Entry Fee: Free"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Open to everyone: students, working professionals, developers and researchers."
+   },
+   "result": true
+  }
+ ]
+}

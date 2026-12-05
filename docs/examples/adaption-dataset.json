@@ -1,0 +1,145 @@
+{
+ "title": "Adaption Dataset Challenge",
+ "url": "https://unstop.com/hackathons/adaption-dataset-challenge-hackyard-technologies-pvt-limited-1799281",
+ "deadline": {
+  "value": {
+   "local": "2026-12-06 23:59",
+   "tz": "IST",
+   "converted": "2026-12-06 23:59",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Submit once, by December 6, 2026, 11:59 PM IST, on one platform only: here on Unstop, or on your team page in the Hackyard app at https://app.hackyard.org/e/adaption-labs .",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": {
+   "min": 1,
+   "max": 4
+  },
+  "quote": "Solo or teams of up to four, as listed on Unstop.",
+  "verified": false,
+  "note": "quote missing or does not state this size"
+ },
+ "fee": {
+  "value": "free",
+  "quote": "$500 in Adaption platform credits for every registered participant, not cash.",
+  "verified": true,
+  "note": ""
+ },
+ "deliverables": {
+  "pdf_or_document": {
+   "value": true,
+   "quote": "Do not upload the PDF here on Unstop.",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "Participants must be at least 18 years old; open worldwide subject to applicable laws and Adaption's platform terms.",
+  "quote": "Participants must be at least 18 years old.\nOpen worldwide, subject to applicable laws and Adaption's platform terms.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "Submit once deadline December 6 2026 11:59 PM IST team up to four fee"
+   },
+   "result": [
+    "Submit once, by December 6, 2026, 11:59 PM IST, on one platform only: here on Unstop, or on your team page in the Hackyard app at https://app.hackyard.org/e/adaption-labs .",
+    "Submit by Dec 6, 2026, 11:59 PM IST.",
+    "Submit once, on one platform only, either here on Unstop or on your team page in the Hackyard app at app.hackyard.org/e/adaption-labs."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Round: Project Submission. Starts 2026-11-16T00:00:00+05:30. Ends 2026-12-06T23:59:00+05:30. Submit by Dec 6, 2026, 11:59 PM IST."
+   },
+   "result": [
+    {
+     "text": "2026-11-16T00:00:00+05:30",
+     "start": 34,
+     "local": "2026-11-16 00:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2026-12-06T23:59:00+05:30",
+     "start": 66,
+     "local": "2026-12-06 23:59",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "Dec 6, 2026, 11:59 PM IST",
+     "start": 103,
+     "local": "2026-12-06 23:59",
+     "tz": "IST",
+     "has_time": true
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Submit once, by December 6, 2026, 11:59 PM IST, on one platform only: here on Unstop, or on your team page in the Hackyard app at https://app.hackyard.org/e/adaption-labs ."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Solo or teams of up to four, as listed on Unstop."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Participants must be at least 18 years old."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "$500 in Adaption platform credits for every registered participant, not cash."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "A README covering your approach, data source and licence, results, limitations and team members."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "A demo of the assistant."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Your dataset created or improved on Adaption."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Open worldwide, subject to applicable laws and Adaption's platform terms."
+   },
+   "result": true
+  }
+ ]
+}

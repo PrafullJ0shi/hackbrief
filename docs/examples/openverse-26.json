@@ -1,0 +1,107 @@
+{
+ "title": "OpenVerse '26",
+ "url": "https://unstop.com/hackathons/openverse-26-campus-code-1821473",
+ "deadline": {
+  "value": {
+   "local": "2027-01-01 23:59",
+   "tz": "+05:30",
+   "converted": "2027-01-01 23:59",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Round: Round 3 - Demo. Starts 2026-12-30T00:00:00+05:30. Ends 2027-01-01T23:59:00+05:30. Shortlisted teams submit their GitHub repo + live demo link + short demo video.",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": {
+   "min": 1,
+   "max": 4
+  },
+  "quote": "Team size: 1 to 4 members.",
+  "verified": true,
+  "note": ""
+ },
+ "fee": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "deliverables": {
+  "repo": {
+   "value": true,
+   "quote": "Round: Round 3 - Demo. Starts 2026-12-30T00:00:00+05:30. Ends 2027-01-01T23:59:00+05:30. Shortlisted teams submit their GitHub repo + live demo link + short demo video.",
+   "verified": true,
+   "note": ""
+  },
+  "live_link": {
+   "value": true,
+   "quote": "Round: Round 3 - Demo. Starts 2026-12-30T00:00:00+05:30. Ends 2027-01-01T23:59:00+05:30. Shortlisted teams submit their GitHub repo + live demo link + short demo video.",
+   "verified": true,
+   "note": ""
+  },
+  "video": {
+   "value": true,
+   "quote": "Round: Round 3 - Demo. Starts 2026-12-30T00:00:00+05:30. Ends 2027-01-01T23:59:00+05:30. Shortlisted teams submit their GitHub repo + live demo link + short demo video.",
+   "verified": true,
+   "note": ""
+  },
+  "deck": {
+   "value": true,
+   "quote": "Round: Round 2 - PPT / Prototype. Starts 2026-12-27T00:00:00+05:30. Ends 2026-12-29T23:59:00+05:30. Shortlisted teams from Round 1 submit their deck/prototype.",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "Open to national participants; solo and inter-college teams are allowed.",
+  "quote": "OpenVerse '26 is a national online hackathon by CampusCode. Team size: 1 to 4 members. Solo participation allowed; inter-college teams allowed.",
+  "verified": false,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "fee free paid eligibility eligibility open national teams project submission deadline demo"
+   },
+   "result": [
+    "Shortlisted teams submit their GitHub repo + live demo link + short demo video.",
+    "OpenVerse '26 is a national online hackathon by CampusCode.",
+    "Open innovation - teams choose their own real-world problem to solve; any working software qualifies (website/web app, mobile app, AI/ML tool, desktop app, API, automation)."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Round: Round 3 - Demo. Starts 2026-12-30T00:00:00+05:30. Ends 2027-01-01T23:59:00+05:30. Shortlisted teams submit their GitHub repo + live demo link + short demo video."
+   },
+   "result": [
+    {
+     "text": "2026-12-30T00:00:00+05:30",
+     "start": 30,
+     "local": "2026-12-30 00:00",
+     "tz": "+05:30",
+     "has_time": true
+    },
+    {
+     "text": "2027-01-01T23:59:00+05:30",
+     "start": 62,
+     "local": "2027-01-01 23:59",
+     "tz": "+05:30",
+     "has_time": true
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Round: Round 3 - Demo. Starts 2026-12-30T00:00:00+05:30. Ends 2027-01-01T23:59:00+05:30. Shortlisted teams submit their GitHub repo + live demo link + short demo video."
+   },
+   "result": true
+  }
+ ]
+}
