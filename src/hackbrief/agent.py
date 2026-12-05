@@ -7,7 +7,7 @@ import re
 from . import baseline
 from .llm import LLMError, chat
 from .schema import Brief, Fact, DELIVERABLES
-from .tools import check_quote, convert_timezone, find_datetimes, find_injections
+from .tools import check_quote, convert_timezone, find_datetimes, find_injections, infer_zone
 
 MAX_STEPS = 6
 BUDGET = 6000  # characters of page text sent up front (the anonymous tier rejects large requests)
@@ -93,13 +93,14 @@ def verify(raw: dict, text: str, title: str, url: str, to_zone: str) -> Brief:
         ok_quote = check_quote(q, text)
         in_quote = any(f["local"] == d["local"] and (not tz or not f["tz"] or f["tz"].upper() == str(tz).upper())
                        for f in find_datetimes(q))
-        val = {"local": d["local"], "tz": tz, "converted": None, "zone": to_zone}
         note = ""
+        if not tz:
+            tz, why = infer_zone(text, d["local"])
+            note = f"time zone not in this sentence; inferred: {why}" if tz else "no time zone written on the page"
+        val = {"local": d["local"], "tz": tz, "converted": None, "zone": to_zone}
         try:
             if tz:
                 val["converted"] = convert_timezone(d["local"], tz, to_zone)["output"]
-            else:
-                note = "no time zone written on the page"
         except Exception:
             note = f"unknown time zone {tz!r}"
         if not ok_quote:

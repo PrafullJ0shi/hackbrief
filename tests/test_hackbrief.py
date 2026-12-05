@@ -103,3 +103,13 @@ def test_select_text_keeps_keyword_sentences():
     long = ("Filler sentence about nothing. " * 800) + "The submission deadline is Dec 9, 2026, 11:59 PM PST."
     sel = agent.select_text(long, 3000)
     assert "submission deadline" in sel and len(sel) <= 3100
+
+
+def test_infer_zone_from_same_time_or_single_zone():
+    from hackbrief.tools import infer_zone
+    t = "Build ends 20 Dec 6 PM. Round ends 2026-12-20T18:00:00+05:30."
+    assert infer_zone(t, "2026-12-20 18:00")[0] == "+05:30"
+    t2 = "Register by Dec 1, 2026, 11:59 PM IST. Results Dec 30, 2026, 5 PM IST. Submit by Dec 20."
+    assert infer_zone(t2, "2026-12-20 00:00")[0] == "IST"
+    t3 = "Opens Dec 1, 2026, 9 AM PST. Closes Dec 9, 2026, 5 PM EST. Submit by Dec 20."
+    assert infer_zone(t3, "2026-12-20 00:00")[0] is None

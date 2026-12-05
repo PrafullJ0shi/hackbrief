@@ -22,7 +22,7 @@
   "correct": 1,
   "rate": 1.0
  },
- "deadline_wrong_but_verified": 3,
+ "deadline_wrong_but_verified": 4,
  "fell_back_to_rules": null,
  "rows": [
   {
@@ -156,8 +156,8 @@
   {
    "id": "ofed-agent-engineering",
    "deadline": false,
-   "deadline_got": null,
-   "deadline_wrong_but_verified": false,
+   "deadline_got": "2026-12-20 18:00",
+   "deadline_wrong_but_verified": true,
    "team": true,
    "team_got": 4,
    "deliverables_recall": 1.0,
