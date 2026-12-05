@@ -1,0 +1,128 @@
+{
+ "title": "AI Agents for Founders Challenge — HETIC 2026",
+ "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+ "deadline": {
+  "value": {
+   "local": "2026-12-18 23:00",
+   "tz": "CET",
+   "converted": "2026-12-19 03:30",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Deadline: Dec 18, 2026 @ 11:00pm CET",
+  "verified": true,
+  "note": "rule-based value (model answer failed the check)"
+ },
+ "team": {
+  "value": {
+   "min": 2,
+   "max": 4
+  },
+  "quote": "Team required: 2 to 4 members",
+  "verified": true,
+  "note": ""
+ },
+ "fee": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "deliverables": {
+  "video": {
+   "value": true,
+   "quote": "A demo video of 3 minutes maximum, uploaded to YouTube or Vimeo, showing a complete run of the agent, including the human checkpoint.",
+   "verified": true,
+   "note": ""
+  },
+  "live_link": {
+   "value": true,
+   "quote": "A way for judges to test the agent at no cost: deployed link, test environment, or workflow export with setup instructions.",
+   "verified": true,
+   "note": ""
+  },
+  "repo": {
+   "value": true,
+   "quote": "A public code repository or workflow export, with installation instructions.",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "Higher-education students aged 18 or over, worldwide; teams must have 2 to 4 members.",
+  "quote": "Higher-education students aged 18 or over, worldwide, in teams of 2 to 4.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "Submission deadline December 18 2026 5:00 PM submission requirements fee free"
+   },
+   "result": [
+    "- Submission deadline: December 18, 2026, 5:00 PM",
+    "Submission period: November 16, 2026, 9:00 AM to December 18, 2026, 5:00 PM (Europe/Paris time).",
+    "- Kick-off and submission period starts: November 16, 2026, 9:00 AM"
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "KEY DATES (Paris time, CET)\n- Registration opens: mid-October 2026\n- Kick-off and submission period starts: November 16, 2026, 9:00 AM\n- Submission deadline: December 18, 2026, 5:00 PM\n- Judging: December 19, 2026 to January 8, 2027"
+   },
+   "result": [
+    {
+     "text": "October 20",
+     "start": 54,
+     "local": "2026-10-20 00:00",
+     "tz": null,
+     "has_time": false
+    },
+    {
+     "text": "November 16, 2026, 9:00 AM",
+     "start": 108,
+     "local": "2026-11-16 09:00",
+     "tz": null,
+     "has_time": true
+    },
+    {
+     "text": "December 18, 2026, 5:00 PM",
+     "start": 158,
+     "local": "2026-12-18 17:00",
+     "tz": null,
+     "has_time": true
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Submission deadline: December 18, 2026, 5:00 PM"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Higher-education students aged 18 or over, worldwide, in teams of 2 to 4."
+   },
+   "result": true
+  },
+  {
+   "tool": "convert_timezone",
+   "args": {
+    "local": "2026-12-18 17:00",
+    "tz": "CET"
+   },
+   "result": {
+    "input": "2026-12-18 17:00 CET",
+    "output": "2026-12-18 21:30",
+    "zone": "Asia/Kolkata",
+    "utc": "2026-12-18T16:00Z"
+   }
+  }
+ ]
+}

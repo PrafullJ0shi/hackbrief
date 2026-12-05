@@ -1,0 +1,99 @@
+{
+ "title": "Peninsula Innovation Hackathon",
+ "url": "https://peninsula-innovation-hackathon.devpost.com/",
+ "deadline": {
+  "value": {
+   "local": "2026-12-10 17:00",
+   "tz": "EST",
+   "converted": "2026-12-11 03:30",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Deadline: Dec 10, 2026 @ 5:00pm EST",
+  "verified": true,
+  "note": "rule-based value (model answer failed the check)"
+ },
+ "team": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "fee": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "deliverables": {},
+ "eligibility": {
+  "value": "Entrants must meet the student eligibility requirements shown on the event page.",
+  "quote": "Entrants must meet the student eligibility requirements shown on the event page.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "submission deadline team members fee prizes eligibility deliverables video repository demo prototype"
+   },
+   "result": [
+    "Devpost for Teams",
+    "Devpost for Teams",
+    "Devpost for Teams"
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Deadline: Dec 10, 2026 @ 5:00pm EST\nSubmit on Devpost November 10–December 10, 2026."
+   },
+   "result": [
+    {
+     "text": "Dec 10, 2026 @ 5:00pm EST",
+     "start": 10,
+     "local": "2026-12-10 17:00",
+     "tz": "EST",
+     "has_time": true
+    },
+    {
+     "text": "November 10",
+     "start": 54,
+     "local": "2026-11-10 00:00",
+     "tz": null,
+     "has_time": false
+    },
+    {
+     "text": "December 10, 2026",
+     "start": 66,
+     "local": "2026-12-10 00:00",
+     "tz": null,
+     "has_time": false
+    }
+   ]
+  },
+  {
+   "tool": "convert_timezone",
+   "args": {
+    "local": "2026-12-10 17:00",
+    "tz": "EST"
+   },
+   "result": {
+    "input": "2026-12-10 17:00 EST",
+    "output": "2026-12-11 03:30",
+    "zone": "Asia/Kolkata",
+    "utc": "2026-12-10T22:00Z"
+   }
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Deadline: Dec 10, 2026 @ 5:00pm EST"
+   },
+   "result": true
+  }
+ ]
+}

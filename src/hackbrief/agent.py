@@ -10,6 +10,7 @@ from .schema import Brief, Fact, DELIVERABLES
 from .tools import check_quote, convert_timezone, find_datetimes, find_injections, infer_zone
 
 MAX_STEPS = 6
+MAX_CHARS = 11000  # whole conversation; the free tier answers HTTP 413 above roughly this size
 BUDGET = 6000  # characters of page text sent up front (the anonymous tier rejects large requests)
 
 SYSTEM = """You read hackathon pages and extract facts for a participant.
@@ -74,6 +75,25 @@ def run_tool(name: str, args: dict, text: str, to_zone: str):
     if name == "check_quote":
         return check_quote(str(args.get("quote", "")), text)
     return {"error": f"unknown tool {name}"}
+
+
+def size(msgs: list[dict]) -> int:
+    return sum(len(str(m.get("content") or "")) + len(json.dumps(m.get("tool_calls") or "")) for m in msgs)
+
+
+def compact(msgs: list[dict], limit: int = MAX_CHARS) -> list[dict]:
+    """Shrink old tool results, then the page text, until the conversation fits."""
+    for cap in (600, 300, 120):
+        if size(msgs) <= limit:
+            break
+        for m in msgs[2:-2]:
+            if m["role"] == "tool" and len(m["content"]) > cap:
+                m["content"] = m["content"][:cap] + "...(trimmed)"
+    if size(msgs) > limit:
+        page = msgs[1]["content"]
+        over = size(msgs) - limit
+        msgs[1]["content"] = page[: max(1500, len(page) - over - 200)] + "\n>>>"
+    return msgs
 
 
 def parse_json(content: str) -> dict:
@@ -160,7 +180,9 @@ def brief(text: str, title: str = "", url: str = "", to_zone: str = "Asia/Kolkat
     steps, model = [], ""
     try:
         for _ in range(MAX_STEPS):
-            msg = chat_fn(msgs, TOOLS)
+            if size(msgs) > MAX_CHARS:
+                break
+            msg = chat_fn(compact(msgs), TOOLS)
             model = msg.get("_model", model)
             calls = msg.get("tool_calls") or []
             if not calls:
@@ -180,7 +202,7 @@ def brief(text: str, title: str = "", url: str = "", to_zone: str = "Asia/Kolkat
                 steps.append({"tool": fn.get("name"), "args": args, "result": out if not isinstance(out, list) else out[:3]})
                 msgs.append({"role": "tool", "tool_call_id": c.get("id", ""), "content": json.dumps(out)[:1500]})
         msgs.append({"role": "user", "content": "Stop calling tools. Reply with the JSON object now."})
-        msg = chat_fn(msgs, None)
+        msg = chat_fn(compact(msgs, MAX_CHARS + 500), None)
         raw = parse_json(msg.get("content", ""))
         b = repair(verify(raw, text, title, url, to_zone), rules)
         b.mode, b.model, b.steps = "agent", msg.get("_model", model), steps

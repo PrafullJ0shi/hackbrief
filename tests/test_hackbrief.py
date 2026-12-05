@@ -113,3 +113,13 @@ def test_infer_zone_from_same_time_or_single_zone():
     assert infer_zone(t2, "2026-12-20 00:00")[0] == "IST"
     t3 = "Opens Dec 1, 2026, 9 AM PST. Closes Dec 9, 2026, 5 PM EST. Submit by Dec 20."
     assert infer_zone(t3, "2026-12-20 00:00")[0] is None
+
+
+def test_compact_keeps_conversation_under_limit():
+    msgs = [{"role": "system", "content": "s" * 2000}, {"role": "user", "content": "p" * 6000}]
+    for i in range(6):
+        msgs.append({"role": "assistant", "content": "", "tool_calls": [{"id": str(i)}]})
+        msgs.append({"role": "tool", "content": "r" * 1500})
+    agent.compact(msgs, 11000)
+    assert agent.size(msgs) <= 11000
+    assert msgs[0]["content"] == "s" * 2000   # the instructions are never trimmed
