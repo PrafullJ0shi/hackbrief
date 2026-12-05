@@ -2,7 +2,7 @@
 
 Dates are in IST.
 
-## [0.1.0] - 2026-12-06
+## [0.1.0] - 2026-12-05
 
 ### Added
 - Agent loop with four tools (search_page, find_datetimes, convert_timezone, check_quote) on any
@@ -14,4 +14,5 @@ Dates are in IST.
 - Page fetchers for Unstop (public API), Devpost (overview and rules) and plain HTML.
 - CLI with terminal report, JSON, Markdown checklist and .ics export.
 - Eval harness: 37 labelled pages including 12 hold-out pages and a synthetic injection page.
-- Web page running the same Python package in the browser with Pyodide.
+- Web page running the same Python package in the browser with Pyodide, with stored agent runs.
+- Conversation kept under the free endpoint's size limit by trimming old tool results.
