@@ -1,0 +1,151 @@
+{
+ "title": "Creators AI Winter Challenge ",
+ "url": "https://creators-ai-winter-challenge.devpost.com/",
+ "deadline": {
+  "value": {
+   "local": "2026-12-05 17:00",
+   "tz": "EST",
+   "converted": "2026-12-06 03:30",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Deadline: Dec 5, 2026 @ 5:00pm EST",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "fee": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "deliverables": {
+  "live_link": {
+   "value": true,
+   "quote": "Projects that are not fully deployed may still be submitted, provided that their current implementation and working capabilities are clearly demonstrated.",
+   "verified": true,
+   "note": ""
+  },
+  "video": {
+   "value": true,
+   "quote": "A demonstration video.",
+   "verified": true,
+   "note": ""
+  },
+  "repo": {
+   "value": true,
+   "quote": "For projects involving software development, participants are encouraged to provide a publicly accessible GitHub repository or another suitable source-code repository.",
+   "verified": true,
+   "note": ""
+  },
+  "pdf_or_document": {
+   "value": true,
+   "quote": "For non-code submissions, participants may provide relevant design files, documentation, prototypes, or other supporting materials.",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "Open to individuals enthusiastic about creating, experimenting, and solving problems, including students, developers, designers, researchers, technology enthusiasts, independent innovators, and interd",
+  "quote": "The hackathon is open to individuals who are enthusiastic about creating, experimenting, and solving problems.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [],
+ "mode": "agent",
+ "model": "gpt-6-luna-classic",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "deadline submission team size fee free eligibility repo video demo project"
+   },
+   "result": [
+    "Project Demonstration Video",
+    "Participants are encouraged to include a short demonstration video explaining their project.",
+    "The video should demonstrate the actual project rather than relying entirely on slides or promotional material."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Deadline: Dec 5, 2026 @ 5:00pm EST\nWho can participate\nDecember 05 at 5:00pm EST to deadline\nDeadline: Dec 5, 2026 @ 5:00pm EST"
+   },
+   "result": [
+    {
+     "text": "Dec 5, 2026 @ 5:00pm EST",
+     "start": 10,
+     "local": "2026-12-05 17:00",
+     "tz": "EST",
+     "has_time": true
+    },
+    {
+     "text": "December 05 at 5:00pm EST",
+     "start": 55,
+     "local": "2026-12-05 17:00",
+     "tz": "EST",
+     "has_time": true
+    },
+    {
+     "text": "Dec 5, 2026 @ 5:00pm EST",
+     "start": 103,
+     "local": "2026-12-05 17:00",
+     "tz": "EST",
+     "has_time": true
+    }
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Deadline: Dec 5, 2026 @ 5:00pm EST"
+   },
+   "result": true
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "entry fee participation cost team members minimum maximum"
+   },
+   "result": [
+    "Participants may work individually or in teams, subject to the participation and team-size limits specified on the event registration page.",
+    "Ensure that the names and details of all team members are correctly entered on Devpost.",
+    "Only individuals who genuinely contributed to the submitted project should be listed as team members."
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "submission must include repository video live website demonstration"
+   },
+   "result": [
+    "Participants are encouraged to include a short demonstration video explaining their project.",
+    "However, all submissions must provide sufficient information for the evaluation panel to understand the project's purpose, implementation, functionality, and overall value.",
+    "Depending on the nature of the submission, this may include:"
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "The hackathon is open to individuals who are enthusiastic about creating, experimenting, and solving problems."
+   },
+   "result": true
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "fee entry paid registration free"
+   },
+   "result": [
+    "Unlike conventional hackathons that revolve around a predetermined technical theme, a mandatory problem statement, or a restricted development environment, this initiative embraces the freedom to create.",
+    "Creative Freedom: Allowing participants to select their own domain, project concept, development tools, and implementation strategy.",
+    "Participants may work individually or in teams, subject to the participation and team-size limits specified on the event registration page."
+   ]
+  }
+ ]
+}

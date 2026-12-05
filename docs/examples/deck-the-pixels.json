@@ -1,0 +1,158 @@
+{
+ "title": "Deck the Pixels",
+ "url": "https://deckthepixels.devpost.com/",
+ "deadline": {
+  "value": {
+   "local": "2026-12-07 16:00",
+   "tz": "EST",
+   "converted": "2026-12-08 02:30",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Deadline: Dec 7, 2026 @ 4:00pm EST",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "fee": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "deliverables": {
+  "video": {
+   "value": true,
+   "quote": "Optional: Include a demonstration video of your Project.",
+   "verified": true,
+   "note": ""
+  },
+  "pdf_or_document": {
+   "value": true,
+   "quote": "If required, potential winners must return all such required documents within two days following attempted notification or such potential winner will be deemed to have forfeited the prize and another potential winner will be selected based on the judging criteria described herein.",
+   "verified": true,
+   "note": ""
+  },
+  "deck": {
+   "value": true,
+   "quote": "To the maximum extent permitted by law, each entrant agrees to defend, indemnify and hold harmless the Contest Entities from and against any and all claims, actions, suits or proceedings, as well as any and all losses, liabilities, damages, costs and expenses (including reasonable attorneys fees) ar",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "CONTEST IS OPEN TO EVERYONE EXCEPT FOR RESIDENTS OF AFGHANISTAN, ANTARCTICA, CHINA, DJIBOUTI, IRAQ, KAZAKHSTAN, SOMALIA, VENEZUELA, WESTERN SAHARA, ITALY, BRAZIL, QUEBEC, CUBA, IRAN, SYRIA, NORTH KORE",
+  "quote": "CONTEST IS OPEN TO EVERYONE EXCEPT FOR RESIDENTS OF AFGHANISTAN, ANTARCTICA, CHINA, DJIBOUTI, IRAQ, KAZAKHSTAN, SOMALIA, VENEZUELA, WESTERN SAHARA, ITALY, BRAZIL, QUEBEC, CUBA, IRAN, SYRIA, NORTH KOREA, SUDAN, BELARUS, RUSSIA, VIETNAM, AND THE CRIMEA, DONETSK, AND LUHANSK REGIONS OF UKRAINE, OR AS L",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [
+  "Model unavailable or gave an unusable answer (model call failed: HTTP 413); rule-based answer shown."
+ ],
+ "mode": "rules",
+ "model": "",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "submission project submit deadline submission requirements team fee video repo Photoshop"
+   },
+   "result": [
+    "It must conform to the technical requirements set forth on the Contest site, including that the Submission must be uploaded to and made publicly visible on YouTube or Vimeo, and a link to the video must be provided on the Submission form on the Contest Site.",
+    "Submission Requirements:",
+    "Please find the Application Requirements and Submission Requirements outlined below (hereinafter, referred to collectively as the “Requirements”)."
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "individual team members team size entry fee free paid deliverable submit URL"
+   },
+   "result": [
+    "Project Team : Projects must be submitted by individuals.",
+    "Winners (and in the case of team or organization, all participating members) are responsible for any fees associated with receiving or using a prize, including but not limited to, wiring fees or currency exchange fees.",
+    "Winners (and in the case of team or organization, all participating members) are responsible for reporting and paying all applicable taxes in their jurisdiction of residence (federal, state/provincial/territorial and local)."
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Deadline: Dec 7, 2026 @ 4:00pm EST\nThe challenge kicks off at Adobe MAX 2026 on November 10 and runs through December 7."
+   },
+   "result": [
+    {
+     "text": "Dec 7, 2026 @ 4:00pm EST",
+     "start": 10,
+     "local": "2026-12-07 16:00",
+     "tz": "EST",
+     "has_time": true
+    },
+    {
+     "text": "November 10",
+     "start": 80,
+     "local": "2026-11-10 00:00",
+     "tz": null,
+     "has_time": false
+    },
+    {
+     "text": "December 7",
+     "start": 109,
+     "local": "2026-12-07 00:00",
+     "tz": null,
+     "has_time": false
+    }
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "Submission Requirements video Submission form creative final project entries required"
+   },
+   "result": [
+    "It must conform to the technical requirements set forth on the Contest site, including that the Submission must be uploaded to and made publicly visible on YouTube or Vimeo, and a link to the video must be provided on the Submission form on the Contest Site.",
+    "Submission Requirements - Entries to the Contest must meet the following requirements:",
+    "Make sure to complete and enter all of the required fields on the “Enter a Submission” or similar worded page of the Contest Site (each a “Submission”) during the Contest Period."
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "There is no fee cost enter contest free fee required entry"
+   },
+   "result": [
+    "To the maximum extent permitted by law, each entrant agrees to defend, indemnify and hold harmless the Contest Entities from and against any and all claims, actions, suits or proceedings, as well as any and all losses, liabilities, damages, costs and expenses (including reasonable attorneys fees) ar",
+    "To be eligible to enter the Contest, you must: (1) be above the age of majority in the country, state, province or jurisdiction of residence (or at least twenty years old in Taiwan) at the time of entry; (2) not be a resident of Italy, Brazil, Quebec, Crimea, Cuba, Iran, Syria, North Korea, Sudan, B",
+    "Make sure to complete and enter all of the required fields on the “Enter a Submission” or similar worded page of the Contest Site (each a “Submission”) during the Contest Period."
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "above the age of majority eligible enter Contest residents eligible"
+   },
+   "result": [
+    "To be eligible to enter the Contest, you must: (1) be above the age of majority in the country, state, province or jurisdiction of residence (or at least twenty years old in Taiwan) at the time of entry; (2) not be a resident of Italy, Brazil, Quebec, Crimea, Cuba, Iran, Syria, North Korea, Sudan, B",
+    "CONTEST IS OPEN TO EVERYONE EXCEPT FOR RESIDENTS OF AFGHANISTAN, ANTARCTICA, CHINA, DJIBOUTI, IRAQ, KAZAKHSTAN, SOMALIA, VENEZUELA, WESTERN SAHARA, ITALY, BRAZIL, QUEBEC, CUBA, IRAN, SYRIA, NORTH KOREA, SUDAN, BELARUS, RUSSIA, VIETNAM, AND THE CRIMEA, DONETSK, AND LUHANSK REGIONS OF UKRAINE, OR AS L",
+    "Employees, interns, contractors, and official office-holders of Google, Devpost, or any organizations involved with the design, production, paid promotion, execution, or distribution of the Contest, and their parent companies, subsidiaries, affiliates, and their respective directors, officers, emplo"
+   ]
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Deadline: Dec 7, 2026 @ 4:00pm EST"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Project Team : Projects must be submitted by individuals."
+   },
+   "result": true
+  }
+ ]
+}

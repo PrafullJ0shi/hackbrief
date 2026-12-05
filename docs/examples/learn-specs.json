@@ -1,0 +1,153 @@
+{
+ "title": "Learn AR with SPECS",
+ "url": "https://learn-specs.devpost.com/",
+ "deadline": {
+  "value": {
+   "local": "2026-12-07 17:00",
+   "tz": "EST",
+   "converted": "2026-12-08 03:30",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Deadline: Dec 7, 2026 @ 5:00pm EST",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "fee": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "deliverables": {
+  "repo": {
+   "value": true,
+   "quote": "Your repo should include the planning docs the skill pack writes to the devpost folder.",
+   "verified": true,
+   "note": ""
+  },
+  "video": {
+   "value": true,
+   "quote": "Include a screen recording of the Lens Studio preview that shows what it's like to use this app in SPECS.",
+   "verified": true,
+   "note": ""
+  },
+  "pdf_or_document": {
+   "value": true,
+   "quote": "It should include your Lens Studio project files and the devpost/ folder in the repo's root with your planning document.",
+   "verified": true,
+   "note": ""
+  },
+  "live_link": {
+   "value": true,
+   "quote": "A private repository must be hosted on GitHub or GitLab and shared with both [email protected] and [email protected] before the end of the Submission Period so the Sponsor, Administrator and Judges can review it.",
+   "verified": true,
+   "note": ""
+  },
+  "deck": {
+   "value": true,
+   "quote": "Excluding Submissions, all intellectual property related to this Hackathon, including but not limited to copyrighted material, trademarks, trade-names, logos, designs, promotional materials, web pages, source codes, drawings, illustrations, slogans and representations are owned or used under license",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "Everyone who submits an eligible project gets a Devpost Learn badge and a special role in the Devpost Discord.",
+  "quote": "Everyone who submits an eligible project gets a Devpost Learn badge and a special role in the Devpost Discord.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [
+  "Model unavailable or gave an unusable answer (model call failed: HTTP 413); rule-based answer shown."
+ ],
+ "mode": "rules",
+ "model": "",
+ "steps": [
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Deadline: Dec 7, 2026 @ 5:00pm EST\nRegistration Period: November 10, 2026 (12:00 pm Eastern Time) – December 7, 2026 (5:00 pm Eastern Time) (\"Registration Period\").\nSubmission Period: November 10, 2026 (12:00 pm Eastern Time) – December 7, 2026 (5:00 pm Eastern Time) (\"Submission Period\").\nJudging Period: December 8, 2026 (10:00 am Eastern Time) – December 15, 2026 (5:00 pm Eastern Time) (\"Judging Period\")."
+   },
+   "result": [
+    {
+     "text": "Dec 7, 2026 @ 5:00pm EST",
+     "start": 10,
+     "local": "2026-12-07 17:00",
+     "tz": "EST",
+     "has_time": true
+    },
+    {
+     "text": "November 10, 2026",
+     "start": 56,
+     "local": "2026-11-10 00:00",
+     "tz": null,
+     "has_time": false
+    },
+    {
+     "text": "December 7, 2026",
+     "start": 100,
+     "local": "2026-12-07 00:00",
+     "tz": null,
+     "has_time": false
+    }
+   ]
+  },
+  {
+   "tool": "convert_timezone",
+   "args": {
+    "local": "2026-12-07 17:00",
+    "tz": "EST"
+   },
+   "result": {
+    "input": "2026-12-07 17:00 EST",
+    "output": "2026-12-08 03:30",
+    "zone": "Asia/Kolkata",
+    "utc": "2026-12-07T22:00Z"
+   }
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "Deadline: Dec 7, 2026 @ 5:00pm EST"
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "The Hackathon IS open to:\nIndividuals who are at least the age of majority where they reside as of the time of entry (\"Eligible Individuals\");\nTeams of Eligible Individuals (\"Teams\"); and\nOrganizations (including corporations, not-for-profit corporations and other nonprofit organizations, limited liability companies, partnerships, and other legal entities) that exist and have been organized or incorporated at the time of entry."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "A demo video , public on YouTube, that shows your Lens working."
+   },
+   "result": true
+  },
+  {
+   "tool": "check_quote",
+   "args": {
+    "quote": "A repo on GitHub, GitLab, or Bitbucket."
+   },
+   "result": true
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "team members size team maximum minimum fee entry free paid cost"
+   },
+   "result": [
+    "Fees & Taxes: Winners (and in the case of Team or Organization, all participating members) are responsible for any fees associated with receiving or using a prize, including but not limited to, wiring fees or currency exchange fees.",
+    "It will be the responsibility of the winning Entrant's Representative to allocate the Prize among their Team or Organization's participating members, as the Representative deems appropriate.",
+    "Winners (and in the case of Team or Organization, all participating members) are responsible for reporting and paying all applicable taxes in their jurisdiction of residence (federal, state/provincial/territorial and local)."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hackbrief: hackathon deadline, team size and rules, checked against the page</title>
+<meta name="description" content="Paste a hackathon page. An AI agent with tools returns the submission deadline in your time zone, team size, fee, deliverables and eligibility, each backed by a quote from the page. Free, no sign-up.">
+<link rel="canonical" href="https://prafullj0shi.github.io/hackbrief/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="hackbrief: hackathon rules, checked against the page">
+<meta property="og:description" content="Deadline in your time zone, team size, fee and deliverables, each with its quote. Facts the page does not support are marked, not guessed.">
+<meta property="og:url" content="https://prafullj0shi.github.io/hackbrief/">
+<meta property="og:image" content="https://prafullj0shi.github.io/hackbrief/assets/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>hackbrief</h1>
+    <p class="lede">Paste a hackathon page. You get the submission deadline in your time zone, the team size,
+      the fee, what you must hand in and who may enter, each with the sentence from the page that supports it.
+      Anything the page does not support is marked <span class="bad">not verified</span>.</p>
+  </header>
+
+  <section class="input">
+    <label for="text">Page text <span class="hint">(open the event page and its rules, select all, copy, paste here)</span></label>
+    <textarea id="text" rows="10" spellcheck="false" placeholder="Paste the whole page here"></textarea>
+    <div class="row">
+      <label>Your time zone <select id="tz"></select></label>
+      <label class="check"><input type="checkbox" id="useModel"> Use the AI agent with my own key (otherwise rules only)</label>
+      <button id="go" type="button">Read the page</button>
+      <button id="sample" type="button" class="plain">Load a sample</button>
+    </div>
+    <details id="keybox"><summary>Model settings for the agent in this page</summary>
+      <p class="small">The free keyless model the command line tool uses refuses requests from web pages, so in the
+        browser the agent needs your own OpenAI-compatible endpoint and key, for example a free Google AI Studio
+        (Gemini) or Groq key. The key stays in this tab and is sent only to that endpoint.</p>
+      <div class="row">
+        <label>Endpoint <select id="ep">
+          <option value="https://generativelanguage.googleapis.com/v1beta/openai/chat/completions|gemini-2.5-flash">Google AI Studio (Gemini)</option>
+          <option value="https://api.groq.com/openai/v1/chat/completions|openai/gpt-oss-20b">Groq</option>
+          <option value="https://api.openai.com/v1/chat/completions|gpt-4o-mini">OpenAI</option>
+        </select></label>
+        <label>Model <input id="model" type="text"></label>
+        <label>API key <input id="key" type="password" autocomplete="off"></label>
+      </div>
+    </details>
+    <p id="status" class="status" aria-live="polite">Python loads the first time you press the button.</p>
+  </section>
+
+  <section id="out" hidden>
+    <p class="deadline"><span class="label">Submit before</span><br><span id="when" class="big"></span>
+      <span id="asWritten" class="muted"></span></p>
+    <table class="ledger">
+      <thead><tr><th>Fact</th><th>Value</th><th>Evidence from the page</th><th>Status</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <ul id="warnings" class="warnings"></ul>
+    <p class="actions"><a id="icsLink" download="deadline.ics">Download calendar file (.ics)</a>
+      <a id="mdLink" download="checklist.md">Download checklist (.md)</a></p>
+    <details><summary>Agent trace</summary><pre id="trace"></pre></details>
+  </section>
+
+  <section class="examples">
+    <h2>Agent runs on real pages</h2>
+    <p class="small">These briefs were produced by the command line agent (keyless model, tool calls, then code checks)
+      during the evaluation, and are shown here unchanged, with their tool traces.</p>
+    <label>Event <select id="example"><option value="">Choose an event</option></select></label>
+  </section>
+
+  <section class="notes">
+    <h2>How it works</h2>
+    <p>The model (served free by Pollinations, no key) reads a selection of the page and may call four tools:
+      search the full page, parse dates, convert time zones and check that a quote is on the page. Code then
+      checks every answer: the quote must appear in the page and must contain the stated date or number, and
+      the time zone conversion is redone in code. A failed fact is replaced by the rule-based answer or marked
+      not verified. If the model is down, the rules answer alone.</p>
+    <p>This page runs the same Python package as the command line tool, inside your browser with Pyodide.
+      The page text goes only to the model endpoint when the agent is on, and nowhere when it is off.</p>
+    <p>On 37 labelled pages (25 events plus 12 hold-out pages): see the
+      <a href="https://github.com/PrafullJ0shi/hackbrief/blob/main/docs/EVALS.md">eval results</a>.</p>
+    <p class="small">Built by Prafull Joshi with AI-assisted coding. Code: <a href="https://github.com/PrafullJ0shi/hackbrief">github.com/PrafullJ0shi/hackbrief</a> (MIT). Always confirm on the official page before you rely on a date.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

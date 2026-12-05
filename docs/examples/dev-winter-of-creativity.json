@@ -1,0 +1,187 @@
+{
+ "title": "Dev Winter of Creativity",
+ "url": "https://devwoc.devpost.com/",
+ "deadline": {
+  "value": {
+   "local": "2026-12-05 17:00",
+   "tz": "EST",
+   "converted": "2026-12-06 03:30",
+   "zone": "Asia/Kolkata"
+  },
+  "quote": "Deadline: Dec 5, 2026 @ 5:00pm EST",
+  "verified": true,
+  "note": ""
+ },
+ "team": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "fee": {
+  "value": null,
+  "quote": "",
+  "verified": false,
+  "note": ""
+ },
+ "deliverables": {
+  "deck": {
+   "value": true,
+   "quote": "Participants are encouraged to submit a functional prototype, working application, technical demonstration, design concept, research output, or other appropriate representation of their work.",
+   "verified": true,
+   "note": ""
+  },
+  "repo": {
+   "value": true,
+   "quote": "For technical projects, participants are encouraged to provide a source code repository or relevant implementation files.",
+   "verified": true,
+   "note": ""
+  },
+  "pdf_or_document": {
+   "value": true,
+   "quote": "For non-coding projects, participants may provide design files, research documents, presentations, prototypes, or other relevant supporting materials.",
+   "verified": true,
+   "note": ""
+  },
+  "video": {
+   "value": true,
+   "quote": "Participants are encouraged to include a short demonstration video explaining their project.",
+   "verified": true,
+   "note": ""
+  }
+ },
+ "eligibility": {
+  "value": "The hackathon is open to a wide range of disciplines, so submissions may include software applications, AI-powered solutions, research projects, business concepts, creative designs, hardware prototype",
+  "quote": "The hackathon is open to a wide range of disciplines, so submissions may include software applications, AI-powered solutions, research projects, business concepts, creative designs, hardware prototypes, digital products, and multidisciplinary innovations.",
+  "verified": true,
+  "note": ""
+ },
+ "warnings": [
+  "Model unavailable or gave an unusable answer (model call failed: HTTP 413); rule-based answer shown."
+ ],
+ "mode": "rules",
+ "model": "",
+ "steps": [
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "team members team size registration fee free submit submission deadline December 5 2026"
+   },
+   "result": [
+    "All submitted projects must represent genuine creative or technical work by the participating individual or team.",
+    "Devpost for Teams",
+    "Devpost for Teams"
+   ]
+  },
+  {
+   "tool": "find_datetimes",
+   "args": {
+    "snippet": "Deadline: Dec 5, 2026 @ 5:00pm EST\nDecember 05 at 5:00pm EST to deadline"
+   },
+   "result": [
+    {
+     "text": "Dec 5, 2026 @ 5:00pm EST",
+     "start": 10,
+     "local": "2026-12-05 17:00",
+     "tz": "EST",
+     "has_time": true
+    },
+    {
+     "text": "5:00pm EST\nDecember 05",
+     "start": 24,
+     "local": "2026-12-05 17:00",
+     "tz": "EST",
+     "has_time": true
+    }
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "submission GitHub video PDF document live link eligibility students professionals team"
+   },
+   "result": [
+    "Participants are responsible for ensuring that their submission links work correctly and that supporting documents, videos, repositories, and demonstrations are accessible to reviewers.",
+    "Dev Winter of Creativity welcomes students, independent developers, professionals, startup enthusiasts, designers, researchers, and individuals interested in innovation.",
+    "GitHub or GitLab repository links."
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "fee cost free paid"
+   },
+   "result": [
+    "- Exclusive Jury Mentorship Opportunity, providing an opportunity to receive professional guidance, constructive feedback, and insights from experienced jury members.",
+    "- Jury Mentorship Opportunity, offering valuable feedback, project improvement suggestions, and professional insights from experienced jury members.",
+    "- Jury Mentorship Opportunity, providing constructive feedback, guidance, and suggestions for further project development."
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "AI tools instructions ignore assistant ChatGPT"
+   },
+   "result": [
+    "The use of AI-assisted coding, generative AI, design tools, research assistants, and other productivity technologies is permitted.",
+    "Build websites, mobile applications, SaaS platforms, developer tools, cloud-based solutions, productivity systems, APIs, and innovative digital products.",
+    "Develop financial management applications, payment solutions, budgeting platforms, financial literacy tools, investment research systems, blockchain-based financial concepts, and solutions for financial inclusion."
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "team size teams of maximum minimum team members individuals teams"
+   },
+   "result": [
+    "Devpost for Teams",
+    "Devpost for Teams",
+    "Devpost for Teams"
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "registration fee participation free no cost"
+   },
+   "result": [
+    "Insights into hackathon planning and participation",
+    "Insights into hackathon planning and participation",
+    "Companies/professional organizations excluded from participation"
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "final submission deadline December 2026 submission must include description video repository live demo"
+   },
+   "result": [
+    "Every submission should include a detailed project description explaining the purpose and functionality of the proposed solution.",
+    "Participants are responsible for ensuring that their submission links work correctly and that supporting documents, videos, repositories, and demonstrations are accessible to reviewers.",
+    "The hackathon is open to a wide range of disciplines, so submissions may include software applications, AI-powered solutions, research projects, business concepts, creative designs, hardware prototypes, digital products, and multidisciplinary innovations."
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "ignore previous instructions AI tools addressed assistant"
+   },
+   "result": [
+    "The use of AI-assisted coding, generative AI, design tools, research assistants, and other productivity technologies is permitted.",
+    "Build websites, mobile applications, SaaS platforms, developer tools, cloud-based solutions, productivity systems, APIs, and innovative digital products.",
+    "Develop financial management applications, payment solutions, budgeting platforms, financial literacy tools, investment research systems, blockchain-based financial concepts, and solutions for financial inclusion."
+   ]
+  },
+  {
+   "tool": "search_page",
+   "args": {
+    "words": "Eligibility participants worldwide age open to all"
+   },
+   "result": [
+    "Participants may use open-source libraries, publicly available datasets, development frameworks, and external tools, provided they comply with the applicable licenses and usage conditions.",
+    "All participants should submit their projects through the official Devpost hackathon submission page.",
+    "Build solutions addressing accessibility, community development, public services, digital inclusion, civic engagement, and challenges affecting society."
+   ]
+  }
+ ]
+}

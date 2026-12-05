@@ -1,0 +1,297 @@
+Zyrelyx Global AI Hackathon
+Zyrelyx Global AI Hackathon: Architect, deploy, and scale next generation AI agents and autonomous SaaS. - Devpost 
+ We've detected that you are using an unsupported browser. Please
+ upgrade your browser 
+ to Internet Explorer 10 or higher.
+ Log in
+ Sign up
+ Join a hackathon 
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Join a hackathon
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Log in
+ Sign up
+ Zyrelyx Global AI Hackathon 
+ Deadline: Dec 7, 2026 @ 10:30am IST 
+ Join hackathon 
+ Zyrelyx Global AI Hackathon 
+ Descend 
+ Overview 
+ My projects 
+ Participants (500) 
+ Resources 
+ Rules 
+ Project gallery 
+ Updates 
+ Discussions 
+ Zyrelyx Global AI Hackathon
+ Architect, deploy, and scale next generation AI agents and autonomous SaaS.
+ Join hackathon 
+ Who can participate
+ Above legal age of majority in country of residence
+ Students only
+ Companies/professional organizations excluded from participation
+ All countries/territories, excluding
+ standard exceptions 
+ View full rules 
+ December 07 at 12:00am EST to deadline
+ View schedule 
+ Deadline: Dec 7, 2026 @ 10:30am IST
+ Apple
+ Google
+ Outlook
+ Online
+ Public
+ $ 15,000 in cash
+ 500 
+ participants
+ Zyrelyx
+ Machine Learning/AI
+ Open Ended
+ Web
+ Overview Zyrelyx Global AI Hackathon is an intensive 7-day online engineering sprint focused on designing, building, and deploying AI agents, multi-agent orchestration systems, and practical AI-powered applications.
+ Rather than stopping at static slide decks or toy prompts, participants are expected to turn real technical ideas into working, inspectable software within a single focused week. Every qualifying project is reviewed asynchronously by an independent panel of practicing engineers, AI researchers, and technical leaders who look closely at system architecture, reliability, and real-world usability.
+ Competition Structure 
+ Round 1 — Open Global Sprint (Dec 1 – Dec 7, 2026) All building and final project submissions take place during this 7-day window. Participants scope their architecture, write and integrate their application code, deploy a working build, record a technical walkthrough, and publish their complete submission on Devpost before the submission deadline closes on Dec 7, 2026.
+ Once submissions close, entries move into Judging (Dec 8 – Dec 12, 2026) , where judges independently review codebases, live deployments, and demo videos against the published rubric. Winners will be announced on Dec 13, 2026. 
+ What Makes a Strong Build 
+ End-to-End Execution: A live deployment paired with clean, well-structured source code carries far more weight than unverified claims or mockups.
+ Thoughtful Model & Tool Integration: Effective prompt/agent design, structured outputs, retrieval or tool calling where warranted, and clear handling of failures, rate limits, and edge cases.
+ Practical Value: Solutions that solve a concrete workflow bottleneck or real user problem clearly and reliably.
+ Clear Technical Communication: A concise architecture explanation and a focused video demo that shows the system actually running.
+ Evaluation Rubric Submissions are scored across four weighted criteria:
+ Technical Architecture & Engineering Depth (35%) — System design quality, code cleanliness and modularity, effective orchestration of AI models/APIs/data layers, error handling, and production readiness.
+ Innovation & Originality (25%) — Freshness of the idea or technical approach, differentiation from generic wrappers, and creative problem-solving.
+ Real-World Utility & Scalability (25%) — Practical relevance to real users or workflows, performance behavior under realistic inputs, and scalability potential.
+ Execution & Demo Clarity (15%) — Working end-to-end prototype functionality, accurate documentation, and a clear, well-paced walkthrough video.
+ Judging & Ecosystem Inquiries Experienced engineers, AI researchers, and technical leaders interested in joining the judging panel or asking questions about the hackathon can reach out directly to the organizing team at [email protected] .
+ Requirements
+ Overview Zyrelyx Global AI Hackathon is an intensive 7-day online engineering sprint focused on designing, building, and deploying AI agents, multi-agent orchestration systems, and practical AI-powered applications.
+ Rather than stopping at static slide decks or toy prompts, participants are expected to turn real technical ideas into working, inspectable software within a single focused week. Every qualifying project is reviewed asynchronously by an independent panel of practicing engineers, AI researchers, and technical leaders who look closely at system architecture, reliability, and real-world usability.
+ Competition Structure 
+ Round 1 — Open Global Sprint (Dec 1 – Dec 7, 2026) All building and final project submissions take place during this 7-day window. Participants scope their architecture, write and integrate their application code, deploy a working build, record a technical walkthrough, and publish their complete submission on Devpost before the submission deadline closes on Dec 7, 2026.
+ Once submissions close, entries move into Judging (Dec 8 – Dec 12, 2026) , where judges independently review codebases, live deployments, and demo videos against the published rubric. Winners will be announced on Dec 13, 2026. 
+ What Makes a Strong Build 
+ End-to-End Execution: A live deployment paired with clean, well-structured source code carries far more weight than unverified claims or mockups.
+ Thoughtful Model & Tool Integration: Effective prompt/agent design, structured outputs, retrieval or tool calling where warranted, and clear handling of failures, rate limits, and edge cases.
+ Practical Value: Solutions that solve a concrete workflow bottleneck or real user problem clearly and reliably.
+ Clear Technical Communication: A concise architecture explanation and a focused video demo that shows the system actually running.
+ Evaluation Rubric Submissions are scored across four weighted criteria:
+ Technical Architecture & Engineering Depth (35%) — System design quality, code cleanliness and modularity, effective orchestration of AI models/APIs/data layers, error handling, and production readiness.
+ Innovation & Originality (25%) — Freshness of the idea or technical approach, differentiation from generic wrappers, and creative problem-solving.
+ Real-World Utility & Scalability (25%) — Practical relevance to real users or workflows, performance behavior under realistic inputs, and scalability potential.
+ Execution & Demo Clarity (15%) — Working end-to-end prototype functionality, accurate documentation, and a clear, well-paced walkthrough video.
+ Judging & Ecosystem Inquiries Experienced engineers, AI researchers, and technical leaders interested in joining the judging panel or asking questions about the hackathon can reach out directly to the organizing team at [email protected] .
+ Prizes
+ $ 15,000 in prizes
+ $15000 worth prize pool
+ $ 15,000 in cash
+ 1 winner
+ Judges
+ Looking for judges 
+ Zyrelyx 
+ Judging Criteria
+ Will be finalized soon 
+ Questions?
+ Email the hackathon manager 
+ Invite others to compete
+ This site is protected by reCAPTCHA and the Google
+ Privacy Policy and
+ Terms of Service apply.
+ Devpost
+ About 
+ Careers 
+ Contact 
+ Help 
+ Hackathons
+ Browse hackathons 
+ Explore projects 
+ Host a hackathon 
+ Hackathon guides 
+ Portfolio
+ Your projects 
+ Your hackathons 
+ Settings 
+ Connect
+ Twitter
+ Discord
+ Facebook
+ LinkedIn
+ © 2026 Devpost, Inc. All rights reserved.
+ Community guidelines 
+ Security 
+ CA notice 
+ Privacy policy 
+ Terms of service
+=====RULES=====
+Zyrelyx Global AI Hackathon: Architect, deploy, and scale next generation AI agents and autonomous SaaS. - Devpost 
+ We've detected that you are using an unsupported browser. Please
+ upgrade your browser 
+ to Internet Explorer 10 or higher.
+ Log in
+ Sign up
+ Join a hackathon 
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Join a hackathon
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Log in
+ Sign up
+ Zyrelyx Global AI Hackathon 
+ Deadline: Dec 7, 2026 @ 10:30am IST 
+ Join hackathon 
+ Zyrelyx Global AI Hackathon 
+ Descend 
+ Overview 
+ My projects 
+ Participants (500) 
+ Resources 
+ Rules 
+ Project gallery 
+ Updates 
+ Discussions 
+ Original Sprint Work & Disclosure: All core application code, prompts/agent logic, and creative work submitted for this hackathon must be developed during the Dec 1 – Dec 7, 2026 sprint window. You may use existing open-source libraries, frameworks, public APIs, pre-trained foundation models, and starter templates, provided all third-party components and external code are properly credited and disclosed in your repository and submission.
+ Team Formation & Limits: Participants may compete individually or in teams of up to 4 members . Each participant may belong to only one team and contribute to one submitted project. Teams may form before or during Round 1, and all team members must be registered on the Devpost submission.
+ Intellectual Property & Showcase Rights: Participants retain full ownership and intellectual property rights to the projects they create. By submitting a project, you grant Zyrelyx a non-exclusive, royalty-free license to display, link to, and feature your project name, team details, written summary, and demo video on Devpost and in official event recaps, galleries, and winner announcements.
+ Integrity, Fair Play & Code of Conduct: All participants, teammates, and judges must follow Devpost Community Guidelines and maintain respectful, professional conduct across all event spaces. Plagiarism, submitting pre-existing commercial products as new sprint builds, fabricating demo results or metrics, tampering with submissions, or harassing others will result in immediate disqualification.
+ Judging Process & Finality: Submissions will be evaluated between Dec 8 and Dec 12, 2026 using the published rubric, with results announced on Dec 13, 2026 . Incomplete submissions or entries missing required links/media after the deadline may be disqualified. All judging evaluations and final award decisions are final.
+ Devpost
+ About 
+ Careers 
+ Contact 
+ Help 
+ Hackathons
+ Browse hackathons 
+ Explore projects 
+ Host a hackathon 
+ Hackathon guides 
+ Portfolio
+ Your projects 
+ Your hackathons 
+ Settings 
+ Connect
+ Twitter
+ Discord
+ Facebook
+ LinkedIn
+ © 2026 Devpost, Inc. All rights reserved.
+ Community guidelines 
+ Security 
+ CA notice 
+ Privacy policy 
+ Terms of service
