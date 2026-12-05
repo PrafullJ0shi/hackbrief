@@ -48,8 +48,8 @@ rounded cards or emoji.
 
 ## Type
 
-Source Serif 4 SemiBold for the name and the deadline; IBM Plex Sans for everything else; IBM
-Plex Mono for quotes from the page. Scale (px): 13 / 15 / 17 / 22 / 30 / 44.
+Two fonts only: Source Serif 4 SemiBold for the name and the deadline; IBM Plex Sans for
+everything else. Quotes from the page are set in IBM Plex Sans, muted, behind a 1px left rule. Scale (px): 13 / 15 / 17 / 22 / 30 / 44.
 
 ## Layout
 
