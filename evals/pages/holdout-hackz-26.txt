@@ -1,0 +1,59 @@
+HackZ'26
+HackZ'26
+Round: Round 1- Online Ideathon. Starts 2026-11-05T10:00:00+05:30. Ends 2026-12-15T10:00:00+05:30. Teams must identify a real-world problem under any one of the six problem tracks and propose an innovative solution with a security component.
+ Refer the main opportunity page for the tracks.
+ Submission Guidelines: 
+ Submit a single PDF or PPT covering the following:
+ Team Details and Selected Track
+ Problem Statement
+ Proposed Solution
+ Innovation and Uniqueness
+ Security Component
+ Technical Approach
+ Impact and Scalability
+ Evaluation Criteria: 
+ Submissions will be evaluated by professors and industry mentors based on innovation, technical feasibility, security, impact, and scalability. The top 20 teams will advance to Round 2.
+Round: Round 2 - The Grand Finale. Starts 2027-01-29T09:00:00+05:30. Ends 2027-01-30T12:00:00+05:30. Shortlisted teams from Round 1 compete in a 24-hour offline hackathon at the College of Engineering, Guindy, Anna University, Chennai. Teams will receive fresh problem statements before 15 days of Round 2, build a working solution from idea to demo, and present it to an expert jury.
+HackZ’26 – National Level Hackathon
+ About HackZ’26
+ HackZ’26 is a national-level hackathon presented by the Computer Science and Engineering Association (CSEA), College of Engineering, Guindy (CEG), Anna University, in association with the Information Security Education and Awareness (ISEA) initiative of the Ministry of Electronics and Information Technology (MeitY), Government of India.
+ Powered by Temenos , Supported by IBM , and Hosted on Unstop , HackZ’26 brings together engineering students to solve real-world challenges through technology and innovation.
+ The hackathon encourages collaboration, out-of-the-box thinking, and the development of unique, innovative, and industry-relevant solutions that can be scaled and implemented in the real world. Every proposed solution must incorporate security as an important component.
+ Problem Tracks 
+ Participants can choose from the following six tracks:
+ Women’s Safety & Digital Security 
+ Supply Chain, Logistics & Product Authenticity Security 
+ Environment, Disaster Management & Disaster Response Security 
+ FinTech, Fraud & Financial Security 
+ Health, Privacy & MedTech Security 
+ Critical Infrastructure, Energy & Grid Security 
+ Teams must propose unique and innovative solutions that address real-world problems while incorporating a meaningful security component.
+ Eligibility and Team Formation 
+ Open to students currently enrolled in undergraduate or postgraduate programmes at colleges in India.
+ Each team must consist of 2–4 members .
+ Cross-college teams are permitted.
+ Team composition cannot be changed after registration.
+ Hackathon Format 
+ Round 1 – Online Ideathon
+ Registration opens: November 5, 2026 
+ Submission deadline: December 15, 2026 
+ Participation fee: Free 
+ Teams must identify a real-world problem from one of the six tracks and submit an innovative solution proposal in the prescribed format.
+ Submissions will be evaluated by a panel of experts, including professors and industry mentors.
+ The top 20 teams will qualify for Round 2.
+ Results announcement: December 31, 2026 
+ Selected teams must confirm their participation within one day of selection.
+ Round 2 – Offline 24-Hour Hackathon
+ Dates: January 29-30, 2027 
+ Venue: College of Engineering, Guindy, Anna University 
+ Fresh problem statements will be provided one week before the event, and teams will develop their solutions during the 24-hour hackathon.
+ Teams must select a problem statement from the same track chosen during Round 1 .
+ Pre-existing projects are not permitted . Teams found violating this rule will be disqualified.
+ Participants must bring their own laptops and equipment . Internet access and power supply will be provided.
+ A jury of experts will evaluate projects based on innovation, technical execution, and impact.
+ The jury’s decision will be final.
+ A dditional Information 
+ Accommodation will not be provided .
+ Food and refreshments will be available throughout the hackathon.
+ Participants must follow all registration requirements, submission guidelines, deadlines, and rules communicated by the organizers.
+ Join HackZ’26 to transform your ideas into innovative, secure, and impactful solutions for real-world challenges!

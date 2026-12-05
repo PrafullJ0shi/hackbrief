@@ -1,0 +1,49 @@
+Kairos 2027
+Kairos 2027
+Round: Application Screening. Starts 2026-11-28T00:00:00+05:30. Ends 2026-12-28T23:00:00+05:30. Initial profile based screening where you will be shortlisted based on your profile's alignment with the role.
+About the Event: 
+ Kairos 2027 is a national-level 48-hour hackathon organised by the AWS Student Builder Group at Sathyabama Institute of Science and Technology, Chennai.
+ The event aims to bring together innovators, developers and technology enthusiasts to solve real-world challenges, collaborate and develop impactful solutions.
+ Eligibility: 
+ The hackathon is intended for participants interested in technology, innovation and problem-solving.
+ All participants must possess a valid physical college ID card.
+ Participants must register through the official registration portal.
+ Dual Registration Protocol: Every team leader and team member must RSVP on the official. This ensures compliance with global AWS Student Builder Group community tracking standards.
+ Team size must be between 3 and 6 members.
+ Finalist capacity is limited to up to 75 teams.
+ Team Formation 
+ Each team must consist of a minimum of 3 and a maximum of 6 members.
+ Inter-college team participation: Subject to organiser confirmation.
+ Inter-specialisation team participation: Subject to organiser confirmation.
+ Each participant must be associated with only one team unless otherwise permitted by the organisers.
+ Competition Format 
+ Event Format: Offline Hackathon
+ Duration: 48 Hours
+ Event Dates: 22 January 2027 – 24 January 2027
+ Venue: Sathyabama Indoor Auditorium, Chennai, Tamil Nadu, India
+ Round 0 Registration Deadline: 28 December 2026
+ Registration Fee: Free for Round 0 and Round 1
+ Finalist Capacity: Up to 75 teams
+ Detailed round structure, problem statements, submission requirements and round durations will be communicated by the organisers.
+ Competition Rules 
+ All teams must complete registration through the official registration portal.
+ Teams must follow the prescribed team-size limit of 3–6 members.
+ Participants must provide accurate information during registration.
+ All participants must possess a valid physical college ID card.
+ Every team leader and member must complete the mandatory Meetup RSVP.
+ Teams must comply with the official hackathon guidelines and instructions issued by the organising committee.
+ Participants must maintain professional conduct throughout the event.
+ All project submissions must follow the official submission instructions and deadlines.
+ Participants must respect intellectual property rights and avoid plagiarism.
+ Teams must comply with the venue and event safety regulations.
+ The organising committee's decisions regarding competition administration will be followed.
+ Additional rules regarding pre-built projects, external assistance, APIs, tools, code reuse and intellectual property will be communicated on the official event website.
+ Prizes and Benefits 
+ Cash Prize Pool: To be announced.
+ Additional Benefits: AI and Cloud Credits.
+ Further prize details will be announced by the organising team.
+ Registration 
+ Registration for Round 0 and Round 1 is free.
+ 8. Organiser Contact 
+ AWS Student Builder Group
+ Sathyabama Institute of Science and Technology, Chennai

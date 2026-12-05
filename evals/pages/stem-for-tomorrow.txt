@@ -1,0 +1,368 @@
+STEM For Tomorrow
+STEM For Tomorrow: Join a global community of student innovators to tackle real-world challenges through science, technology, engineering, and mathematics. - Devpost 
+ We've detected that you are using an unsupported browser. Please
+ upgrade your browser 
+ to Internet Explorer 10 or higher.
+ Log in
+ Sign up
+ Join a hackathon 
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Join a hackathon
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Log in
+ Sign up
+ STEM For Tomorrow 
+ Deadline: Dec 19, 2026 @ 12:00am PST 
+ Join hackathon 
+ Descend 
+ Overview 
+ My projects 
+ Participants (104) 
+ Rules 
+ Project gallery 
+ Updates 
+ Discussions 
+ STEM For Tomorrow
+ Join a global community of student innovators to tackle real-world challenges through science, technology, engineering, and mathematics. 
+ Join hackathon 
+ Who can participate
+ Above legal age of majority in country of residence
+ Students only
+ Companies/professional organizations excluded from participation
+ All countries/territories, excluding
+ standard exceptions 
+ View full rules 
+ December 19 at 3:00am EST to deadline
+ View schedule 
+ Deadline: Dec 19, 2026 @ 12:00am PST
+ Apple
+ Google
+ Outlook
+ Online
+ Public
+ 1 non-cash prize
+ 104 
+ participants
+ GlobalInnovationLeague
+ AR/VR
+ Beginner Friendly
+ Social Good
+ STEM for Tomorrow 2026 
+ Build Today. Engineer Tomorrow. 
+ About the Challenge 
+ STEM for Tomorrow is an international virtual hackathon designed to bring together passionate student innovators, developers, engineers, scientists, and problem-solvers from around the world.
+ Our mission is to empower the next generation of innovators to address real-world challenges through science, technology, engineering, and mathematics. Whether you're an experienced developer or participating in your first hackathon, this is your opportunity to explore new ideas, develop your skills, and turn your creativity into meaningful solutions.
+ We believe innovation should be accessible to everyone, regardless of experience, background, or location.
+ Competition Tracks 
+ Participants are encouraged to develop projects within any of the following areas:
+ Engineering & Infrastructure: Robotics, transportation, aerospace, civil engineering, and mechanical systems.
+ Computer Science & Artificial Intelligence: Software development, machine learning, automation, and emerging technologies.
+ Biology & Healthcare: Healthcare technology, biological simulations, accessibility, and public health.
+ Environmental Science & Sustainability: Renewable energy, climate solutions, conservation, and sustainable development.
+ Mathematics & Physics: Computational modeling, mathematical visualization, simulations, and optimization.
+ Open Innovation: Any original STEM-related project that addresses a meaningful problem.
+ Why Participate? 
+ Develop practical technical and problem-solving skills.
+ Build a project for your professional or academic portfolio.
+ Collaborate with students from around the world.
+ Challenge yourself to explore new technologies and disciplines.
+ Showcase your creativity, technical abilities, and innovative thinking.
+ Get Started 
+ Register for the hackathon through Devpost.
+ Choose a real-world problem that interests you.
+ Participate individually or form a team of up to four members.
+ Design, develop, and test your solution.
+ Submit your completed project through Devpost before the deadline.
+ Participation is completely free, and students of all experience levels are encouraged to join.
+ Submission Deadline: December 18, 2026, at 11:59 PM PST. 
+ The future isn't something we wait for. It's something we build.
+ Requirements
+ What to Build 
+ Develop an original STEM-related project that addresses a real-world problem, demonstrates a scientific or engineering concept, or introduces an innovative technological solution.
+ Projects may include, but are not limited to:
+ Websites and web applications
+ Mobile applications
+ Artificial intelligence and machine learning models
+ Engineering simulations and prototypes
+ Robotics and hardware projects
+ Scientific and mathematical visualizations
+ Environmental and sustainability solutions
+ Educational platforms
+ Data analysis and computational models
+ Participants may use any programming language, framework, software, or appropriately licensed development tool.
+ Projects will be evaluated based on innovation, technical implementation, potential impact, presentation, and relevance to STEM.
+ What to Submit 
+ All participants must submit the following through Devpost:
+ Project Title: A clear and original name for your project.
+ Project Description: Explain the problem, your proposed solution, and its intended impact.
+ Technical Implementation: Describe how your project works and the technologies used to build it.
+ Project Demonstration: Provide screenshots, a working prototype, or a live demonstration.
+ Source Code or Project Files: Include a GitHub repository or another accessible link containing the relevant project materials.
+ Demo Video: A 2–5 minute video demonstrating your project and explaining its functionality.
+ Acknowledgments: Disclose any external resources, pre-existing code, APIs, or artificial intelligence tools used.
+ Projects must contain meaningful original work completed during the hackathon period.
+ All submissions must be completed by December 18, 2026, at 11:59 PM PST. 
+ Hackathon Sponsors
+ Prizes
+ 1 non-cash prize
+ Grand Prize - Best Overall Project
+ $ 0 in cash
+ 1 winner
+ Second Place
+ $ 0 in cash
+ 1 winner
+ Third Place
+ $ 0 in cash
+ 1 winner
+ Engineering Innovation Award
+ $ 0 in cash
+ 1 winner
+ Excellence in Science & Mathematics
+ $ 0 in cash
+ 1 winner
+ Technology & AI Innovation Award
+ $ 0 in cash
+ 1 winner
+ Social Impact Award
+ $ 0 in cash
+ 1 winner
+ .XYZ Domain Registration Giveaway - $7,500 in Retail Value
+ 350 winners
+ Thanks to our sponsor .XYZ, up to 350 participants will receive a free .xyz domain registration for one year, allowing them to launch websites, showcase their projects, and build their online presence. Domains must be redeemed by January 31, 2027, and are subject to availability.
+ Judges
+ Ivan Ly 
+ Srivalli Kannappan 
+ Anshul Sharma 
+ Aarav Bedi 
+ Judging Criteria
+ Innovation & Creativity (25%) 
+ Evaluates the originality, creativity, and uniqueness of the project. Does the solution introduce a new idea or meaningfully improve an existing approach? (25%)
+ Technical Implementation (25%) 
+ Evaluates the technical quality, scientific accuracy, engineering methodology, complexity, and effective application of STEM principles. (25%)
+ Real-World Impact (20%) 
+ Evaluates the significance of the problem being addressed, the practical value of the proposed solution, and its potential to positively impact individuals, communities, industries, or the environment.
+ Functionality & Execution (20%) 
+ Evaluates how effectively the project accomplishes its intended purpose through demonstrated functionality, testing, reliability, feasibility, and overall completeness. (20%)
+ Presentation & Documentation (10%) 
+ Evaluates the clarity, organization, and professionalism of the project submission, including its description, demonstration video, technical documentation, and explanation of results.
+ Questions?
+ Email the hackathon manager 
+ Invite others to compete
+ Hackathon sponsors
+ This site is protected by reCAPTCHA and the Google
+ Privacy Policy and
+ Terms of Service apply.
+ Devpost
+ About 
+ Careers 
+ Contact 
+ Help 
+ Hackathons
+ Browse hackathons 
+ Explore projects 
+ Host a hackathon 
+ Hackathon guides 
+ Portfolio
+ Your projects 
+ Your hackathons 
+ Settings 
+ Connect
+ Twitter
+ Discord
+ Facebook
+ LinkedIn
+ © 2026 Devpost, Inc. All rights reserved.
+ Community guidelines 
+ Security 
+ CA notice 
+ Privacy policy 
+ Terms of service
+=====RULES=====
+STEM For Tomorrow: Join a global community of student innovators to tackle real-world challenges through science, technology, engineering, and mathematics. - Devpost 
+ We've detected that you are using an unsupported browser. Please
+ upgrade your browser 
+ to Internet Explorer 10 or higher.
+ Log in
+ Sign up
+ Join a hackathon 
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Join a hackathon
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Log in
+ Sign up
+ STEM For Tomorrow 
+ Deadline: Dec 19, 2026 @ 12:00am PST 
+ Join hackathon 
+ Descend 
+ Overview 
+ My projects 
+ Participants (104) 
+ Rules 
+ Project gallery 
+ Updates 
+ Discussions 
+ Official Competition Rules 
+ Eligibility 
+ The hackathon is open to students worldwide, subject to applicable laws and Devpost's eligibility requirements.
+ Participation is free.
+ Participants may compete individually or in teams of up to four members.
+ Participants must obtain parental or guardian permission when required.
+ Project Requirements 
+ Projects must be relevant to at least one STEM discipline.
+ Meaningful original development must occur during the official hackathon period.
+ Previously completed projects may not be submitted as entirely new work.
+ Open-source libraries, frameworks, APIs, and AI-assisted development tools are permitted when properly disclosed and licensed.
+ Participants must have permission to use all submitted materials.
+ Submission Guidelines 
+ All projects must be submitted through Devpost before December 18, 2026, at 11:59 PM PST.
+ Late or incomplete submissions may be disqualified.
+ Each participant may compete on only one team and submit one project.
+ Code of Conduct 
+ All participants are expected to maintain a respectful, inclusive, and professional environment. Harassment, discrimination, plagiarism, cheating, and other forms of misconduct are prohibited.
+ Judging 
+ Projects will be evaluated according to the published judging criteria. Judges must disclose conflicts of interest and recuse themselves when appropriate.
+ Intellectual Property 
+ Participants retain ownership of their original projects, subject to applicable third-party licenses and Devpost's terms.
+ Disqualification 
+ Organizers reserve the right to disqualify submissions that violate competition rules, contain plagiarized material, or misrepresent the work completed by participants.
+ Devpost
+ About 
+ Careers 
+ Contact 
+ Help 
+ Hackathons
+ Browse hackathons 
+ Explore projects 
+ Host a hackathon 
+ Hackathon guides 
+ Portfolio
+ Your projects 
+ Your hackathons 
+ Settings 
+ Connect
+ Twitter
+ Discord
+ Facebook
+ LinkedIn
+ © 2026 Devpost, Inc. All rights reserved.
+ Community guidelines 
+ Security 
+ CA notice 
+ Privacy policy 
+ Terms of service

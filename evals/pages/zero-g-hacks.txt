@@ -1,0 +1,324 @@
+Zero-G Hacks
+Zero-G Hacks: Layer by layer, turn weightless ideas into solid solutions that move the real world. - Devpost 
+ We've detected that you are using an unsupported browser. Please
+ upgrade your browser 
+ to Internet Explorer 10 or higher.
+ Log in
+ Sign up
+ Join a hackathon 
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Join a hackathon
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Log in
+ Sign up
+ Zero-G Hacks 
+ Deadline: Dec 7, 2026 @ 3:00am EST 
+ Join hackathon 
+ Descend 
+ Overview 
+ My projects 
+ Participants (67) 
+ Resources 
+ Rules 
+ Project gallery 
+ Updates 
+ Discussions 
+ Zero-G Hacks
+ Layer by layer, turn weightless ideas into solid solutions that move the real world.
+ Join hackathon 
+ Who can participate
+ Ages 13+ only
+ Students only
+ Companies/professional organizations excluded from participation
+ All countries/territories, excluding
+ standard exceptions 
+ View full rules 
+ December 07 at 3:00am EST to deadline
+ View schedule 
+ Deadline: Dec 7, 2026 @ 3:00am EST
+ Apple
+ Google
+ Outlook
+ Online
+ Public
+ $ 120 in cash
+ 67 
+ participants
+ Zero-G CAD
+ Beginner Friendly
+ Design
+ Open Ended
+ About the challenge
+ Zero-G Hacks is a 72-hour online 3D modeling and additive manufacturing competition challenging students to design original, print-ready solutions from scratch. Built around CAD engineering, slicing optimization, and design-for-manufacturing (DfAM), this event allows anyone with a computer to compete—no physical 3D printer required.
+ Secret Theme Reveal via Discord
+ To ensure a level playing field and verify that all CAD modeling and printing occurs strictly within the competition window, the official design prompt remains classified until kickoff. The theme and specific design parameters will be revealed live in our official Discord server ( https://discord.gg/TrfrcR64dY ) and posted via Devpost Updates the moment the hackathon begins on Friday, December 4, 2026, at 12:00 AM PST.
+ Get started
+ Register on this Devpost page and join our official community Discord server: https://discord.gg/TrfrcR64dY 
+ Prepare your preferred 3D modeling software (such as Autodesk Fusion, Onshape, SolidWorks, Blender, or Tinkercad) and slicing software (such as OrcaSlicer, PrusaSlicer, Bambu Studio, or UltiMaker Cura).
+ Tune into the Discord announcements channel at kickoff on Friday at 12:00 AM PST for the secret theme reveal, then model and slice your submission before Sunday at 11:59 PM PST.
+ Requirements
+ What to Build
+ Design and slice an original, print-ready 3D object from scratch during the official 72-hour hackathon period that solves the secret prompt announced on Discord at kickoff. You do not need access to a physical 3D printer to compete—every entry is judged on its 3D CAD geometry and slicer readiness. Both self-supporting geometry and intentional support structures are permitted.
+ What to Submit
+ To be eligible for judging, each Devpost project submission must include the following deliverables:
+ 3D Model File: Your exported .STEP or .STL file (original native CAD project files are also encouraged).
+ Slicer Proof: A clear screenshot or .3MF project file from a slicer (such as OrcaSlicer, PrusaSlicer, Bambu Studio, or Cura) displaying your part orientation, layer height, infill density, estimated print time/filament usage, and support configuration.
+ CAD Renders or Viewport Screenshots: At least two clear screenshots or renders showing different angles of your 3D model (plus an exploded or cross-section view if your design has moving parts or internal assemblies).
+ Short Pitch Video or Walkthrough (Optional / Max 60 Seconds): A brief screen-recording explaining how your design works and why you chose your print orientation—or a video of a physical test print if you happen to own a 3D printer.
+ Hackathon Sponsors
+ Prizes
+ $ 120 + in prizes
+ + other prizes
+ 1st Place
+ $ 60 in cash
+ 1 winner
+ $60 Amazon Gift Card, a 1-month Hedwig AI Pro subscription, and an Official Winner Certificate.
+ 2nd Place
+ $ 40 in cash
+ 1 winner
+ $40 Amazon Gift Card, a 1-month Hedwig AI Pro subscription, and an Official Winner Certificate.
+ 3rd Place
+ $ 20 in cash
+ 1 winner
+ $20 Amazon Gift Card, a 1-month Hedwig AI Pro subscription, and an Official Winner Certificate.
+ Popularity Award
+ 1 winner
+ Awarded to the project with the highest community vote count on Devpost. Includes a 1-month Hedwig AI Pro subscription and an Official Winner Certificate.
+ Honorary Innovation Award
+ 1 winner
+ Awarded by the judging panel for standout mechanical creativity or clever design-for-manufacturing techniques. Includes a 1-month Hedwig AI Pro subscription and an Official Winner Certificate.
+ Judges
+ Krrish Anand 
+ Neshanth Anand 
+ Judging Criteria
+ Theme Alignment & Functionality 
+ How effectively the 3D model addresses the secret prompt revealed at kickoff and whether the mechanical design works practically as intended.
+ CAD Modeling & Engineering Quality 
+ Cleanliness of the 3D geometry, thoughtful use of tolerances and clearances for moving or interlocking parts, and overall structural soundness.
+ Slicer Readiness & Printability 
+ How well the part is oriented and configured in the slicer for real-world additive manufacturing, including smart management of overhangs, bridging, infill, and support structures.
+ Creativity & Presentation 
+ Originality of the concept combined with clear CAD renders, well-documented slicer settings, and an informative project overview.
+ Questions?
+ Email the hackathon manager 
+ Invite others to compete
+ Hackathon sponsors
+ This site is protected by reCAPTCHA and the Google
+ Privacy Policy and
+ Terms of Service apply.
+ Devpost
+ About 
+ Careers 
+ Contact 
+ Help 
+ Hackathons
+ Browse hackathons 
+ Explore projects 
+ Host a hackathon 
+ Hackathon guides 
+ Portfolio
+ Your projects 
+ Your hackathons 
+ Settings 
+ Connect
+ Twitter
+ Discord
+ Facebook
+ LinkedIn
+ © 2026 Devpost, Inc. All rights reserved.
+ Community guidelines 
+ Security 
+ CA notice 
+ Privacy policy 
+ Terms of service
+=====RULES=====
+Zero-G Hacks: Layer by layer, turn weightless ideas into solid solutions that move the real world. - Devpost 
+ We've detected that you are using an unsupported browser. Please
+ upgrade your browser 
+ to Internet Explorer 10 or higher.
+ Log in
+ Sign up
+ Join a hackathon 
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Join a hackathon
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Log in
+ Sign up
+ Zero-G Hacks 
+ Deadline: Dec 7, 2026 @ 3:00am EST 
+ Join hackathon 
+ Descend 
+ Overview 
+ My projects 
+ Participants (67) 
+ Resources 
+ Rules 
+ Project gallery 
+ Updates 
+ Discussions 
+ Dates (Pacific Time / PST) 
+ Secret Theme Reveal (on Discord) and Hacking Period Begins: Friday, December 4, 2026, at 12:00 AM PST
+ Submission Deadline: Sunday, December 6, 2026, at 11:59 PM PST
+ Judging Period: Monday, December 7, 2026, at 12:00 AM PST – Tuesday, December 8, 2026, at 5:00 PM PST
+ Winners Announced: Tuesday, December 8, 2026, at 6:00 PM PST
+ Eligibility
+ Open to all students ages 13 and older who are currently enrolled in middle school, high school, or an accredited college or university.
+ Participants may compete individually or in teams of up to 3 members.
+ Project and Submission Requirements
+ Original 3D Modeling Only: All CAD modeling and slicing must be completed exclusively during the official 72-hour competition window following the secret theme reveal on Discord. Pre-existing models downloaded from repositories (such as Thingiverse, Printables, or MakerWorld) or created prior to kickoff are strictly prohibited.
+ No Physical Printer or Simulations Required: Participants do not need a physical 3D printer, nor do they need to run Finite Element Analysis (FEA) or stress simulations. Projects are evaluated on 3D modeling execution, mechanical ingenuity, and slicer manufacturability.
+ Code of Conduct: All participants must maintain professional and respectful conduct across Discord, Devpost, and all event communications. Harassment, plagiarism, or unsportsmanlike behavior will result in immediate disqualification.
+ Prizes and Recognition
+ All winners receive official digital winner certificates, and top teams will earn cash gift cards and productivity software subscriptions sponsored by Hedwig AI ( https://hedwig-ai.com/ ):
+ 1st Place: $60 Amazon Gift Card + 1-Month Hedwig AI Pro Subscription + Official Winner Certificate
+ 2nd Place: $40 Amazon Gift Card + 1-Month Hedwig AI Pro Subscription + Official Winner Certificate
+ 3rd Place: $20 Amazon Gift Card + 1-Month Hedwig AI Pro Subscription + Official Winner Certificate
+ Popularity Award (Community Favorite): 1-Month Hedwig AI Pro Subscription + Official Winner Certificate
+ Honorary Innovation Award: 1-Month Hedwig AI Pro Subscription + Official Winner Certificate
+ Judging Criteria and Winner Selection
+ All eligible submissions will be evaluated by our judging panel following the submission deadline based on the following four equally weighted criteria (25% each):
+ Theme Alignment and Functionality (25%): How effectively the 3D model addresses the secret prompt revealed at kickoff and whether the mechanical design works practically as intended.
+ CAD Modeling and Engineering Quality (25%): Cleanliness of the 3D geometry, thoughtful use of tolerances and clearances for moving or interlocking parts, and overall structural soundness.
+ Slicer Readiness and Printability (25%): How well the part is oriented and configured in the slicer for real-world additive manufacturing, including smart management of overhangs, bridging, infill, and support structures.
+ Creativity and Presentation (25%): Originality of the concept combined with clear CAD renders, well-documented slicer settings, and an informative project overview.
+ Devpost
+ About 
+ Careers 
+ Contact 
+ Help 
+ Hackathons
+ Browse hackathons 
+ Explore projects 
+ Host a hackathon 
+ Hackathon guides 
+ Portfolio
+ Your projects 
+ Your hackathons 
+ Settings 
+ Connect
+ Twitter
+ Discord
+ Facebook
+ LinkedIn
+ © 2026 Devpost, Inc. All rights reserved.
+ Community guidelines 
+ Security 
+ CA notice 
+ Privacy policy 
+ Terms of service

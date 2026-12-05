@@ -1,0 +1,108 @@
+Parallax Hackathon 2026
+Parallax Hackathon 2026
+Round: Round 1 - Idea Submission. Starts 2026-11-25T14:04:00+05:30. Ends 2026-12-13T23:59:00+05:30. Look beyond the obvious. Show us a perspective worth building. 
+ Explore any problem, opportunity, or unmet need from a different perspective. Challenge conventional thinking and come up with an innovative solution.
+ Submit a short PPT presentation explaining the problem or inefficiency you've discovered, who it affects, and how your idea can improve it.
+ The most promising and innovative ideas will be shortlisted for the next stage. (Refer to the Rules section for the required PPT structure.)
+ Join the WhatsApp group for updates and communication: 
+ https://chat.whatsapp.com/JpPpuYYCOO32WLX2u6Orlj?s=cl&p=a&iam=2
+Round: Final Round – Pitch & Prototype Demo. Starts 2026-12-20T10:00:00+05:30. Ends 2026-12-20T21:00:00+05:30. The Top 10 shortlisted teams will proceed to the Final Round. Each team will be required to submit a 5 minutes pitch video presenting their idea and demonstrating their working solution. The video should cover:
+ Problem and target users
+ Proposed solution
+ Key features
+ Technology and implementation
+ Working product/prototype demonstration 
+ Impact and future scope
+Parallax Hackathon 2026, is an open-innovation hackathon that challenges you to look beyond the obvious, explore problems from different perspectives, and turn bold ideas into meaningful solutions. 
+ Whether you're passionate about AI, software development, emerging technologies, or solving real-world challenges, this is your opportunity to experiment, collaborate, create, and bring your ideas to life. 
+ Think differently. Build boldly. Change perspectives. 
+ Parallax Hackathon 2026: Build Beyond Perspective. 
+ Tracks: 
+ AI & Intelligent Systems
+ Software & Developer Tools
+ Healthcare & Wellbeing
+ Education & Learning
+ Finance & Commerce
+ Social Impact & Accessibility
+ Mobility & Urban Systems
+ Cybersecurity & Privacy
+ Productivity & Automation
+ Open Innovation
+ Tracks are provided for guidance only. Participants are free to build beyond these categories. 
+ Why Participate? 
+ Build Without Limits: Choose any problem, idea, or opportunity worth exploring.
+ Think Differently: Challenge conventional approaches and experiment with fresh ideas.
+ Turn Ideas Into Reality: Build a working product or functional prototype.
+ Embrace Experimentation: Explore technologies, test possibilities, and try unconventional approaches.
+ Collaborate & Create: Connect with developers, designers, AI/ML enthusiasts, and innovators.
+ Showcase Your Skills: Build a project you can demonstrate and add to your portfolio.
+ Learn From Experts: Gain feedback and insights from mentors and industry professionals.
+ Get Recognized: Showcase your creativity, technical skills, and problem-solving abilities.
+ Eligibility: 
+ ChaosCore welcomes anyone interested in building with technology, including:
+ Students
+ Software Developers
+ Engineers
+ AI/ML Enthusiasts
+ Researchers
+ Entrepreneurs & Startup Builders
+ Anyone interested in building with technology
+ Team Size: 1 - 4 members
+ Solo participation is allowed, and cross-college, cross-disciplinary teams are welcome.
+ Event Format: 
+ Round 1 - Idea Submission: 
+ Every great creation starts with an idea. Identify a problem, opportunity, or unmet need and propose a solution worth building.
+ Teams must submit a short PPT presentation covering the following:
+  Project Title, Chosen Track, Team Name & Members
+  The Problem / Opportunity
+  Target Users & Why the Problem Matters
+  Your Proposed Solution
+  Existing Solutions / Current Approach
+  How It Works / User Flow
+  Technology Stack & Project Architecture
+  Basic Implementation Approach
+ The most promising ideas will be shortlisted for the Final Round.
+ Final Round - Pitch & Prototype Demo: 
+ The top 10 shortlisted teams will advance to the Final Round.
+ Each team must submit a 5 minute pitch video presenting its project and demonstrating the working solution or functional prototype.
+ The video should cover: 
+ Problem and target users
+ Proposed solution
+ Key features and functionality
+ Technology stack and implementation
+ Working product / prototype demonstration
+ Impact and future scope
+ The judging panel will evaluate how effectively each team transforms an idea into a practical, innovative, and meaningful solution.
+ What matters most? What you built, how well it works, the problem it solves, and the value it creates. 
+ The top 3 teams will be selected as winners based on the final judging scores.
+ Rules and Guidelines: 
+ Team size must be 1 - 4 members.
+ Cross-college and cross-disciplinary teams are allowed.
+ Participants may choose their own problem statement and domain.
+ There are no restrictions on programming languages, frameworks, or technologies.
+ AI tools and coding assistants are allowed.
+ Projects should demonstrate meaningful development during the hackathon.
+ Previously built projects must not be presented as entirely new work; existing components must be disclosed.
+ Teams must acknowledge external APIs, datasets, libraries, and open-source components used.
+ Plagiarism, copied submissions, and other unfair practices will result in disqualification.
+ Teams must clearly explain their problem, solution, implementation, and impact.
+ All submissions must meet the specified deadlines and requirements.
+ The judges' decisions will be final and binding.
+ Judging Criteria: 
+ Problem Understanding – 15% 
+ Problem-Solution Fit – 20% 
+ Innovation & Originality – 15% 
+ Feasibility & Implementation Approach – 30% 
+ Impact & Value Potential – 10% 
+ Idea Explanation & Clarity – 10% 
+ Rewards and Recognition: 
+ Top-performing teams will receive:
+ Winner / Runner - Up Certificates for the top 3 teams
+ Certificates of Merit for the top 10 teams
+ Participation Certificates for eligible participants
+ Networking Opportunities with fellow builders and professionals
+ Open-Source Recognition for noteworthy contributions
+ About Invoqe: 
+ Invoqe is a student-built technology initiative focused on helping the next generation of builders learn by creating real products.
+ We believe that the best way to develop engineering and problem-solving skills is to build, experiment, collaborate, and ship.
+ Through hackathons, internships, mentorship, and hands-on projects, Invoqe creates opportunities for students, developers, and aspiring engineers to move beyond tutorials and build solutions to real-world problems.

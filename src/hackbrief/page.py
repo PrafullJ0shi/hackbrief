@@ -4,10 +4,13 @@ from __future__ import annotations
 import html
 import json
 import re
+import shutil
+import subprocess
+import urllib.error
 import urllib.request
 from dataclasses import dataclass
 
-UA = {"User-Agent": "Mozilla/5.0 (hackbrief/0.1; +https://github.com/PrafullJ0shi/hackbrief)"}
+UA = {"User-Agent": "Mozilla/5.0", "Accept": "text/html,application/json"}
 
 
 @dataclass
@@ -28,8 +31,18 @@ def html_to_text(h: str) -> str:
 
 def _get(url: str, timeout: float = 30.0) -> str:
     req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read().decode("utf-8", "replace")
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        # Some sites (Devpost) refuse Python's HTTP client but serve curl, which ships with
+        # Windows 10+, macOS and Linux. Fall back to it when present.
+        if e.code == 403 and shutil.which("curl"):
+            out = subprocess.run(["curl", "-sL", "--max-time", str(int(timeout)), "-A", "Mozilla/5.0", url],
+                                 capture_output=True, timeout=timeout + 5)
+            if out.returncode == 0 and out.stdout:
+                return out.stdout.decode("utf-8", "replace")
+        raise
 
 
 def _unstop(url: str, oid: str) -> Page:

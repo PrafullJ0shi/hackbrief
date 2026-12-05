@@ -1,0 +1,494 @@
+Creators AI Winter Challenge 
+Creators AI Winter Challenge : Create , Build , Inspire !! - Devpost 
+ We've detected that you are using an unsupported browser. Please
+ upgrade your browser 
+ to Internet Explorer 10 or higher.
+ Log in
+ Sign up
+ Join a hackathon 
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Join a hackathon
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Log in
+ Sign up
+ Creators AI Winter Challenge 
+ Deadline: Dec 5, 2026 @ 5:00pm EST 
+ Join hackathon 
+ Descend 
+ Overview 
+ My projects 
+ Participants (220) 
+ Resources 
+ Rules 
+ Project gallery 
+ Updates 
+ Discussions 
+ Creators AI Winter Challenge 
+ Create , Build , Inspire !!
+ Join hackathon 
+ Who can participate
+ Above legal age of majority in country of residence
+ Students only
+ Companies/professional organizations excluded from participation
+ All countries/territories, excluding
+ standard exceptions 
+ View full rules 
+ December 05 at 5:00pm EST to deadline
+ View schedule 
+ Deadline: Dec 5, 2026 @ 5:00pm EST
+ Apple
+ Google
+ Outlook
+ Online
+ Public
+ 7 non-cash prizes
+ 220 
+ participants
+ Creators AI 
+ Enterprise
+ Fintech
+ Productivity
+ Welcome to the Open Innovation Hackathon 
+ An Open Platform for Ideas, Creativity and Innovation 
+ Welcome to an initiative designed for individuals who believe that innovation should have no boundaries. This hackathon is an open-ended creative and problem-solving experience that invites participants from diverse backgrounds to explore ideas, experiment with possibilities, and transform their imagination into meaningful projects.
+ Unlike conventional hackathons that revolve around a predetermined technical theme, a mandatory problem statement, or a restricted development environment, this initiative embraces the freedom to create. Participants are not confined to a particular industry, discipline, technology, programming language, or category. Whether your interests lie in artificial intelligence, education, sustainability, finance, healthcare, cybersecurity, productivity, entertainment, social impact, design, automation, or an entirely unexplored field, you are welcome to bring your vision to life.
+ The fundamental philosophy behind this hackathon is simple: great ideas should be encouraged, not restricted by boundaries. 
+ A Space Where Every Idea Has a Place 
+ Innovation does not always originate from established developers or experienced engineers. It can emerge from students, independent creators, designers, researchers, entrepreneurs, artists, and individuals who simply recognise an opportunity to make something better.
+ This hackathon welcomes participants with different levels of experience and encourages them to approach challenges from their own perspectives. You may choose to develop a sophisticated digital product, design an interactive website, create a useful application, build an automation tool, develop a creative prototype, explore an emerging technology, or present an unconventional solution to an everyday problem.
+ There is no requirement to follow a particular development methodology. Participants are encouraged to identify an idea that genuinely interests them, understand the problem they wish to address, and develop a solution that reflects their creativity, reasoning, and execution.
+ What Makes This Hackathon Different? 
+ The distinguishing feature of this initiative is its open participation philosophy. Rather than asking everyone to solve the same problem, we invite participants to demonstrate what they can envision and accomplish independently.
+ The emphasis is placed on:
+ Originality: Encouraging fresh perspectives, unconventional thinking, and ideas that demonstrate independent creativity.
+ Practical Value: Recognising projects that address genuine needs, simplify existing processes, or introduce meaningful improvements.
+ Creative Freedom: Allowing participants to select their own domain, project concept, development tools, and implementation strategy.
+ Execution: Appreciating the ability to translate an idea into a working demonstration, prototype, or thoughtfully developed project.
+ Clarity: Valuing projects that communicate their purpose, intended audience, functionality, and potential impact effectively.
+ Learning and Exploration: Providing an opportunity to experiment with unfamiliar technologies, discover new approaches, and develop practical experience.
+ Who Can Participate? 
+ The hackathon is open to individuals who are enthusiastic about creating, experimenting, and solving problems. Students, developers, designers, researchers, technology enthusiasts, independent innovators, and interdisciplinary teams are encouraged to participate.
+ You do not need to be an expert in a particular technology to take part. What matters is your willingness to explore an idea, work towards its implementation, and present your contribution meaningfully.
+ Participants may work individually or in teams, subject to the participation and team-size limits specified on the event registration page.
+ Your Idea. Your Direction. Your Creation. 
+ We encourage participants to think beyond conventional project categories. An idea does not need to be complicated to be valuable, nor does a project need an extensive technical architecture to demonstrate innovation.
+ A simple solution that addresses a real problem with clarity and effectiveness can be just as meaningful as a complex technological product.
+ Your submission should represent your own creative direction, demonstrate a genuine effort towards implementation, and communicate what you have set out to achieve.
+ The Opportunity Ahead 
+ This hackathon is more than an opportunity to submit a project. It is an invitation to challenge assumptions, explore possibilities, exchange perspectives, and experience the process of turning an idea into something tangible.
+ Every participant brings a different perspective, and every project contributes to a wider environment of creativity and experimentation.
+ We invite you to participate with curiosity, approach your work with integrity, and create something that reflects your own vision.
+ There is no prescribed idea to follow and no single direction to pursue. The possibilities are yours to explore. 
+ Bring your imagination, build with purpose, and let your work speak for itself.
+ The next idea worth exploring could be yours. 
+ Requirements
+ Project Submission Guidelines 
+ Every participant is expected to submit a project that reflects their original concept, creative approach, and development efforts. Since this is an open-theme hackathon, there is no compulsory project category, technology stack, programming language, or predefined problem statement. You are free to decide what you wish to create and how you intend to bring it to life.
+ However, all submissions must provide sufficient information for the evaluation panel to understand the project's purpose, implementation, functionality, and overall value.
+ 1. Project Title 
+ Provide a clear, distinctive, and relevant name for your project. The title should communicate the identity of your creation and make it easy for reviewers to recognise your submission.
+ Avoid using generic titles wherever possible. You are encouraged to choose a name that reflects the concept, functionality, or intended purpose of your project.
+ 2. Project Description 
+ Include a detailed explanation of your project covering:
+ What your project is designed to accomplish.
+ Which problem, requirement, or opportunity it addresses.
+ Why you decided to develop this particular idea.
+ Who would benefit from using your solution.
+ What makes your approach distinctive.
+ How the project works and what its primary functionalities are.
+ What technologies, tools, platforms, or methodologies were used.
+ Your description should be sufficiently detailed to help someone unfamiliar with your project understand its purpose without requiring additional explanations.
+ 3. Working Demonstration 
+ Participants should provide evidence of their project's implementation. Depending on the nature of the submission, this may include:
+ A live website or publicly accessible application.
+ A deployed software product.
+ A working prototype.
+ A demonstration video.
+ An interactive design or product walkthrough.
+ Screenshots demonstrating important functionalities.
+ A presentation showing the project's workflow and implementation.
+ Projects that are not fully deployed may still be submitted, provided that their current implementation and working capabilities are clearly demonstrated.
+ 4. Source Code and Development Files 
+ For projects involving software development, participants are encouraged to provide a publicly accessible GitHub repository or another suitable source-code repository.
+ The repository should contain relevant project files, implementation details, and instructions necessary to understand or run the project.
+ For non-code submissions, participants may provide relevant design files, documentation, prototypes, or other supporting materials.
+ Do not upload confidential information, private credentials, API keys, passwords, or personal information.
+ 5. Project Demonstration Video 
+ Participants are encouraged to include a short demonstration video explaining their project.
+ The video should ideally cover:
+ A brief introduction to the project.
+ The problem or opportunity being addressed.
+ The main functionalities and features.
+ A demonstration of the actual implementation.
+ The technologies or tools used, where applicable.
+ The intended impact and possible future improvements.
+ The video should demonstrate the actual project rather than relying entirely on slides or promotional material.
+ 6. Team Information 
+ Every submission must accurately identify its contributing members. Ensure that the names and details of all team members are correctly entered on Devpost.
+ Only individuals who genuinely contributed to the submitted project should be listed as team members.
+ 7. Originality and Ownership 
+ All projects must represent genuine participant effort. Previously developed work may be used as a foundation only when its existing status and contributions are transparently disclosed.
+ Third-party libraries, open-source components, publicly available datasets, APIs, templates, and development tools may be used where their licences and applicable terms permit.
+ Participants must acknowledge substantial external resources and clearly distinguish their own contributions from pre-existing work.
+ 8. Final Submission Checklist 
+ Before submitting, ensure that your Devpost entry includes:
+ A project title.
+ A comprehensive project description.
+ An explanation of the problem or opportunity.
+ A description of the proposed solution.
+ A list of important features and functionalities.
+ Relevant technologies, tools, or resources used.
+ A working demonstration or supporting evidence.
+ A source-code repository or relevant project files, where applicable.
+ A demonstration video, if available.
+ Correct team-member information.
+ Important Notice 
+ There is no requirement to develop a particular type of application or follow a fixed technical approach. The purpose of this hackathon is to encourage independent thinking and creative implementation.
+ Submissions will be assessed on the basis of their demonstrated merits, originality, clarity, execution, and relevance to their intended purpose.
+ Ensure that all information submitted on Devpost is accurate and that your project is accessible to the evaluation panel.
+ Build what you believe is worth building, and present it with clarity and confidence. 
+ Hackathon Sponsors
+ Prizes
+ 7 non-cash prizes
+ 1st Place – Overall Champion
+ 1 winner
+ The highest-ranked project will receive the Overall Champion recognition.
+ - Official 1st Place Winner Certificate.
+- Special recognition as the Overall Champion of the hackathon.
+- Featured project placement on the hackathon's official showcase, subject to organiser approval.
+- Recognition across the event's official communication and social media platforms.
+- Opportunity to be highlighted in the organiser's community and future event announcements.
+- Special digital winner badge recognising the team's achievement.
+ 2nd Place – Outstanding Innovation
+ 1 winner
+ The second-ranked project will be recognised for its quality, creativity, and execution.
+ - Official 2nd Place Winner Certificate.
+- Special recognition as the Second Place Winner.
+- Featured mention in the official winners announcement.
+- Digital achievement badge for the project or team.
+- Opportunity to have the project showcased in the hackathon's project gallery.
+- Recognition for the team's contribution to the event.
+ 3rd Place – Excellence in Execution
+ 1 winner
+ The third-ranked project will be acknowledged for its overall performance and contribution.
+ - Official 3rd Place Winner Certificate.
+- Recognition as the Third Place Winner.
+- Featured mention in the official results announcement.
+- Digital winner badge for the team.
+- Opportunity to showcase the project through the organiser's official channels.
+- Recognition for demonstrating strong execution and problem-solving.
+ 4th–10th Place – Top 10 Finalists
+ 10 winners
+ Projects ranked from fourth to tenth will receive special finalist recognition.
+ - Official Top 10 Finalist Certificate.
+- Recognition in the official Top 10 leaderboard.
+- Digital finalist badge.
+- Inclusion in the hackathon's final project showcase, subject to submission and organiser review.
+- Special mention in the event's closing announcement.
+- Recognition as one of the ten highest-ranked projects in the competition.
+ Theme-Based Special Recognition
+ 10 winners
+ In addition to the overall rankings, the hackathon may recognise exceptional projects across different themes and areas of innovation. These recognitions are intended to celebrate strengths that may not always be reflected in the overall leaderboard.
+ - Best Design & Creativity:For projects demonstrating exceptional visual presentation, originality, and creative thinking.
+- Best Problem-Solving Idea: For a project that addresses a meaningful problem with a thoughtful approach.
+- Best Social Impact Project: For an initiative focused on community welfare, accessibility, sustainability, or positive social change.
+- Best Emerging Innovation: For an original concept that demonstrates fresh thinking and future potential.
+- Best User Experience: For a project that provides an intuitive, accessible, and user-friendly experience.
+- Best Research & Concept: For projects demonstrating strong research, conceptual depth, and a well-developed approach.
+- Most Promising Project: For an entry with significant potential for further development and real-world application.
+ Each special recognition will be subject to the availability of eligible submissions and the organisers' evaluation process. A project may receive an overall ranking as well as a theme-based recognition where applicable.
+ Referral Rewards – Community Contributor Recognition
+ 100 winners
+ We believe that a strong hackathon community grows through the people who introduce others to new opportunities. Participants who refer genuine applicants and help expand the event's reach may receive special referral recognition.
+ - Official Referral Contributor Certificate for eligible participants.
+- Special recognition for bringing new participants into the hackathon community.
+- Digital referral achievement badge.
+- Recognition for verified referrals that successfully complete registration.
+- Special mention for outstanding community contributors, subject to organiser approval.
+- Recognition for participants who help promote the event through legitimate community networks.
+ Referral rewards will be based on verified registrations and the referral guidelines announced by the organisers. Self-referrals, duplicate registrations, misleading promotions, or artificial sign-ups will not qualify.
+ Participation Rewards – Everyone Deserves Recognition
+ 100 winners
+ The hackathon is an opportunity to learn, experiment, collaborate, and present ideas. Every eligible participant who completes the required participation and submission process will be considered for participation recognition.
+ - Official **Certificate of Participation**.
+- Recognition as an official participant of the hackathon.
+- Opportunity to have the submitted project listed in the event's project showcase, subject to eligibility and submission requirements.
+- Digital participation badge, where provided by the organisers.
+- Opportunity to connect with other participants and become part of the hackathon community.
+- Recognition for taking the initiative to participate, create, and present an idea.
+ Participation certificates will be issued to eligible participants in accordance with the event's completion and submission requirements. Registration alone may not qualify for a certificate.
+ Judges
+ Creators-AI Jury Panel 
+ Want to Judge...mail us !! [email protected] 
+ Morgan Dolan 
+ Executive head of Marketing at Byte Dance 
+ Abhishek Kumar 
+ Software Developer ll , Meta California 
+ Judging Criteria
+ Presentation 
+ Working 
+ Github link provided 
+ Questions?
+ Email the hackathon manager 
+ Invite others to compete
+ Hackathon sponsors
+ This site is protected by reCAPTCHA and the Google
+ Privacy Policy and
+ Terms of Service apply.
+ Devpost
+ About 
+ Careers 
+ Contact 
+ Help 
+ Hackathons
+ Browse hackathons 
+ Explore projects 
+ Host a hackathon 
+ Hackathon guides 
+ Portfolio
+ Your projects 
+ Your hackathons 
+ Settings 
+ Connect
+ Twitter
+ Discord
+ Facebook
+ LinkedIn
+ © 2026 Devpost, Inc. All rights reserved.
+ Community guidelines 
+ Security 
+ CA notice 
+ Privacy policy 
+ Terms of service
+=====RULES=====
+Creators AI Winter Challenge : Create , Build , Inspire !! - Devpost 
+ We've detected that you are using an unsupported browser. Please
+ upgrade your browser 
+ to Internet Explorer 10 or higher.
+ Log in
+ Sign up
+ Join a hackathon 
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Join a hackathon
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Log in
+ Sign up
+ Creators AI Winter Challenge 
+ Deadline: Dec 5, 2026 @ 5:00pm EST 
+ Join hackathon 
+ Descend 
+ Overview 
+ My projects 
+ Participants (220) 
+ Resources 
+ Rules 
+ Project gallery 
+ Updates 
+ Discussions 
+ Official Hackathon Rules and Regulations 
+ Participation in this hackathon is subject to the following rules and regulations. These provisions are intended to maintain fairness, transparency, originality, and professional conduct throughout the event.
+ All participants are expected to read and understand these guidelines before registering and submitting their projects.
+ 1. Open-Theme Participation 
+ This is an open-theme hackathon. Participants are free to select their own project ideas, problem statements, industries, domains, and development approaches.
+ There is no mandatory technical category, programming language, framework, or technology stack. Projects may involve software, websites, applications, prototypes, creative digital solutions, research-based concepts, or other legitimate forms of innovation.
+ Participants are responsible for ensuring that their submissions are relevant to the overall purpose of the hackathon.
+ 2. Eligibility and Registration 
+ Participants must complete the official registration process.
+ All registration information must be accurate and authentic.
+ Participants must comply with the eligibility requirements published on the event registration page.
+ Individuals may participate independently or as members of a registered team, subject to the announced team-size limits.
+ Every team member must be appropriately identified in the submission.
+ Duplicate registrations or misleading participant information may result in disqualification.
+ 3. Project Originality 
+ Originality is an essential requirement.
+ Participants are expected to submit work that genuinely reflects their own ideas, efforts, and contributions.
+ The following practices are permitted, subject to appropriate acknowledgement:
+ Using open-source software and libraries.
+ Using publicly available APIs and development frameworks.
+ Using legitimate third-party services and resources.
+ Using AI-assisted development and productivity tools.
+ Using publicly accessible datasets and reference materials.
+ Incorporating existing components where their use is properly disclosed.
+ However, participants must not claim another person's work, pre-existing commercial product, or externally developed project as their own original creation.
+ Any substantial pre-existing work must be disclosed clearly.
+ 4. Use of Artificial Intelligence 
+ Participants may use artificial intelligence tools for research, brainstorming, coding assistance, design, documentation, content generation, debugging, and other legitimate development activities.
+ The use of AI does not automatically disqualify a submission.
+ However, participants must understand their projects and be able to explain their implementation. AI-generated content, code, designs, or other substantial contributions should be disclosed where relevant.
+ Submitting generated material without understanding or representing it honestly may negatively affect evaluation.
+ 5. Submission Requirements 
+ All submissions must be completed through the official Devpost hackathon page.
+ Participants must submit their projects before the announced deadline.
+ Incomplete, inaccessible, misleading, or improperly documented submissions may receive reduced consideration.
+ Participants must provide accurate project descriptions and supporting links.
+ Any changes made after the deadline may be disregarded unless explicitly permitted by the organisers.
+ Participants are responsible for ensuring that their links, repositories, and demonstrations remain accessible during evaluation.
+ 6. Evaluation and Judging 
+ Projects will be reviewed by the designated evaluation panel.
+ The evaluation may consider the following aspects:
+ Originality and creativity of the idea.
+ Relevance and usefulness of the proposed solution.
+ Quality of implementation and execution.
+ Functionality and completeness.
+ Presentation and clarity of documentation.
+ Potential practical value and future development possibilities.
+ The organisers reserve the right to determine the final evaluation process and address circumstances not explicitly covered in these guidelines.
+ Judging decisions, once finalised and officially communicated, will be considered final, subject to any corrections required for administrative or factual errors.
+ 7. Code of Conduct 
+ All participants must maintain professional, respectful, and constructive behaviour throughout the hackathon.
+ Harassment, discrimination, intimidation, abusive language, personal attacks, impersonation, and deliberate disruption of other participants' work are strictly prohibited.
+ Participants must respect the intellectual property, privacy, and personal boundaries of others.
+ Any concerns regarding inappropriate conduct may be reported to the organising committee for review.
+ 8. Intellectual Property 
+ Participants retain ownership of the original intellectual property they create, subject to third-party licences and applicable laws.
+ By submitting a project, participants grant the organisers permission to display project titles, descriptions, publicly submitted materials, and project links for legitimate event-related publicity, recognition, and reporting purposes.
+ No transfer of project ownership is implied by participation.
+ 9. Disqualification 
+ The organising committee reserves the right to disqualify submissions involving plagiarism, fraudulent information, impersonation, deliberate manipulation of evaluation, infringement of intellectual property, or serious violations of the code of conduct.
+ Disqualification decisions will be based on the circumstances and available evidence.
+ 10. Organisers' Authority 
+ The organising committee reserves the right to clarify, amend, or update these rules when necessary for the fair and effective administration of the hackathon.
+ Any significant updates will be communicated through the official event channels.
+ By registering and submitting a project, participants acknowledge that they have read and agreed to these regulations.
+ Fair participation, original thinking, mutual respect, and responsible innovation form the foundation of this hackathon. 
+ Devpost
+ About 
+ Careers 
+ Contact 
+ Help 
+ Hackathons
+ Browse hackathons 
+ Explore projects 
+ Host a hackathon 
+ Hackathon guides 
+ Portfolio
+ Your projects 
+ Your hackathons 
+ Settings 
+ Connect
+ Twitter
+ Discord
+ Facebook
+ LinkedIn
+ © 2026 Devpost, Inc. All rights reserved.
+ Community guidelines 
+ Security 
+ CA notice 
+ Privacy policy 
+ Terms of service

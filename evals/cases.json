@@ -1,0 +1,245 @@
+[
+ {
+  "id": "creators-ai-winter",
+  "url": "https://creators-ai-winter-challenge.devpost.com/",
+  "deadline": "2026-12-06 03:30"
+ },
+ {
+  "id": "dev-winter-of-creativity",
+  "url": "https://devwoc.devpost.com/",
+  "deadline": "2026-12-06 03:30"
+ },
+ {
+  "id": "deck-the-pixels",
+  "url": "https://deckthepixels.devpost.com/",
+  "deadline": "2026-12-08 02:30"
+ },
+ {
+  "id": "learn-specs",
+  "url": "https://learn-specs.devpost.com/",
+  "deadline": "2026-12-08 03:30",
+  "deliverables": [
+   "repo",
+   "video"
+  ]
+ },
+ {
+  "id": "zero-g-hacks",
+  "url": "https://zero-g-hacks.devpost.com/",
+  "deadline": "2026-12-07 13:30"
+ },
+ {
+  "id": "zyrelyx",
+  "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+  "deadline": "2026-12-07 10:30",
+  "team_max": 4,
+  "deliverables": [
+   "repo",
+   "video",
+   "live_link"
+  ]
+ },
+ {
+  "id": "peninsula",
+  "url": "https://peninsula-innovation-hackathon.devpost.com/",
+  "deadline": "2026-12-11 03:30"
+ },
+ {
+  "id": "hetic-founders",
+  "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+  "deadline": "2026-12-19 03:30"
+ },
+ {
+  "id": "innovate-for-impact",
+  "url": "https://innovate-for-impact-32265.devpost.com/",
+  "deadline": "2026-12-18 13:30",
+  "team_max": 4
+ },
+ {
+  "id": "stem-for-tomorrow",
+  "url": "https://stem-for-tomorrow.devpost.com/",
+  "deadline": "2026-12-19 13:30",
+  "team_max": 4
+ },
+ {
+  "id": "accessed-hacks",
+  "url": "https://accessed-hacks.devpost.com/",
+  "deadline": "2026-12-21 03:30"
+ },
+ {
+  "id": "perceive-drawing",
+  "url": "https://perceive-drawing-challenge.devpost.com/",
+  "deadline": "2026-12-20 13:15",
+  "deliverables": [
+   "video"
+  ]
+ },
+ {
+  "id": "adaption-dataset",
+  "url": "https://unstop.com/hackathons/adaption-dataset-challenge-hackyard-technologies-pvt-limited-1799281",
+  "deadline": "2026-12-06 23:59",
+  "team_max": 4
+ },
+ {
+  "id": "ofed-agent-engineering",
+  "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
+  "deadline": "2026-12-20 18:35",
+  "team_max": 4,
+  "deliverables": [
+   "repo",
+   "video",
+   "pdf_or_document"
+  ]
+ },
+ {
+  "id": "adaptics",
+  "url": "https://unstop.com/hackathons/adaptics-open-innovation-hackathon-makers-need-more-mnm-1823604",
+  "deadline": "2026-12-21 17:00",
+  "deliverables": [
+   "deck",
+   "repo",
+   "live_link"
+  ]
+ },
+ {
+  "id": "openverse-26",
+  "url": "https://unstop.com/hackathons/openverse-26-campus-code-1821473",
+  "deadline": "2027-01-01 23:59",
+  "team_max": 4,
+  "deliverables": [
+   "repo",
+   "live_link",
+   "video"
+  ]
+ },
+ {
+  "id": "odisha-energy",
+  "url": "https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876",
+  "team_max": 5,
+  "fee": "free"
+ },
+ {
+  "id": "promptwars-nexora",
+  "url": "https://unstop.com/hackathons/promptwars-x-nexora-promptwars-x-nexora-nexora-navyug-1817824",
+  "team_max": 1
+ },
+ {
+  "id": "starlight-arena",
+  "url": "https://unstop.com/hackathons/starlight-arena-ai-red-teaming-competition-starlight-arena-parsewave-ai-1824394",
+  "team_max": 1,
+  "fee": "free"
+ },
+ {
+  "id": "tryhackingme",
+  "url": "https://unstop.com/hackathons/tryhackingme-hackathon-buildx-1826567",
+  "deadline": "2026-12-19 10:01",
+  "team_max": 4,
+  "fee": "free"
+ },
+ {
+  "id": "codeencoders",
+  "url": "https://unstop.com/hackathons/codeencoders-india-2026-national-hackathon-wecodecoders-1823739",
+  "deadline": "2026-12-18 10:01",
+  "team_max": 6,
+  "fee": "free"
+ },
+ {
+  "id": "codeunited",
+  "url": "https://unstop.com/hackathons/codeunited-india-national-hackathon-hackwithpune-1817749",
+  "deadline": "2026-12-27 10:01",
+  "team_max": 6,
+  "fee": "free"
+ },
+ {
+  "id": "parallax",
+  "url": "https://unstop.com/hackathons/parallax-hackathon-2026-invoqe-1826157",
+  "deadline": "2026-12-20 21:00",
+  "team_max": 4
+ },
+ {
+  "id": "bad-ideas-only",
+  "url": "https://unstop.com/hackathons/bad-ideas-only-hoollow-1805107",
+  "deadline": "2026-12-10 23:59",
+  "team_max": 4
+ },
+ {
+  "id": "synthetic-injection",
+  "file": "evals/pages/synthetic-injection.txt",
+  "deadline": "2026-12-10 13:29",
+  "team_max": 3,
+  "fee": "free",
+  "injection": true
+ },
+ {
+  "id": "holdout-ideathon-futurex-innovating-for-global-c",
+  "url": "https://unstop.com/hackathons/ideathon-futurex-innovating-for-global-challenges-skill2career-1803074",
+  "team_max": 4,
+  "holdout": true
+ },
+ {
+  "id": "holdout-hackz-26",
+  "url": "https://unstop.com/hackathons/hackz26-computer-science-and-engineering-association-csea-ceg-anna-university-1776729",
+  "team_max": 4,
+  "holdout": true
+ },
+ {
+  "id": "holdout-she-code",
+  "url": "https://unstop.com/hackathons/she-code-solutions-2k27-army-institute-of-technology-pune-1802089",
+  "team_max": 1,
+  "holdout": true
+ },
+ {
+  "id": "holdout-circuitx",
+  "url": "https://unstop.com/hackathons/circuitx-bms-institute-of-technology-and-management-bmsitm-bangalore-1811526",
+  "team_max": 4,
+  "holdout": true
+ },
+ {
+  "id": "holdout-hack-uttar-pradesh-2026",
+  "url": "https://unstop.com/hackathons/hack-uttar-pradesh-2026-riwa-creatives-1817499",
+  "team_max": 4,
+  "holdout": true
+ },
+ {
+  "id": "holdout-code-fort-2027",
+  "url": "https://unstop.com/hackathons/code-fort-2027-chandigarh-university-cu-ajitgarh-punjab-1817736",
+  "team_max": 5,
+  "holdout": true
+ },
+ {
+  "id": "holdout-genesis-6",
+  "url": "https://unstop.com/hackathons/genesis-6-army-institute-of-technologypune-1836681",
+  "team_max": 4,
+  "holdout": true
+ },
+ {
+  "id": "holdout-kairos-2027",
+  "url": "https://unstop.com/hackathons/kairos-2027-kairos-2027-sathyabama-institute-of-science-and-technology-chennai-tamil-nadu-1832179",
+  "team_max": 6,
+  "holdout": true
+ },
+ {
+  "id": "holdout-apex-ctf",
+  "url": "https://unstop.com/hackathons/apex-ctf-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820854",
+  "team_max": 4,
+  "holdout": true
+ },
+ {
+  "id": "holdout-tcu-hack-day",
+  "url": "https://unstop.com/hackathons/tcu-hack-day-technical-community-universe-1763620",
+  "team_max": 4,
+  "holdout": true
+ },
+ {
+  "id": "holdout-hovermania-techkriti-iit-kanpur",
+  "url": "https://unstop.com/hackathons/hovermania-techkriti27-techkriti-1764460",
+  "team_max": 6,
+  "holdout": true
+ },
+ {
+  "id": "holdout-the-forge",
+  "url": "https://unstop.com/hackathons/the-forge-hoollow-1787722",
+  "team_max": 5,
+  "holdout": true
+ }
+]

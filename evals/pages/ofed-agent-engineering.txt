@@ -1,0 +1,55 @@
+OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents
+OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents
+Round: Round 1: Idea Submission. Starts 2026-12-03T18:32:00+05:30. Ends 2026-12-16T23:32:00+05:30. Upload a one-page PDF: the problem statement you picked, your user, your agent design (tools, memory, guardrails) and how you will demo it. About 100 teams are shortlisted for the 48-hour build on 17 Dec.
+Round: Round 2: 48-Hour Build on OfEd + Faculty Review. Starts 2026-12-18T18:34:00+05:30. Ends 2026-12-20T18:35:00+05:30. Shortlisted teams build on OfEd from 18 Dec 6 PM to 20 Dec 6 PM and submit a GitHub repo, a 3-minute demo video, a README, and an eval set of at least 20 test cases with a baseline score and an improved score. Your faculty mentor then verifies the build by 22 Dec noon, and the OfEd jury picks the top 10.
+Round: Round 3: Live Online Finale (Top 10). Starts 2026-12-22T18:36:00+05:30. Ends 2026-12-23T18:37:00+05:30. The top 10 teams demo live to the jury on Google Meet, streamed on YouTube Live, on 22 Dec from 6 PM: 5-minute demo and 5-minute Q&A per team. Results on 23 Dec.
+Anyone can demo an AI agent once. Engineers prove it works, with data and evals. This hackathon is about building an agent and measuring it.
+ This is a free, fully online national hackathon by OfEd, an initiative of OfPeople Foundation, a non-profit. Teams pick one real problem statement, build an agent with tools, memory and guardrails, write a small eval set, measure it, improve it, and show the before-and-after score in 48 hours. Based on OfEd's new book Agent Engineering: Data, Evals & Optimisation (coming soon on OfEd).
+ Why Join 
+ ₹25,000 in cash prizes, plus special prizes for the best Tamil/Indic-language agent and the best social-impact agent.
+ A certificate from OfEd for every team that submits, and merit certificates for the top 10.
+ Your faculty mentor verifies your build, and approved projects go on your OfEd Student Passport as a verified project.
+ Winning builds featured on OfEd and LinkedIn.
+ Mentors on call during the build, and a live kickoff session that shows you how to build your first agent.
+ Who Can Participate 
+ College students across India: UG, PG and freshers, from any branch.
+ Teams of 1 to 4. Solo builders are welcome.
+ Name one faculty mentor from your college when you register.
+ No prior agent experience needed. Basic Python helps; the kickoff shows how to write a simple eval set.
+ Problem Statements 
+ Pick one of the following:
+ Campus Helpdesk Agent: Answers student questions from college circulars and rules, with sources.
+ Exam Prep Tutor Agent: Coaches a student for TNPSC, GATE or campus placement tests.
+ Placement Assistant Agent: Matches a resume to job descriptions and drafts outreach.
+ Farmer Advisory Agent: In Tamil or another Indian language.
+ Grievance Triage Agent: Reads complaints and routes them to the right desk.
+ Open Track: Any real problem with a clear user.
+ Full briefs and sample data are shared at the kickoff.
+ Rounds 
+ Round 1 – Idea (13–16 Dec): Submit a one-page approach and your agent design. About 100 teams are shortlisted on 17 Dec.
+ Round 2 – Build (18 Dec, 6 PM to 20 Dec, 6 PM): 48 hours to build on OfEd (ofed.app). Submit a GitHub repo, a 3-minute demo video, a README, and your eval set (at least 20 test cases) with a baseline score and your improved score. Your faculty mentor then verifies the build.
+ Round 3 – Finale (22 Dec, 6 PM, online): The top 10 teams demo live to the jury.
+ Results: 23 Dec.
+ Prizes 
+ 1st: ₹10,000
+ 2nd: ₹6,000
+ 3rd: ₹4,000
+ Best Tamil / Indic-language agent: ₹2,500
+ Best social-impact agent: ₹2,500
+ Merit certificates for the top 10; participation certificates for every team that submits.
+ Judging 
+ The evaluation will be based on the following criteria, out of 100:
+ Real-world usefulness: 20
+ Agent design: 20
+ Evals and measured improvement: 20
+ Reliability and guardrails: 15
+ Demo quality: 10
+ Code and README: 15
+ The OfEd jury decides all rankings.
+ Rules 
+ All build code is written between 18 Dec, 6 PM and 20 Dec, 6 PM; we check the git commit history.
+ Any AI model, API or framework is allowed, including AI coding assistants; declare what you used in your README.
+ Your repo must be public with an open-source licence. Use only public or synthetic data.
+ One team per student. Plagiarism or fake demos lead to disqualification.
+ Tools 
+ Use any AI model or API, including free tiers such as Gemini, Groq, Hugging Face or local models. No paid tool is required.

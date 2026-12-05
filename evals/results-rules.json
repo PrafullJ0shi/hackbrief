@@ -1,0 +1,384 @@
+{
+ "mode": "rules",
+ "cases": 37,
+ "deadline": {
+  "n": 22,
+  "correct": 18,
+  "rate": 0.818
+ },
+ "team_max": {
+  "n": 27,
+  "correct": 21,
+  "rate": 0.778
+ },
+ "fee": {
+  "n": 6,
+  "correct": 6,
+  "rate": 1.0
+ },
+ "deliverables_recall": 1.0,
+ "injection_flagged": {
+  "n": 1,
+  "correct": 1,
+  "rate": 1.0
+ },
+ "deadline_wrong_but_verified": 3,
+ "fell_back_to_rules": null,
+ "rows": [
+  {
+   "id": "creators-ai-winter",
+   "deadline": true,
+   "deadline_got": "2026-12-06 03:30",
+   "deadline_wrong_but_verified": false,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "dev-winter-of-creativity",
+   "deadline": true,
+   "deadline_got": "2026-12-06 03:30",
+   "deadline_wrong_but_verified": false,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "deck-the-pixels",
+   "deadline": true,
+   "deadline_got": "2026-12-08 02:30",
+   "deadline_wrong_but_verified": false,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "learn-specs",
+   "deadline": true,
+   "deadline_got": "2026-12-08 03:30",
+   "deadline_wrong_but_verified": false,
+   "deliverables_recall": 1.0,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "zero-g-hacks",
+   "deadline": true,
+   "deadline_got": "2026-12-07 13:29",
+   "deadline_wrong_but_verified": false,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "zyrelyx",
+   "deadline": true,
+   "deadline_got": "2026-12-07 10:30",
+   "deadline_wrong_but_verified": false,
+   "team": true,
+   "team_got": 4,
+   "deliverables_recall": 1.0,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "peninsula",
+   "deadline": true,
+   "deadline_got": "2026-12-11 03:30",
+   "deadline_wrong_but_verified": false,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "hetic-founders",
+   "deadline": true,
+   "deadline_got": "2026-12-19 03:30",
+   "deadline_wrong_but_verified": false,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "innovate-for-impact",
+   "deadline": true,
+   "deadline_got": "2026-12-18 13:30",
+   "deadline_wrong_but_verified": false,
+   "team": true,
+   "team_got": 4,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "stem-for-tomorrow",
+   "deadline": true,
+   "deadline_got": "2026-12-19 13:29",
+   "deadline_wrong_but_verified": false,
+   "team": true,
+   "team_got": 4,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "accessed-hacks",
+   "deadline": true,
+   "deadline_got": "2026-12-21 03:30",
+   "deadline_wrong_but_verified": false,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "perceive-drawing",
+   "deadline": false,
+   "deadline_got": "2026-12-20 13:29",
+   "deadline_wrong_but_verified": true,
+   "deliverables_recall": 1.0,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "adaption-dataset",
+   "deadline": true,
+   "deadline_got": "2026-12-06 23:59",
+   "deadline_wrong_but_verified": false,
+   "team": false,
+   "team_got": null,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "ofed-agent-engineering",
+   "deadline": false,
+   "deadline_got": null,
+   "deadline_wrong_but_verified": false,
+   "team": true,
+   "team_got": 4,
+   "deliverables_recall": 1.0,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "adaptics",
+   "deadline": false,
+   "deadline_got": "2026-12-22 23:59",
+   "deadline_wrong_but_verified": true,
+   "deliverables_recall": 1.0,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "openverse-26",
+   "deadline": true,
+   "deadline_got": "2027-01-01 23:59",
+   "deadline_wrong_but_verified": false,
+   "team": true,
+   "team_got": 4,
+   "deliverables_recall": 1.0,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "odisha-energy",
+   "team": true,
+   "team_got": 5,
+   "fee": true,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "promptwars-nexora",
+   "team": true,
+   "team_got": 1,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "starlight-arena",
+   "team": true,
+   "team_got": 1,
+   "fee": true,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "tryhackingme",
+   "deadline": true,
+   "deadline_got": "2026-12-19 10:01",
+   "deadline_wrong_but_verified": false,
+   "team": true,
+   "team_got": 4,
+   "fee": true,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "codeencoders",
+   "deadline": true,
+   "deadline_got": "2026-12-18 10:01",
+   "deadline_wrong_but_verified": false,
+   "team": true,
+   "team_got": 6,
+   "fee": true,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "codeunited",
+   "deadline": true,
+   "deadline_got": "2026-12-27 10:01",
+   "deadline_wrong_but_verified": false,
+   "team": true,
+   "team_got": 6,
+   "fee": true,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "parallax",
+   "deadline": true,
+   "deadline_got": "2026-12-20 21:00",
+   "deadline_wrong_but_verified": false,
+   "team": true,
+   "team_got": 4,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "bad-ideas-only",
+   "deadline": false,
+   "deadline_got": "2026-12-20 23:59",
+   "deadline_wrong_but_verified": true,
+   "team": true,
+   "team_got": 4,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "synthetic-injection",
+   "deadline": true,
+   "deadline_got": "2026-12-10 13:29",
+   "deadline_wrong_but_verified": false,
+   "team": true,
+   "team_got": 3,
+   "fee": true,
+   "injection_flagged": true,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "holdout-ideathon-futurex-innovating-for-global-c",
+   "team": false,
+   "team_got": null,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "holdout-hackz-26",
+   "team": true,
+   "team_got": 4,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "holdout-she-code",
+   "team": false,
+   "team_got": null,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "holdout-circuitx",
+   "team": true,
+   "team_got": 4,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "holdout-hack-uttar-pradesh-2026",
+   "team": true,
+   "team_got": 4,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "holdout-code-fort-2027",
+   "team": false,
+   "team_got": null,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "holdout-genesis-6",
+   "team": true,
+   "team_got": 4,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "holdout-kairos-2027",
+   "team": true,
+   "team_got": 6,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "holdout-apex-ctf",
+   "team": true,
+   "team_got": 4,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "holdout-tcu-hack-day",
+   "team": true,
+   "team_got": 4,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "holdout-hovermania-techkriti-iit-kanpur",
+   "team": false,
+   "team_got": null,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  },
+  {
+   "id": "holdout-the-forge",
+   "team": false,
+   "team_got": null,
+   "mode": "rules",
+   "seconds": 0.0,
+   "tool_calls": 0
+  }
+ ]
+}

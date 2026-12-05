@@ -1,0 +1,539 @@
+Dev Winter of Creativity
+Dev Winter of Creativity: Developers Winter of Creativity !! - Devpost 
+ We've detected that you are using an unsupported browser. Please
+ upgrade your browser 
+ to Internet Explorer 10 or higher.
+ Log in
+ Sign up
+ Join a hackathon 
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Join a hackathon
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Log in
+ Sign up
+ Dev Winter of Creativity 
+ Deadline: Dec 5, 2026 @ 5:00pm EST 
+ Join hackathon 
+ Descend 
+ Overview 
+ My projects 
+ Participants (48) 
+ Resources 
+ Rules 
+ Project gallery 
+ Updates 
+ Discussions 
+ Dev Winter of Creativity
+ Developers Winter of Creativity !!
+ Join hackathon 
+ Who can participate
+ Above legal age of majority in country of residence
+ Students only
+ Companies/professional organizations excluded from participation
+ All countries/territories, excluding
+ standard exceptions 
+ View full rules 
+ December 05 at 5:00pm EST to deadline
+ View schedule 
+ Deadline: Dec 5, 2026 @ 5:00pm EST
+ Apple
+ Google
+ Outlook
+ Online
+ Public
+ 7 non-cash prizes
+ 48 
+ participants
+ Hackspire AI
+ Enterprise
+ Low/No Code
+ Productivity
+ Dev Winter of Creativity 
+ A Global Multidisciplinary Innovation Hackathon 
+ Welcome to Dev Winter of Creativity , a multidisciplinary innovation hackathon designed to bring together creative thinkers, developers, engineers, designers, entrepreneurs, researchers, students, and problem-solvers from around the world.
+ Innovation does not belong to a single industry, profession, or area of expertise. Some of the most meaningful ideas emerge when technology meets creativity, business meets research, and different perspectives come together to solve real-world challenges. Dev Winter of Creativity is built around this philosophy: encouraging participants to explore new possibilities, experiment with ideas, and transform their imagination into practical solutions.
+ This hackathon welcomes projects from more than ten major domains, providing participants with the flexibility to work in areas that match their interests, expertise, and ambitions.
+ Explore Multiple Innovation Domains 
+ Participants can develop projects in any of the following areas:
+ 1. Artificial Intelligence & Machine Learning 
+Explore intelligent systems, predictive analytics, generative AI, natural language processing, computer vision, automation, recommendation engines, and responsible AI applications.
+ 2. Software Development & Technology 
+Build websites, mobile applications, SaaS platforms, developer tools, cloud-based solutions, productivity systems, APIs, and innovative digital products.
+ 3. Financial Technology & Economics 
+Develop financial management applications, payment solutions, budgeting platforms, financial literacy tools, investment research systems, blockchain-based financial concepts, and solutions for financial inclusion.
+ 4. Healthcare & Life Sciences 
+Explore digital healthcare platforms, health monitoring concepts, medical data analysis, healthcare accessibility, wellness applications, and technology-assisted healthcare solutions.
+ 5. Education & Learning Innovation 
+Create intelligent learning platforms, educational applications, personalized learning systems, interactive study tools, accessibility solutions, and digital resources that improve learning experiences.
+ 6. Cybersecurity & Digital Privacy 
+Develop concepts involving secure authentication, privacy protection, threat awareness, data security, secure communication, and responsible digital infrastructure.
+ 7. Robotics, Electronics & IoT 
+Explore automation, smart devices, embedded systems, sensor-based applications, robotics, connected environments, and intelligent hardware solutions.
+ 8. Sustainability & Environmental Innovation 
+Create solutions for climate awareness, renewable energy, waste management, resource optimization, sustainable agriculture, and environmental monitoring.
+ 9. Creative Arts, Design & Digital Media 
+Explore graphic design, user experience, digital storytelling, animation, interactive media, creative technologies, visual communication, and innovative digital experiences.
+ 10. Business, Entrepreneurship & Management 
+Develop startup concepts, business intelligence platforms, operational tools, customer experience solutions, market research applications, and innovative business models.
+ 11. Social Impact & Public Innovation 
+Build solutions addressing accessibility, community development, public services, digital inclusion, civic engagement, and challenges affecting society.
+ 12. Data Science & Research 
+Explore data visualization, statistical analysis, scientific computing, research tools, information systems, and data-driven decision-making.
+ Who Can Participate? 
+ Dev Winter of Creativity welcomes students, independent developers, professionals, startup enthusiasts, designers, researchers, and individuals interested in innovation. Participants may bring different academic backgrounds and professional experiences. A computer science background is not mandatory, and projects are not restricted to programming-based solutions.
+ Whether you are an experienced developer building a sophisticated technical product or a creative thinker developing an innovative concept, the hackathon provides an opportunity to demonstrate your abilities.
+ What Makes This Hackathon Special? 
+ The defining feature of Dev Winter of Creativity is its multidisciplinary approach. Participants are encouraged to think beyond conventional boundaries and explore solutions that combine multiple areas of expertise.
+ For example, a participant interested in finance can build an AI-powered financial literacy application. A designer can develop an accessibility-focused digital experience. An engineering enthusiast can explore smart automation, while a researcher can create a data-driven solution to an environmental challenge.
+ Projects will be evaluated on their innovation, creativity, practical relevance, implementation, and overall presentation.
+ Our Vision 
+ We believe creativity is the starting point of innovation, and experimentation is an essential part of learning. Dev Winter of Creativity aims to provide an inclusive platform where ideas can be explored, skills can be demonstrated, and meaningful solutions can take shape.
+ Take this opportunity to challenge conventional thinking, explore unfamiliar domains, collaborate with diverse perspectives, and showcase what you can create.
+ Think Beyond Boundaries. Create Without Limits. Innovate This Winter. 
+ Requirements
+ Project Submission Guidelines 
+ Participants of Dev Winter of Creativity are expected to submit an original project that demonstrates creativity, innovation, problem-solving ability, and practical implementation. The hackathon is open to a wide range of disciplines, so submissions may include software applications, AI-powered solutions, research projects, business concepts, creative designs, hardware prototypes, digital products, and multidisciplinary innovations.
+ The primary objective is to encourage participants to transform ideas into meaningful projects and present their work in a clear, structured, and understandable manner.
+ 1. Project Selection 
+ Participants may select any subject or problem within the hackathon's multidisciplinary scope. Projects may belong to one or more of the following areas:
+ Artificial Intelligence and Machine Learning
+ Software Engineering and Application Development
+ Financial Technology and Economics
+ Healthcare and Life Sciences
+ Education and Learning Technologies
+ Cybersecurity and Digital Privacy
+ Robotics, Electronics and Internet of Things
+ Sustainability and Environmental Technology
+ Creative Arts, Graphic Design and Digital Media
+ Business, Entrepreneurship and Management
+ Social Impact and Public Innovation
+ Data Science, Analytics and Research
+ Participants are not required to select a project from every domain. They should focus on one primary area or combine multiple fields where appropriate.
+ 2. Project Description 
+ Every submission should include a detailed project description explaining the purpose and functionality of the proposed solution.
+ The description should cover:
+ Project title and selected domain.
+ The problem or opportunity being addressed.
+ The motivation behind developing the project.
+ The intended users or target audience.
+ The proposed solution and its key objectives.
+ Major features and functionalities.
+ Technologies, tools, frameworks, or methodologies used.
+ How the project differs from existing approaches.
+ Potential applications and real-world relevance.
+ Current development status and possible future improvements.
+ Descriptions should be written clearly and should help reviewers understand the project's purpose without requiring prior knowledge of the subject.
+ 3. Working Prototype or Project Demonstration 
+ Participants are encouraged to submit a functional prototype, working application, technical demonstration, design concept, research output, or other appropriate representation of their work.
+ Depending on the selected domain, acceptable project formats may include:
+ Web applications and mobile applications.
+ AI/ML models and interactive demonstrations.
+ Software tools, APIs, and digital platforms.
+ UI/UX designs, wireframes, and interactive prototypes.
+ Hardware models, robotics demonstrations, and IoT prototypes.
+ Business models, financial solutions, and analytical dashboards.
+ Research-based projects and data visualization.
+ Digital artwork, animations, and creative technology demonstrations.
+ Projects should clearly communicate their intended functionality. A complete commercial product is not required; however, submissions should provide sufficient evidence of the work completed.
+ 4. Source Code and Supporting Materials 
+ For technical projects, participants are encouraged to provide a source code repository or relevant implementation files.
+ Supporting materials may include:
+ GitHub or GitLab repository links.
+ Project documentation.
+ Architecture diagrams and workflow charts.
+ Screenshots of important features.
+ Research references and datasets.
+ Prototype links or demonstration environments.
+ Technical explanations and installation instructions.
+ For non-coding projects, participants may provide design files, research documents, presentations, prototypes, or other relevant supporting materials.
+ 5. Project Demonstration Video 
+ Participants are encouraged to include a short demonstration video explaining their project. The video should introduce the problem, demonstrate the proposed solution, highlight important features, and explain the project's potential impact.
+ A clear screen recording, prototype demonstration, presentation, or narrated walkthrough is acceptable.
+ 6. Originality and External Resources 
+ All submitted work must respect intellectual property rights. Participants may use open-source libraries, publicly available datasets, development frameworks, and external tools, provided they comply with the applicable licenses and usage conditions.
+ If AI tools, third-party APIs, external templates, or pre-existing components are used, participants should transparently disclose their contributions and explain which parts of the project were independently developed.
+ 7. Final Submission Checklist 
+ Before submitting, participants should verify that:
+ The project title and description are complete.
+ The appropriate project category is selected.
+ The problem and proposed solution are explained.
+ Supporting links and documentation are accessible.
+ Screenshots or demonstrations are included where applicable.
+ External resources and contributions are acknowledged.
+ The submitted work accurately represents the project.
+ Submission Objective 
+ The goal is not simply to submit an idea, but to communicate the thought process, creativity, effort, and potential behind it. Participants are encouraged to focus on quality, clarity, originality, and meaningful implementation rather than unnecessary complexity.
+ Every innovative solution begins with an idea. Your submission is an opportunity to demonstrate how that idea can make a difference. 
+ Hackathon Sponsors
+ Prizes
+ 7 non-cash prizes
+ Overall Excellence Awards : Overall Winner
+ 1 winner
+ The First Place Overall Winner will receive the highest recognition at Dev Winter of Creativity for demonstrating exceptional innovation, originality, creativity, technical excellence, and practical problem-solving capabilities.
+ The winning project will receive:
+- Official First Place Winner Certificate recognizing outstanding achievement in the hackathon.
+- Exclusive Dev Winter of Creativity Swags and Merchandise.
+- Special LinkedIn Recognition Badge to showcase the achievement on professional profiles.
+- Exclusive Jury Mentorship Opportunity, providing an opportunity to receive professional guidance, constructive feedback, and insights from experienced jury members.
+- Special recognition as the Overall First Place Winner of Dev Winter of Creativity.
+This award recognizes the most outstanding project across all participating domains, irrespective of the selected theme or discipline.
+ Overall Excellence Awards : 2nd Winner
+ 1 winner
+ The Second Place Overall Runner-Up will be recognized for delivering an exceptional project that demonstrates strong innovation, creative thinking, effective implementation, and meaningful problem-solving.
+ The winning project will receive:
+- Official Second Place Winner Certificate recognizing outstanding performance and achievement.
+- Exclusive Dev Winter of Creativity Swags and Merchandise.
+- Special LinkedIn Recognition Badge to highlight the achievement and strengthen professional recognition.
+- Jury Mentorship Opportunity, offering valuable feedback, project improvement suggestions, and professional insights from experienced jury members.
+- Special recognition as the Overall Second Place Runner-Up of Dev Winter of Creativity.
+This award celebrates a project that demonstrates remarkable quality, originality, and execution while securing the second-highest overall evaluation among all submissions.
+ Overall Excellence Awards : 3rd Winner
+ 1 winner
+ The Third Place Overall Second Runner-Up will receive recognition for presenting a highly creative and impactful project demonstrating innovation, originality, technical or conceptual excellence, and effective execution.
+ The winning project will receive:
+- Official Third Place Winner Certificate acknowledging the participant's achievement and contribution.
+- Exclusive Dev Winter of Creativity Swags and Merchandise.
+- Special LinkedIn Recognition Badge for professional achievement and digital recognition.
+- Jury Mentorship Opportunity, providing constructive feedback, guidance, and suggestions for further project development.
+- Special recognition as the Overall Third Place Second Runner-Up of Dev Winter of Creativity.
+This award acknowledges an outstanding project that successfully demonstrates strong problem-solving abilities, creative execution, and considerable potential across the hackathon's multidisciplinary innovation categories.
+ Top 10 Theme-Based Excellence Awards
+ 10 winners
+ The Top 10 Theme-Based Excellence Awards recognize outstanding projects across ten different innovation domains featured in Dev Winter of Creativity. This recognition category is designed to celebrate talented participants from diverse backgrounds and ensure that exceptional ideas receive recognition across multiple disciplines, rather than focusing exclusively on overall rankings.
+ One outstanding project from each of the ten selected themes will receive a dedicated Theme-Based Excellence Award.
+ The ten recognition categories include:
+ 1. Artificial Intelligence & Machine Learning Excellence Award – Recognizing innovative AI applications, intelligent systems, predictive models, generative AI solutions, and machine learning implementations.
+ 2. Software Development & Technology Excellence Award – Recognizing exceptional web applications, mobile applications, SaaS platforms, developer tools, digital products, and software engineering solutions.
+ 3. Financial Technology & Economics Excellence Award – Recognizing innovative financial applications, digital payment systems, financial management tools, fintech platforms, and economic solutions.
+ 4. Healthcare & Life Sciences Innovation Award – Recognizing technology-driven healthcare solutions, medical applications, wellness platforms, health monitoring systems, and life sciences innovations.
+ 5. Education & Learning Innovation Award – Recognizing creative educational platforms, intelligent learning systems, digital classrooms, personalized learning applications, and educational accessibility solutions.
+ 6. Cybersecurity & Digital Privacy Excellence Award – Recognizing innovative security applications, privacy protection solutions, secure authentication systems, threat detection concepts, and digital safety innovations.
+ 7. Robotics, Electronics & IoT Innovation Award – Recognizing robotics projects, intelligent hardware systems, embedded technologies, automation solutions, smart devices, and Internet of Things applications.
+ 8. Sustainability & Environmental Innovation Award – Recognizing solutions focused on renewable energy, environmental monitoring, climate awareness, waste management, sustainable development, and resource optimization.
+ 9. Creative Design & Digital Media Excellence Award – Recognizing outstanding UI/UX designs, digital artwork, creative applications, visual communication, interactive experiences, animation, and digital storytelling.
+ 10. Business, Entrepreneurship & Management Excellence Award – Recognizing innovative business models, startup concepts, management platforms, business intelligence tools, entrepreneurship solutions, and operational innovations.
+ Each of the ten selected theme-based winners will receive:
+- Official Theme-Based Winner Certificate recognizing excellence in their respective innovation domain.
+- Exclusive Dev Winter of Creativity Swags and Merchandise.
+- Special LinkedIn Recognition Badge highlighting their achievement and domain-specific contribution.
+- Jury Mentorship Opportunity, providing access to professional insights, constructive feedback, and guidance for further project development.
+- Special recognition as one of the Top 10 Theme-Based Excellence Award Winners of Dev Winter of Creativity.
+Projects will be evaluated based on originality, creativity, innovation, implementation quality, practical relevance, problem-solving capabilities, and overall presentation within their respective themes.
+ The theme-based awards are independent of the overall ranking awards. Therefore, a project may also qualify for an overall winner position, subject to the final evaluation and award allocation.
+ These awards aim to celebrate excellence across different industries and encourage participants to demonstrate that meaningful innovation can emerge from any field.
+ Top 25 Outstanding Projects – Runner-Up Recognition Awards
+ 25 winners
+ The Top 25 Outstanding Projects – Runner-Up Recognition Awards are designed to recognize and appreciate 25 exceptional projects that demonstrate creativity, originality, innovation, and meaningful problem-solving throughout Dev Winter of Creativity.
+ This recognition category celebrates participants whose submissions demonstrate considerable potential, thoughtful execution, and strong contributions to their respective domains. While these projects may not secure one of the overall top three positions or theme-based awards, their quality, effort, and innovation deserve special recognition.
+ The 25 selected projects will receive:
+- Official Runner-Up Recognition Certificate acknowledging their achievement among the Top 25 Outstanding Projects of Dev Winter of Creativity.
+- Exclusive Dev Winter of Creativity Swags and Merchandise as a token of appreciation for their participation and innovation.
+- Special LinkedIn Recognition Badge highlighting their achievement and contribution to the hackathon.
+- Jury Feedback and Mentorship Opportunity, offering selected participants constructive suggestions, professional insights, and guidance for improving their projects.
+- Special recognition as one of the Top 25 Outstanding Project Award Recipients of Dev Winter of Creativity.
+Eligible projects may come from any of the hackathon's multidisciplinary domains, including Artificial Intelligence, Software Development, Finance, Healthcare, Education, Cybersecurity, Robotics, Sustainability, Creative Design, Business, and other related innovation fields.
+ The selection process will consider:
+- Originality and uniqueness of the project concept.
+- Creativity and innovative problem-solving.
+- Quality of implementation and execution.
+- Practical relevance and potential real-world applications.
+- Project presentation, documentation, and overall completeness.
+The Top 25 recognition category is intended to highlight promising innovations and appreciate participants who demonstrate dedication, creativity, and the ability to transform ideas into meaningful solutions.
+ This award category is independent of the overall winner and theme-based awards. A project may qualify for multiple recognition categories, subject to the final evaluation and award allocation.
+ Top 25 Referral Champions 
+ 50 winners
+ The Top 25 Referral Champions Award recognizes the 25 participants who make the most valuable contribution to expanding the reach and community participation of Dev Winter of Creativity through genuine referrals. This recognition is designed to appreciate participants who actively introduce new students, developers, designers, researchers, entrepreneurs, and innovators to the hackathon and encourage them to become part of the event.
+ The 25 eligible participants with the highest number of valid referrals will receive:
+1. Official Referral Champion Certificate – A digital certificate recognizing their achievement and contribution to the hackathon’s outreach.
+2. Exclusive Swags and Merchandise – Special hackathon merchandise for selected referral champions.
+3. LinkedIn Recognition Badge – A digital recognition badge highlighting their contribution as a Referral Champion.
+4. Special Community Recognition – Recognition on the hackathon’s official communication channels, subject to the event’s announcement and publication policy.
+Referral eligibility and ranking will be determined using the official referral process. A referral will count only when the referred participant completes the required registration process and provides the correct referral information. Duplicate registrations, self-referrals, incomplete registrations, misleading entries, and other invalid or suspicious referrals will not be counted.
+ The Top 25 Referral Champions will be selected based on the number of verified and eligible referrals recorded during the official referral period. In case of a tie, the organizers may consider the time at which the valid referral count was achieved and the completeness of the referral records.
+ These are non-monetary recognition awards. No cash prize is included. Referral awards are separate from the hackathon’s project-based awards, and participants may also qualify for project awards if they independently meet the relevant judging criteria.
+ Participation Recognition
+ 500 winners
+ Every participant who successfully registers and completes the required participation and submission process for Dev Winter of Creativity will receive an official Participation Certificate in recognition of their involvement in the hackathon.
+ The Participation Certificate will acknowledge the participant’s engagement, effort, creativity, and contribution to the event. It will serve as formal recognition of their participation in a multidisciplinary innovation challenge involving students, developers, designers, researchers, entrepreneurs, and other innovators.
+ All eligible participants will receive:
+1. Official Participation Certificate – A digital certificate issued in the participant’s name, recognizing their successful participation in Dev Winter of Creativity.
+2. Hackathon Participation Recognition – Formal acknowledgment of their involvement in the event.
+3. Digital Achievement Record – Recognition of their participation that they may share on their professional profiles, portfolios, or academic records, where appropriate.
+Every eligible participant will receive the same participation recognition, irrespective of their final project ranking or whether they receive any additional award. Participants selected for the Top 3, Top 10 Theme-Based Awards, Top 25 Runner-Up Awards, or Referral Champion Awards may receive those additional recognitions separately.
+ Certificates will be issued after the organizers complete the participation verification process. Only genuine and eligible participants who satisfy the event requirements will qualify. Duplicate, fraudulent, incomplete, or otherwise invalid registrations may be excluded.
+ This is a non-monetary recognition award. No cash prize is included.
+ Judges
+ To be Declared soon !! 
+ Want to Judge !! Mail us 
+ Caroline Lee 
+ Senior Manager at Meta , Business Development in the New York City 
+ Michel O'Sullivan 
+ Senior Engineering Manager for AmEx 
+ Judging Criteria
+ Presentation 
+ Problem Solving 
+ Creativity 
+ Questions?
+ Email the hackathon manager 
+ Invite others to compete
+ Hackathon sponsors
+ This site is protected by reCAPTCHA and the Google
+ Privacy Policy and
+ Terms of Service apply.
+ Devpost
+ About 
+ Careers 
+ Contact 
+ Help 
+ Hackathons
+ Browse hackathons 
+ Explore projects 
+ Host a hackathon 
+ Hackathon guides 
+ Portfolio
+ Your projects 
+ Your hackathons 
+ Settings 
+ Connect
+ Twitter
+ Discord
+ Facebook
+ LinkedIn
+ © 2026 Devpost, Inc. All rights reserved.
+ Community guidelines 
+ Security 
+ CA notice 
+ Privacy policy 
+ Terms of service
+=====RULES=====
+Dev Winter of Creativity: Developers Winter of Creativity !! - Devpost 
+ We've detected that you are using an unsupported browser. Please
+ upgrade your browser 
+ to Internet Explorer 10 or higher.
+ Log in
+ Sign up
+ Join a hackathon 
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Join a hackathon
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Log in
+ Sign up
+ Dev Winter of Creativity 
+ Deadline: Dec 5, 2026 @ 5:00pm EST 
+ Join hackathon 
+ Descend 
+ Overview 
+ My projects 
+ Participants (48) 
+ Resources 
+ Rules 
+ Project gallery 
+ Updates 
+ Discussions 
+ 4. RULES 
+ Official Hackathon Rules & Participation Guidelines 
+ By participating in Dev Winter of Creativity, all participants agree to follow the official rules and guidelines outlined below. These rules are intended to maintain a fair, respectful, transparent, and inclusive environment for everyone involved.
+ All participants are expected to demonstrate professionalism, originality, responsible conduct, and respect for fellow innovators throughout the hackathon.
+ 1. Eligibility and Participation 
+ Dev Winter of Creativity welcomes individuals from diverse educational, professional, and creative backgrounds. Students, developers, designers, researchers, entrepreneurs, working professionals, and independent innovators are encouraged to participate.
+ Participants are not required to belong to a specific university, institution, organization, or academic discipline. Individuals with different levels of technical expertise are welcome.
+ Participants should ensure that all information provided during registration and submission is accurate and complete.
+ 2. Project Originality 
+ All submitted projects must represent genuine creative or technical work by the participating individual or team.
+ Participants may submit:
+ Newly developed applications and software.
+ Original research and analytical projects.
+ Innovative prototypes and product concepts.
+ Creative designs and digital experiences.
+ Hardware and engineering demonstrations.
+ Business models and multidisciplinary solutions.
+ Previously existing projects may be used as a foundation only when their prior development is clearly disclosed and the submitted work demonstrates meaningful original contributions. Copying another participant's project, submitting someone else's work, or misrepresenting existing work as entirely original is prohibited.
+ 3. Use of External Tools and AI 
+ Participants may use publicly available tools, development frameworks, libraries, datasets, APIs, and artificial intelligence platforms to develop their projects.
+ The use of AI-assisted coding, generative AI, design tools, research assistants, and other productivity technologies is permitted.
+ However, participants must:
+ Disclose significant third-party contributions where relevant.
+ Respect applicable software licenses and usage terms.
+ Avoid unauthorized use of copyrighted material.
+ Ensure that submitted work accurately reflects their contribution.
+ Take responsibility for the accuracy and functionality of their projects.
+ AI-generated material should not be misrepresented as independently created work where disclosure is relevant.
+ 4. Intellectual Property Rights 
+ Participants retain ownership of their original intellectual property, subject to any applicable third-party licenses, institutional requirements, and existing legal obligations.
+ By submitting a project, participants grant the hackathon organizers permission to display its submitted title, description, screenshots, and publicly provided demonstration materials for event-related communication, showcase, and promotional purposes.
+ This permission does not transfer ownership of the underlying project or intellectual property to the organizers.
+ Participants are responsible for obtaining the necessary permissions for all third-party content included in their submissions.
+ 5. Project Submission 
+ All participants should submit their projects through the official Devpost hackathon submission page.
+ Submissions should contain sufficient information to explain the project's objectives, implementation, features, and intended impact.
+ Participants are responsible for ensuring that their submission links work correctly and that supporting documents, videos, repositories, and demonstrations are accessible to reviewers.
+ Incomplete, misleading, inaccessible, or substantially irrelevant submissions may receive reduced consideration or be excluded from evaluation.
+ 6. Evaluation and Judging 
+ Projects may be evaluated using the following general criteria:
+ Innovation and Originality: Uniqueness of the idea, creativity, and differentiation from existing approaches.
+ Technical Implementation: Quality of development, execution, functionality, and appropriate use of technologies.
+ Creativity and Design: Original thinking, user experience, presentation, and quality of the proposed solution.
+ Practical Relevance: Importance of the problem addressed and applicability in real-world situations.
+ Impact and Potential: Potential value, scalability, usefulness, and opportunities for future development.
+ Overall Presentation: Clarity of documentation, project explanation, demonstration, and completeness of the submission.
+ Judging decisions will be based on the submitted project and its demonstrated merits. The organizers reserve the right to determine the final evaluation process and resolve questions concerning eligibility or evaluation.
+ 7. Professional Conduct 
+ Participants must maintain respectful and professional communication with other participants, organizers, reviewers, and anyone associated with the event.
+ The following activities are prohibited:
+ Harassment, discrimination, intimidation, or abusive behavior.
+ Deliberate attempts to disrupt the hackathon.
+ Misrepresentation of identity, credentials, or project contributions.
+ Unauthorized access to systems or other participants' information.
+ Manipulation of judging or submission processes.
+ Plagiarism, fraudulent claims, or falsification of project evidence.
+ 8. Privacy and Responsible Participation 
+ Participants should avoid including sensitive personal information, confidential data, private credentials, or unauthorized personal records in their projects and submissions.
+ Any collected data must be handled responsibly and in accordance with applicable privacy and data protection requirements.
+ 9. Disqualification and Organizer Authority 
+ The organizers reserve the right to investigate suspected violations, request clarification or supporting evidence, reject non-compliant submissions, and disqualify participants where serious rule violations are established.
+ Any significant changes to event requirements or procedures will be communicated through the official hackathon channels where applicable.
+ 10. Acceptance of Rules 
+ Submitting a project to Dev Winter of Creativity indicates acceptance of these rules and a commitment to fair participation, responsible innovation, and professional conduct.
+ Our Commitment: Dev Winter of Creativity encourages innovation, welcomes diverse perspectives, and values the effort behind every genuine contribution. Participants are expected to uphold these principles throughout their participation.
+ The organizers reserve the right to clarify or update these guidelines when necessary, subject to applicable law. 
+ Devpost
+ About 
+ Careers 
+ Contact 
+ Help 
+ Hackathons
+ Browse hackathons 
+ Explore projects 
+ Host a hackathon 
+ Hackathon guides 
+ Portfolio
+ Your projects 
+ Your hackathons 
+ Settings 
+ Connect
+ Twitter
+ Discord
+ Facebook
+ LinkedIn
+ © 2026 Devpost, Inc. All rights reserved.
+ Community guidelines 
+ Security 
+ CA notice 
+ Privacy policy 
+ Terms of service

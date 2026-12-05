@@ -1,0 +1,31 @@
+The Forge
+The Forge
+Round: Round 1 : Open Innovation in Cybersecurity. Starts 2026-11-02T17:00:00+05:30. Ends 2026-12-31T12:59:00+05:30. Build and submit a working MVP based on the Round 1 theme: 
+ Theme: Open Innovation in Cybersecurity 
+ Develop innovative cybersecurity solutions that address real-world digital threats and challenges. Participants are encouraged to explore creative approaches to improving digital safety, protecting data, identifying vulnerabilities, and making online environments more secure.
+ Submission Requirements:
+ Problem statement and solution description
+ Github repo
+ Demo Video or link
+ The top-performing teams will be shortlisted based on innovation, technical implementation, problem-solving approach, and the overall impact.
+Round: Submission through Unstop. Starts 2027-01-12T08:38:00+05:30. Ends 2027-01-12T08:39:00+05:30. Final Round: Delhi NCR (Hybrid)
+ The final round will be conducted in a Hybrid Mode (Online + Offline). 
+ A total of 250–300 participants will be shortlisted from Round 1 to advance to this stage.
+ Key Details: 
+ Mode: Hybrid (Online & Offline)
+ Location: Delhi NCR
+ Selection: 250–300 participants shortlisted from Round 1.
+ Venue: The exact venue will be revealed to shortlisted participants closer to the event.
+ Only participants who complete the required confirmation and registration process within the given timeline will secure their spot in the final round.
+Event Description — Cybersecurity Hackathon 
+ Step into the world of cybersecurity, innovation, and problem-solving with an exciting hackathon designed to bring together developers, innovators, and aspiring cybersecurity enthusiasts to build solutions for real-world digital challenges.
+ With Cybersecurity as the central theme, this hackathon aims to encourage participants to explore emerging threats, strengthen digital security, and develop innovative solutions that make the digital world safer.
+ The event will be conducted across two competitive rounds :
+ Round 1: Online — Open Innovation in Cybersecurity 
+ Participants will have complete creative freedom to identify a cybersecurity challenge and develop an innovative solution around it. Teams must build and submit a working MVP addressing any relevant area of cybersecurity. Submissions will be evaluated based on innovation, technical execution, problem-solving approach, and potential real-world impact.
+ Round 2: Final Round — Delhi NCR (Hybrid) 
+ The top 250–300 participants shortlisted from Round 1 will advance to the final round. Unlike Round 1, participants will be presented with a specific cybersecurity problem statement that they must tackle through their technical knowledge, creativity, and implementation skills.
+ The final round will be conducted in a hybrid format (online and offline) , with offline participation hosted in Delhi NCR. The exact venue will be revealed to shortlisted participants.
+ Whether your interest lies in ethical hacking, AI-powered security, threat detection, data privacy, network protection, or emerging digital vulnerabilities, this is your opportunity to turn ideas into impactful solutions.
+ Identify the threat. Engineer the solution. Secure the future.
+Join The Forge Whtasapp grp-https://chat.whatsapp.com/IrY4cixIygg8UBEdD2A3wU

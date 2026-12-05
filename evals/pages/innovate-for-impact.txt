@@ -1,0 +1,356 @@
+Innovate for Impact
+Innovate for Impact: Push the boundaries of engineering, turn bold ideas into innovative solutions, and collaborate with student innovators worldwide to tackle challenges and shape the future. - Devpost 
+ We've detected that you are using an unsupported browser. Please
+ upgrade your browser 
+ to Internet Explorer 10 or higher.
+ Log in
+ Sign up
+ Join a hackathon 
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Join a hackathon
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Log in
+ Sign up
+ Innovate for Impact 
+ Deadline: Dec 18, 2026 @ 12:00am PST 
+ Join hackathon 
+ Descend 
+ Overview 
+ My projects 
+ Participants (71) 
+ Rules 
+ Project gallery 
+ Updates 
+ Discussions 
+ Innovate for Impact
+ Push the boundaries of engineering, turn bold ideas into innovative solutions, and collaborate with student innovators worldwide to tackle challenges and shape the future.
+ Join hackathon 
+ Who can participate
+ Above legal age of majority in country of residence
+ Students only
+ Companies/professional organizations excluded from participation
+ All countries/territories, excluding
+ standard exceptions 
+ View full rules 
+ December 18 at 3:00am EST to deadline
+ View schedule 
+ Deadline: Dec 18, 2026 @ 12:00am PST
+ Apple
+ Google
+ Outlook
+ Online
+ Public
+ $ 0 in prizes
+ 71 
+ participants
+ GlobalInnovationLeague
+ AR/VR
+ Beginner Friendly
+ Education
+ Innovate for Impact 2026 
+ Bold Ideas. Meaningful Solutions. Global Impact. 
+ About the Challenge 
+ Innovate for Impact is an international virtual hackathon hosted by Global Innovation League, bringing together student innovators to develop creative solutions to real-world challenges.
+ Our mission is to empower students to use science, technology, engineering, and mathematics to create meaningful change. From environmental sustainability to healthcare accessibility, participants are encouraged to address problems that affect communities around the world.
+ Whether you are an experienced developer, aspiring engineer, or first-time hacker, Innovate for Impact provides an opportunity to transform your ideas into practical solutions.
+ Competition Tracks 
+ Environmental Sustainability: Renewable energy, climate technology, conservation, and waste reduction.
+ Healthcare & Accessibility: Assistive technology, healthcare applications, and public health solutions.
+ Engineering & Infrastructure: Sustainable transportation, smart cities, and innovative engineering designs.
+ Artificial Intelligence & Technology: AI-powered solutions, automation, software, and data science.
+ Education & Social Impact: Educational platforms, accessibility tools, and community development.
+ Open Innovation: Any STEM-related solution addressing a meaningful real-world challenge.
+ Get Started 
+ Register for the hackathon through Devpost.
+ Identify a real-world problem you are passionate about solving.
+ Participate individually or form a team of up to four members.
+ Design, develop, and test your solution.
+ Submit your completed project before the official submission deadline.
+ Participation is completely free, and students of all experience levels are welcome.
+ Innovation begins with an idea. Impact begins when you act on it.
+ Requirements
+ What to Build 
+ Develop an original STEM-related project that addresses a real-world challenge and demonstrates the potential to create positive, meaningful change.
+ Eligible projects include:
+ Web and mobile applications
+ Artificial intelligence and machine learning solutions
+ Engineering designs and simulations
+ Robotics and hardware prototypes
+ Environmental sustainability tools
+ Healthcare and accessibility technologies
+ Educational platforms
+ Scientific and mathematical models
+ Data visualization and analysis tools
+ Participants may use any appropriately licensed programming language, framework, software, or development tool.
+ Projects should demonstrate creativity, technical understanding, practical feasibility, and potential real-world impact.
+ What to Submit 
+ Each project submission must include:
+ Project Title: A clear and original name.
+ Problem Statement: Explain the challenge your project addresses and why it matters.
+ Proposed Solution: Describe your innovation and how it addresses the identified problem.
+ Technical Implementation: Explain the technologies, methods, and STEM principles used.
+ Project Demonstration: Provide screenshots, simulations, or a working prototype.
+ Source Code or Project Files: Include an accessible GitHub repository or relevant project materials.
+ Demo Video: A 2–5 minute video demonstrating your solution.
+ Potential Impact: Explain who could benefit from your project and how its effectiveness could be evaluated.
+ Acknowledgments: Disclose external resources, APIs, pre-existing materials, and AI tools used.
+ All projects must contain meaningful original work completed during the official hackathon period and must be submitted through Devpost before the submission deadline.
+ Prizes
+ $ 0 in cash
+ Grand Prize — Best Overall Innovation
+ $ 0 in cash
+ 1 winner
+ Second Place — Innovation Excellence
+ $ 0 in cash
+ 1 winner
+ Third Place — Outstanding Innovation
+ $ 0 in cash
+ 1 winner
+ Best Social Impact
+ $ 0 in cash
+ 1 winner
+ Best Environmental Innovation
+ $ 0 in cash
+ 1 winner
+ Best Engineering Solution
+ $ 0 in cash
+ 1 winner
+ Best AI & Technology Innovation
+ $ 0 in cash
+ 1 winner
+ Best Healthcare & Accessibility Solution
+ $ 0 in cash
+ 1 winner
+ Judges
+ Ivan Ly 
+ Anshul Sharma 
+ Judging Criteria
+ Real-World Impact (30%) 
+ Evaluates the significance of the problem being addressed, the potential benefits of the proposed solution, and its ability to create meaningful, positive change for individuals, communities, industries, or the environment.
+ Innovation & Creativity (25%) 
+ Evaluates the originality, creativity, and uniqueness of the project. Does the solution introduce an innovative approach, challenge conventional methods, or meaningfully improve existing solutions?
+ Technical Implementation (20%) 
+ Evaluates the technical quality, scientific accuracy, engineering methodology, and effective application of STEM principles. Judges will consider the appropriateness of the technologies and methods used.
+ Functionality & Execution (15%) 
+ Evaluates the functionality, reliability, practicality, and completeness of the project. Can the proposed solution realistically address its intended problem, and is its effectiveness supported by testing or demonstrations?
+ Presentation & Documentation (10%) 
+ Evaluates the clarity, organization, and professionalism of the submission, including the project description, demonstration video, technical documentation, and explanation of potential impact.
+ Questions?
+ Email the hackathon manager 
+ Invite others to compete
+ This site is protected by reCAPTCHA and the Google
+ Privacy Policy and
+ Terms of Service apply.
+ Devpost
+ About 
+ Careers 
+ Contact 
+ Help 
+ Hackathons
+ Browse hackathons 
+ Explore projects 
+ Host a hackathon 
+ Hackathon guides 
+ Portfolio
+ Your projects 
+ Your hackathons 
+ Settings 
+ Connect
+ Twitter
+ Discord
+ Facebook
+ LinkedIn
+ © 2026 Devpost, Inc. All rights reserved.
+ Community guidelines 
+ Security 
+ CA notice 
+ Privacy policy 
+ Terms of service
+=====RULES=====
+Innovate for Impact: Push the boundaries of engineering, turn bold ideas into innovative solutions, and collaborate with student innovators worldwide to tackle challenges and shape the future. - Devpost 
+ We've detected that you are using an unsupported browser. Please
+ upgrade your browser 
+ to Internet Explorer 10 or higher.
+ Log in
+ Sign up
+ Join a hackathon 
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Join a hackathon
+ Devpost
+ Participate in our public hackathons
+ Hackathons 
+ Projects 
+ Devpost for Teams
+ Access your company's private hackathons
+ Login 
+ Host a hackathon
+ Devpost
+ Grow your developer ecosystem and promote your platform
+ Host a public hackathon 
+ Devpost for Teams
+ Drive innovation, collaboration, and retention within your organization
+ Host an internal hackathon 
+ By use case
+ AI hackathons 
+ Customer hackathons 
+ Employee hackathons 
+ Public hackathons 
+ Resources
+ Blog
+ Insights into hackathon planning and participation
+ Customer stories
+ Inspiration from peers and other industry leaders
+ Planning guides
+ Best practices for planning online and in-person hackathons
+ Webinars & events
+ Upcoming events and on-demand recordings
+ Help desk
+ Common questions and support documentation
+ Log in
+ Sign up
+ Innovate for Impact 
+ Deadline: Dec 18, 2026 @ 12:00am PST 
+ Join hackathon 
+ Descend 
+ Overview 
+ My projects 
+ Participants (71) 
+ Rules 
+ Project gallery 
+ Updates 
+ Discussions 
+ Competition Rules 
+ Eligibility 
+ Open to students worldwide, subject to applicable laws and Devpost eligibility requirements.
+ Participation is completely free.
+ Participants may compete individually or in teams of up to four members.
+ Parental or guardian permission must be obtained where required.
+ Project Development 
+ Projects must address a meaningful real-world challenge through STEM.
+ Meaningful original development must occur during the official hackathon period.
+ Previously completed projects may not be submitted as entirely new work.
+ Open-source libraries, APIs, frameworks, and AI-assisted development tools are permitted when properly disclosed.
+ Participants must have permission to use all submitted materials.
+ Projects must not endanger individuals, communities, or the environment.
+ Submissions 
+ Each participant may compete on only one team and submit one project.
+ All submissions must be completed through Devpost before the official deadline.
+ Late, incomplete, plagiarized, or misleading submissions may be disqualified.
+ Judging 
+ Projects will be evaluated according to the published judging criteria. Judges must disclose conflicts of interest and recuse themselves when appropriate.
+ Intellectual Property 
+ Participants retain ownership of their original work, subject to applicable third-party licenses and Devpost's terms.
+ Code of Conduct 
+ Participants must maintain a respectful, inclusive, and professional environment. Harassment, discrimination, plagiarism, cheating, and misconduct are prohibited.
+ Devpost
+ About 
+ Careers 
+ Contact 
+ Help 
+ Hackathons
+ Browse hackathons 
+ Explore projects 
+ Host a hackathon 
+ Hackathon guides 
+ Portfolio
+ Your projects 
+ Your hackathons 
+ Settings 
+ Connect
+ Twitter
+ Discord
+ Facebook
+ LinkedIn
+ © 2026 Devpost, Inc. All rights reserved.
+ Community guidelines 
+ Security 
+ CA notice 
+ Privacy policy 
+ Terms of service
