@@ -38,8 +38,11 @@ def score_case(case: dict, b) -> dict:
     return r
 
 
-def run(cases_path: str, mode: str, out: str | None = None, sleep: float = 1.0) -> dict:
+def run(cases_path: str, mode: str, out: str | None = None, sleep: float = 6.0,
+        save_dir: str | None = None) -> dict:
     root = Path(cases_path).parent
+    if save_dir:
+        Path(save_dir).mkdir(parents=True, exist_ok=True)
     cases = json.loads(Path(cases_path).read_text())
     rows = []
     for c in cases:
@@ -49,10 +52,12 @@ def run(cases_path: str, mode: str, out: str | None = None, sleep: float = 1.0) 
         t0 = time.time()
         b = agent.brief(text, title, c.get("url", c.get("file", "")), "Asia/Kolkata", use_model=(mode == "agent"))
         row = score_case(c, b)
+        if save_dir:
+            Path(save_dir, f"{c['id']}.json").write_text(json.dumps(b.to_dict(), indent=1, ensure_ascii=False), encoding="utf-8")
         row["seconds"] = round(time.time() - t0, 1)
         row["tool_calls"] = len(b.steps)
         rows.append(row)
-        print(json.dumps(row))
+        print(json.dumps(row), flush=True)
         if mode == "agent":
             time.sleep(sleep)
 

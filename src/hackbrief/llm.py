@@ -17,8 +17,8 @@ class LLMError(RuntimeError):
 
 def chat(messages: list[dict], tools: list[dict] | None = None, *, url: str | None = None,
          model: str | None = None, timeout: float = 90.0, retries: int = 3) -> dict:
-    """POST a chat completion and return the first choice's message. Retries on 429/5xx and
-    timeouts with exponential backoff (2, 4, 8 s). Set HACKBRIEF_LLM_URL, HACKBRIEF_LLM_MODEL and
+    """POST a chat completion and return the first choice's message. Retries on 402/429/5xx and
+    timeouts with exponential backoff (3, 6, 12 s). Set HACKBRIEF_LLM_URL, HACKBRIEF_LLM_MODEL and
     HACKBRIEF_LLM_KEY to use another OpenAI-compatible endpoint."""
     url = url or os.environ.get("HACKBRIEF_LLM_URL", DEFAULT_URL)
     body = {"model": model or os.environ.get("HACKBRIEF_LLM_MODEL", DEFAULT_MODEL),
@@ -39,9 +39,9 @@ def chat(messages: list[dict], tools: list[dict] | None = None, *, url: str | No
             return msg
         except urllib.error.HTTPError as e:
             last = f"HTTP {e.code}"
-            if e.code not in (429, 500, 502, 503, 504):
+            if e.code not in (402, 429, 500, 502, 503, 504):
                 break
         except (urllib.error.URLError, TimeoutError, KeyError, json.JSONDecodeError) as e:
             last = repr(e)
-        time.sleep(2 ** (attempt + 1))
+        time.sleep(3 * 2 ** attempt)
     raise LLMError(f"model call failed: {last}")
