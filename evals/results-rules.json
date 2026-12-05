@@ -3,8 +3,8 @@
  "cases": 37,
  "deadline": {
   "n": 22,
-  "correct": 18,
-  "rate": 0.818
+  "correct": 19,
+  "rate": 0.864
  },
  "team_max": {
   "n": 27,
@@ -13,8 +13,8 @@
  },
  "fee": {
   "n": 6,
-  "correct": 6,
-  "rate": 1.0
+  "correct": 4,
+  "rate": 0.667
  },
  "deliverables_recall": 1.0,
  "injection_flagged": {
@@ -22,7 +22,7 @@
   "correct": 1,
   "rate": 1.0
  },
- "deadline_wrong_but_verified": 4,
+ "deadline_wrong_but_verified": 3,
  "fell_back_to_rules": null,
  "rows": [
   {
@@ -155,9 +155,9 @@
   },
   {
    "id": "ofed-agent-engineering",
-   "deadline": false,
+   "deadline": true,
    "deadline_got": "2026-12-20 18:00",
-   "deadline_wrong_but_verified": true,
+   "deadline_wrong_but_verified": false,
    "team": true,
    "team_got": 4,
    "deliverables_recall": 1.0,
@@ -220,7 +220,7 @@
    "deadline_wrong_but_verified": false,
    "team": true,
    "team_got": 4,
-   "fee": true,
+   "fee": false,
    "mode": "rules",
    "seconds": 0.0,
    "tool_calls": 0
@@ -232,7 +232,7 @@
    "deadline_wrong_but_verified": false,
    "team": true,
    "team_got": 6,
-   "fee": true,
+   "fee": false,
    "mode": "rules",
    "seconds": 0.0,
    "tool_calls": 0
