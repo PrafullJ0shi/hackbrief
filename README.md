@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img alt="pytest: 13 passed" src="https://img.shields.io/badge/pytest-14%20passed-2B40B0">
+  <img alt="pytest: 13 passed" src="https://img.shields.io/badge/pytest-13%20passed-2B40B0">
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-2B40B0">
   <a href="docs/EVALS.md"><img alt="eval: 37 labelled pages" src="https://img.shields.io/badge/eval-37%20labelled%20pages-2B40B0"></a>
   <img alt="No API key needed" src="https://img.shields.io/badge/API%20key-not%20needed%20for%20the%20CLI-2B40B0">
@@ -54,7 +54,23 @@ URL or pasted text
 
 ## Results
 
-EVAL_TABLE
+On 37 labelled event pages (25 real events, a synthetic prompt-injection page and 12 hold-out pages),
+measured with `hackbrief eval`:
+
+| Measure | Rules only | Agent (model + tools + checks) |
+|---|---:|---:|
+| Deadline correct | 19/22 (86%) | 19/22 (86%) |
+| Team size correct | 21/27 (78%) | 23/27 (85%) |
+| Team size correct, hold-out pages only | 7/12 | 8/12 |
+| Fee correct | 4/6 | 6/6 |
+| Required deliverables found | 100% | 100% |
+| Injected instruction flagged and ignored | 1/1 | 1/1 |
+| Wrong deadline that still passed the quote check | 3 | 3 |
+
+The agent helps most on team size and fees. It does not beat the rules on deadlines. Three
+deadlines are wrong in both modes even though the quote is real: the page has several closing
+times, and the brief picked the wrong round. That is the next thing to fix (see the
+[roadmap](docs/ROADMAP.md)). Two labels were corrected after the runs; both changes are recorded.
 
 Full table, per-page results and honest notes: [docs/EVALS.md](docs/EVALS.md).
 
@@ -85,7 +101,20 @@ hackbrief eval --mode agent --out evals/results-agent.json
 Example (rules only, on the OfEd Agent Engineering page; full output in [examples/](examples/)):
 
 ```text
-EXAMPLE_OUTPUT
+OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents
+mode: rules
+
+Deadline      2026-12-20 18:00 Asia/Kolkata   [verified]
+              as written: 2026-12-20 18:00 IST
+              "Shortlisted teams build on OfEd from 18 Dec 6 PM to 20 Dec 6 PM and submit a GitHub repo, a 3-minute demo video, a README, and an eval set of at least 20 test c"
+              note: time zone not in this sentence; inferred: the page uses only IST (6 times)
+Team size     1-4   [verified]
+              "Teams of 1 to 4."
+Fee           not stated (check before paying anything)
+Hand in       PDF or written document, Code repository link, Demo or walkthrough video
+              PDF or written document: "Upload a one-page PDF: the problem statement you picked, your user, your agent design (tools, memory, guardrails) and ho"
+              Code repository link: "Shortlisted teams build on OfEd from 18 Dec 6 PM to 20 Dec 6 PM and submit a GitHub repo, a 3-minute demo video, a READM"
+              Demo or walkthrough video: "Shortlisted teams build on OfEd from 18 Dec 6 PM to 20 Dec 6 PM and submit a GitHub repo, a 3-minute demo video, a READM"
 ```
 
 By default the agent uses the free, keyless Pollinations endpoint. To use another
@@ -98,7 +127,7 @@ pip install -e ".[dev]"
 pytest -q
 ```
 
-14 tests cover the date finder, standard and daylight-saving conversions, quote checks, the
+13 tests cover the date finder, standard and daylight-saving conversions, quote checks, the
 injection detector, the agent loop with a scripted model (tool call, fabricated quote, model
 failure, bad JSON), zone inference and the calendar file.
 
