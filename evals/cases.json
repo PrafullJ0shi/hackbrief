@@ -83,13 +83,14 @@
  {
   "id": "ofed-agent-engineering",
   "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
-  "deadline": "2026-12-20 18:35",
+  "deadline": "2026-12-20 18:00",
   "team_max": 4,
   "deliverables": [
    "repo",
    "video",
    "pdf_or_document"
-  ]
+  ],
+  "note": "Label corrected on 6 Dec: the page states 20 Dec 6 PM; 18:35 was the Unstop round close, not the stated deadline."
  },
  {
   "id": "adaptics",
